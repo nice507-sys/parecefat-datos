@@ -1,1 +1,2970 @@
-{"version":2,"recetas":[{"nombre":"Hamburguesa smash fit","version_de":"hamburguesa doble con queso","categoria":"salado","minutos":15,"raciones":1,"kcal":430,"proteina":46,"hidratos":33,"grasa":13,"kcal_fat":750,"ingredientes":[{"nombre":"carne picada de ternera (5 % de grasa)","g":150},{"nombre":"pan de hamburguesa integral","g":60},{"nombre":"queso en lonchas light","g":20},{"nombre":"lechuga","g":15},{"nombre":"tomate","g":40},{"nombre":"cebolla","g":20},{"nombre":"yogur griego 0%","g":30},{"nombre":"mostaza","g":5},{"nombre":"pepinillos","g":15}],"extras":"sal, pimienta","pasos":["Haz 2 bolas de 75 g y aplástalas fuerte en la sartén muy caliente, sin aceite.","Sal y pimienta; 2 minutos por lado. Pon el queso encima al dar la vuelta.","Mezcla yogur y mostaza para la salsa.","Tuesta el pan y monta: salsa, lechuga, carne con queso, tomate, cebolla y pepinillos."],"id":1,"emoji":"🍔","momento":["comida","cena"],"foto":"","video":""},{"nombre":"Patatas «fritas» en freidora de aire","version_de":"patatas fritas grandes","categoria":"salado","minutos":20,"raciones":1,"kcal":275,"proteina":6,"hidratos":51,"grasa":5,"kcal_fat":500,"ingredientes":[{"nombre":"patata","g":300},{"nombre":"aceite de oliva","g":5}],"extras":"sal, pimentón, ajo en polvo","pasos":["Corta las patatas en bastones y sécalas bien con papel.","Mézclalas con el aceite y las especias.","Freidora de aire a 200 °C, 15-18 minutos, agitando a la mitad."],"id":2,"emoji":"🍟","momento":["extra"],"foto":"","video":""},{"nombre":"Pizza de wrap crujiente","version_de":"dos porciones de pizza de pepperoni","categoria":"salado","minutos":12,"raciones":1,"kcal":310,"proteina":23,"hidratos":34,"grasa":9,"kcal_fat":650,"ingredientes":[{"nombre":"tortilla de trigo integral (wrap)","g":60},{"nombre":"tomate triturado","g":50},{"nombre":"mozzarella light rallada","g":40},{"nombre":"pavo en lonchas","g":40},{"nombre":"champiñones","g":30}],"extras":"orégano","pasos":["Tuesta el wrap 2 minutos en la freidora o el horno para que quede crujiente.","Pon el tomate, el orégano, la mozzarella, el pavo y los champiñones.","6-7 minutos a 190 °C hasta que el queso burbujee."],"id":3,"emoji":"🍕","momento":["comida","cena"],"foto":"","video":""},{"nombre":"Nuggets crujientes con copos de maíz","version_de":"9 nuggets de cadena con salsa","categoria":"salado","minutos":20,"raciones":1,"kcal":339,"proteina":48,"hidratos":27,"grasa":3,"kcal_fat":480,"ingredientes":[{"nombre":"pechuga de pollo","g":180},{"nombre":"claras de huevo","g":40},{"nombre":"copos de maíz sin azúcar","g":30},{"nombre":"ketchup sin azúcar","g":20}],"extras":"sal, pimentón, ajo en polvo","pasos":["Corta el pollo en trozos y sazónalo.","Machaca los copos de maíz dentro de una bolsa.","Pasa el pollo por las claras y luego por los copos.","Freidora de aire a 200 °C, 10-12 minutos, girando a la mitad."],"id":4,"emoji":"🍗","momento":["comida","cena"],"foto":"","video":""},{"nombre":"Durum de pollo estilo kebab","version_de":"durum de kebab","categoria":"salado","minutos":15,"raciones":1,"kcal":394,"proteina":46,"hidratos":35,"grasa":7,"kcal_fat":900,"ingredientes":[{"nombre":"pechuga de pollo","g":150},{"nombre":"tortilla de trigo integral (wrap)","g":60},{"nombre":"yogur griego 0%","g":50},{"nombre":"lechuga","g":30},{"nombre":"tomate","g":40},{"nombre":"cebolla","g":20}],"extras":"comino, pimentón, ajo, orégano, zumo de limón","pasos":["Corta el pollo en tiras finas y adóbalo con las especias y el limón.","Hazlo en la sartén muy caliente hasta que se dore.","Salsa: yogur con ajo y una pizca de sal.","Rellena el wrap, enróllalo apretado y márcalo en la sartén."],"id":5,"emoji":"🌯","momento":["comida","cena"],"foto":"","video":""},{"nombre":"Burrito fit de pollo y frijoles","version_de":"burrito de cadena","categoria":"salado","minutos":20,"raciones":1,"kcal":572,"proteina":49,"hidratos":67,"grasa":9,"kcal_fat":1000,"ingredientes":[{"nombre":"pechuga de pollo","g":120},{"nombre":"tortilla de trigo integral (wrap)","g":60},{"nombre":"arroz basmati (en crudo)","g":30},{"nombre":"frijoles negros cocidos","g":60},{"nombre":"maíz dulce","g":30},{"nombre":"mozzarella light rallada","g":20},{"nombre":"yogur griego 0%","g":30}],"extras":"comino, pimentón, lima","pasos":["Cuece el arroz (o usa uno ya cocido).","Haz el pollo en dados con comino y pimentón.","Rellena el wrap con arroz, frijoles, maíz, pollo, queso y yogur.","Ciérralo y dóralo en la sartén por la parte del cierre."],"id":6,"emoji":"🌯","momento":["comida","cena"],"foto":"","video":""},{"nombre":"Pollo frito crujiente al horno","version_de":"3 piezas de pollo frito","categoria":"salado","minutos":25,"raciones":1,"kcal":396,"proteina":55,"hidratos":32,"grasa":4,"kcal_fat":750,"ingredientes":[{"nombre":"pechuga de pollo","g":200},{"nombre":"yogur griego 0%","g":50},{"nombre":"pan rallado integral","g":25},{"nombre":"copos de maíz sin azúcar","g":15}],"extras":"pimentón, ajo, cebolla en polvo, orégano, pimienta, sal","pasos":["Marina el pollo en yogur con la mitad de las especias (mejor 30 min, vale con 5).","Mezcla pan rallado, copos machacados y el resto de especias.","Reboza bien y aprieta para que se pegue.","Freidora de aire a 190 °C, 15 minutos, girando a la mitad."],"id":7,"emoji":"🍗","momento":["comida","cena"],"foto":"","video":""},{"nombre":"Mac & cheese ligero","version_de":"mac & cheese de restaurante","categoria":"salado","minutos":15,"raciones":1,"kcal":361,"proteina":25,"hidratos":52,"grasa":5,"kcal_fat":800,"ingredientes":[{"nombre":"pasta integral (en crudo)","g":70},{"nombre":"queso fresco batido 0%","g":100},{"nombre":"mozzarella light rallada","g":30},{"nombre":"leche desnatada","g":50},{"nombre":"mostaza","g":5}],"extras":"sal, pimienta, pimentón","pasos":["Cuece la pasta.","En un cazo a fuego bajo mezcla queso batido, leche, mozzarella y mostaza hasta que esté cremoso.","Junta con la pasta y espolvorea pimentón."],"id":8,"emoji":"🧀","momento":["comida","cena"],"foto":"","video":""},{"nombre":"Carbonara fit sin nata","version_de":"carbonara de restaurante","categoria":"salado","minutos":15,"raciones":1,"kcal":431,"proteina":33,"hidratos":47,"grasa":11,"kcal_fat":850,"ingredientes":[{"nombre":"pasta integral (en crudo)","g":70},{"nombre":"huevo","g":55},{"nombre":"claras de huevo","g":30},{"nombre":"pavo en lonchas","g":50},{"nombre":"parmesano rallado","g":10}],"extras":"pimienta negra","pasos":["Cuece la pasta y guarda un poco del agua.","Dora el pavo en tiras en la sartén.","Bate huevo, claras, parmesano y mucha pimienta.","Fuera del fuego, mezcla pasta, pavo y huevo con un chorrito de agua de cocción hasta que quede cremosa."],"id":9,"emoji":"🍝","momento":["comida","cena"],"foto":"","video":""},{"nombre":"Lasaña de calabacín","version_de":"lasaña de carne","categoria":"salado","minutos":25,"raciones":2,"kcal":308,"proteina":41,"hidratos":15,"grasa":10,"kcal_fat":700,"ingredientes":[{"nombre":"carne picada de ternera (5 % de grasa)","g":250},{"nombre":"tomate triturado","g":200},{"nombre":"calabacín","g":300},{"nombre":"cebolla","g":60},{"nombre":"queso fresco batido 0%","g":150},{"nombre":"mozzarella light rallada","g":60}],"extras":"sal, pimienta, orégano","pasos":["Corta el calabacín en láminas finas a lo largo.","Sofríe cebolla y carne; añade el tomate y el orégano 5 minutos.","Monta capas: calabacín, carne, queso batido; repite.","Mozzarella encima y horno o freidora a 200 °C, 12-15 minutos."],"id":10,"emoji":"🍝","momento":["comida","cena"],"foto":"","video":""},{"nombre":"Sándwich mixto gratinado","version_de":"croque monsieur con bechamel","categoria":"salado","minutos":10,"raciones":1,"kcal":277,"proteina":24,"hidratos":28,"grasa":7,"kcal_fat":600,"ingredientes":[{"nombre":"pan integral de molde","g":60},{"nombre":"pavo en lonchas","g":40},{"nombre":"queso en lonchas light","g":20},{"nombre":"queso fresco batido 0%","g":30},{"nombre":"mozzarella light rallada","g":15}],"extras":"pimienta, nuez moscada","pasos":["Monta el sándwich con pavo y queso.","Unta por encima el queso batido con pimienta y nuez moscada (falsa bechamel).","Mozzarella encima y freidora o horno a 200 °C, 6-8 minutos."],"id":11,"emoji":"🥪","momento":["desayuno","cena"],"foto":"","video":""},{"nombre":"Nachos fit con carne","version_de":"nachos con queso de bar","categoria":"salado","minutos":15,"raciones":1,"kcal":435,"proteina":36,"hidratos":34,"grasa":17,"kcal_fat":900,"ingredientes":[{"nombre":"tortilla de trigo integral (wrap)","g":60},{"nombre":"carne picada de ternera (5 % de grasa)","g":100},{"nombre":"tomate triturado","g":50},{"nombre":"mozzarella light rallada","g":30},{"nombre":"yogur griego 0%","g":30},{"nombre":"aguacate","g":30}],"extras":"comino, pimentón, sal","pasos":["Corta el wrap en triángulos y tuéstalos en la freidora 5 minutos a 180 °C.","Haz la carne con el tomate y las especias.","Pon los triángulos en un plato, la carne y el queso; gratina 3 minutos.","Termina con yogur y aguacate en dados."],"id":12,"emoji":"🌮","momento":["comida","cena"],"foto":"","video":""},{"nombre":"Perrito caliente fit","version_de":"hot dog con salsas","categoria":"salado","minutos":10,"raciones":1,"kcal":299,"proteina":17,"hidratos":34,"grasa":10,"kcal_fat":450,"ingredientes":[{"nombre":"salchicha de pavo","g":80},{"nombre":"pan de perrito integral","g":60},{"nombre":"cebolla","g":30},{"nombre":"mostaza","g":10},{"nombre":"ketchup sin azúcar","g":15}],"extras":"","pasos":["Dora la salchicha en la sartén.","Pocha la cebolla en tiras con un poco de agua.","Monta el perrito con cebolla, ketchup y mostaza."],"id":13,"emoji":"🌭","momento":["comida","cena"],"foto":"","video":""},{"nombre":"Fajitas de pollo y pimientos","version_de":"dos fajitas de restaurante","categoria":"salado","minutos":15,"raciones":1,"kcal":470,"proteina":46,"hidratos":50,"grasa":8,"kcal_fat":700,"ingredientes":[{"nombre":"pechuga de pollo","g":150},{"nombre":"tortilla de trigo integral (wrap)","g":80},{"nombre":"pimiento","g":100},{"nombre":"cebolla","g":50},{"nombre":"yogur griego 0%","g":30}],"extras":"comino, pimentón, ajo, lima","pasos":["Corta pollo, pimientos y cebolla en tiras.","Saltéalo todo en la sartén muy caliente con las especias.","Calienta las tortillas y rellena; yogur y lima por encima."],"id":14,"emoji":"🫑","momento":["comida","cena"],"foto":"","video":""},{"nombre":"Arroz tres delicias fit","version_de":"arroz tres delicias de restaurante","categoria":"salado","minutos":15,"raciones":1,"kcal":395,"proteina":33,"hidratos":48,"grasa":7,"kcal_fat":700,"ingredientes":[{"nombre":"arroz basmati (en crudo)","g":50},{"nombre":"coliflor","g":100},{"nombre":"huevo","g":55},{"nombre":"gambas peladas","g":60},{"nombre":"pavo en lonchas","g":30},{"nombre":"guisantes","g":40},{"nombre":"salsa de soja","g":10}],"extras":"","pasos":["Cuece el arroz y ralla la coliflor (o tritúrala hasta que parezca arroz).","Haz el huevo revuelto en la sartén y resérvalo.","Saltea gambas, pavo y guisantes; añade arroz y coliflor.","Junta con el huevo y la soja, 2 minutos más."],"id":15,"emoji":"🍚","momento":["comida","cena"],"foto":"","video":""},{"nombre":"Hamburguesa de pollo crispy","version_de":"hamburguesa de pollo crujiente de cadena","categoria":"salado","minutos":20,"raciones":1,"kcal":455,"proteina":48,"hidratos":50,"grasa":5,"kcal_fat":700,"ingredientes":[{"nombre":"pechuga de pollo","g":150},{"nombre":"claras de huevo","g":30},{"nombre":"copos de maíz sin azúcar","g":25},{"nombre":"pan de hamburguesa integral","g":60},{"nombre":"lechuga","g":15},{"nombre":"yogur griego 0%","g":30},{"nombre":"mostaza","g":5}],"extras":"pimentón, ajo, sal","pasos":["Abre la pechuga en libro y sazónala.","Pásala por claras y copos de maíz machacados.","Freidora de aire a 200 °C, 12 minutos.","Monta con lechuga y salsa de yogur y mostaza."],"id":16,"emoji":"🍔","momento":["comida","cena"],"foto":"","video":""},{"nombre":"Patatas bravas con alioli de yogur","version_de":"ración de bravas de bar","categoria":"salado","minutos":20,"raciones":1,"kcal":278,"proteina":10,"hidratos":47,"grasa":6,"kcal_fat":650,"ingredientes":[{"nombre":"patata","g":250},{"nombre":"aceite de oliva","g":5},{"nombre":"tomate triturado","g":60},{"nombre":"yogur griego 0%","g":40}],"extras":"pimentón picante, pimentón dulce, ajo, sal","pasos":["Corta las patatas en dados y hazlas en la freidora con el aceite, 15-18 minutos a 200 °C.","Brava: tomate con los dos pimentones 5 minutos en un cazo.","Alioli: yogur con ajo rallado y sal.","Sirve con las dos salsas por encima."],"id":17,"emoji":"🥔","momento":["extra"],"foto":"","video":""},{"nombre":"Quesadilla de pollo","version_de":"quesadilla de restaurante","categoria":"salado","minutos":10,"raciones":1,"kcal":358,"proteina":35,"hidratos":34,"grasa":9,"kcal_fat":800,"ingredientes":[{"nombre":"tortilla de trigo integral (wrap)","g":60},{"nombre":"pechuga de pollo","g":100},{"nombre":"mozzarella light rallada","g":30},{"nombre":"pimiento","g":40},{"nombre":"cebolla","g":20}],"extras":"comino, pimentón","pasos":["Haz el pollo en tiras con las especias, el pimiento y la cebolla.","Ponlo en media tortilla con el queso y dóblala.","Dórala 2 minutos por lado en la sartén y corta en triángulos."],"id":18,"emoji":"🧀","momento":["comida","cena"],"foto":"","video":""},{"nombre":"Pan de ajo con queso","version_de":"pan de ajo con queso de pizzería","categoria":"salado","minutos":10,"raciones":1,"kcal":226,"proteina":12,"hidratos":26,"grasa":8,"kcal_fat":500,"ingredientes":[{"nombre":"pan integral de molde","g":60},{"nombre":"mozzarella light rallada","g":30},{"nombre":"aceite de oliva","g":3}],"extras":"ajo, perejil","pasos":["Mezcla el aceite con ajo picado y perejil.","Píntalo sobre el pan y pon la mozzarella.","Freidora o horno a 200 °C, 5-6 minutos."],"id":19,"emoji":"🥖","momento":["extra"],"foto":"","video":""},{"nombre":"Wrap crujiente de atún","version_de":"sándwich de atún con mayonesa","categoria":"salado","minutos":10,"raciones":1,"kcal":322,"proteina":30,"hidratos":37,"grasa":6,"kcal_fat":550,"ingredientes":[{"nombre":"tortilla de trigo integral (wrap)","g":60},{"nombre":"atún al natural escurrido","g":80},{"nombre":"queso fresco batido 0%","g":40},{"nombre":"maíz dulce","g":30},{"nombre":"lechuga","g":20},{"nombre":"tomate","g":40}],"extras":"sal, pimienta, limón","pasos":["Mezcla atún, queso batido (en lugar de mayonesa), limón y pimienta.","Rellena el wrap con lechuga, tomate, maíz y el atún.","Ciérralo y dóralo en la sartén por los dos lados."],"id":20,"emoji":"🌯","momento":["comida","cena"],"foto":"","video":""},{"nombre":"Brownie fit de chocolate","version_de":"porción de brownie de pastelería","categoria":"dulce","minutos":25,"raciones":4,"kcal":174,"proteina":9,"hidratos":19,"grasa":7,"kcal_fat":450,"ingredientes":[{"nombre":"plátano","g":120},{"nombre":"huevo","g":110},{"nombre":"harina de avena","g":60},{"nombre":"cacao puro en polvo","g":25},{"nombre":"yogur griego 0%","g":60},{"nombre":"chocolate negro 85%","g":20}],"extras":"edulcorante al gusto, 1 cucharadita de levadura química","pasos":["Tritura plátano, huevos, yogur, avena, cacao, levadura y edulcorante.","Añade el chocolate picado y vierte en un molde pequeño.","Freidora de aire a 160 °C 15-18 minutos (o horno 180 °C, 20 minutos).","Déjalo enfriar antes de cortar en 4."],"id":21,"emoji":"🍫","momento":["merienda"],"foto":"","video":""},{"nombre":"Tortitas americanas proteicas","version_de":"3 tortitas con sirope y mantequilla","categoria":"dulce","minutos":15,"raciones":1,"kcal":362,"proteina":25,"hidratos":45,"grasa":9,"kcal_fat":600,"ingredientes":[{"nombre":"copos de avena","g":40},{"nombre":"huevo","g":55},{"nombre":"claras de huevo","g":60},{"nombre":"plátano","g":60},{"nombre":"yogur griego 0%","g":50},{"nombre":"fresas","g":60}],"extras":"canela, una pizca de levadura","pasos":["Tritura avena, huevo, claras, plátano, canela y levadura.","Haz tortitas pequeñas en la sartén antiadherente a fuego medio.","Apila y termina con yogur y fresas."],"id":22,"emoji":"🥞","momento":["desayuno"],"foto":"","video":""},{"nombre":"Cheesecake fit en vaso","version_de":"porción de tarta de queso","categoria":"dulce","minutos":10,"raciones":2,"kcal":177,"proteina":17,"hidratos":23,"grasa":2,"kcal_fat":450,"ingredientes":[{"nombre":"queso fresco batido 0%","g":200},{"nombre":"yogur griego 0%","g":125},{"nombre":"copos de avena","g":30},{"nombre":"frutos rojos congelados","g":100},{"nombre":"miel","g":10}],"extras":"edulcorante, canela, vainilla","pasos":["Tuesta la avena con canela en la sartén 2 minutos: será la base.","Mezcla queso batido, yogur, vainilla y edulcorante.","Calienta los frutos rojos con la miel hasta que hagan salsa.","Monta en vasos: base, crema y frutos rojos. Nevera si hay tiempo."],"id":23,"emoji":"🍰","momento":["merienda"],"foto":"","video":""},{"nombre":"Nice cream de plátano y cacahuete","version_de":"2 bolas de helado de chocolate","categoria":"dulce","minutos":5,"raciones":1,"kcal":178,"proteina":5,"hidratos":30,"grasa":6,"kcal_fat":300,"ingredientes":[{"nombre":"plátano","g":120},{"nombre":"mantequilla de cacahuete","g":10},{"nombre":"cacao puro en polvo","g":5}],"extras":"","pasos":["Corta el plátano en rodajas y congélalo (de víspera).","Tritúralo con la mantequilla de cacahuete y el cacao hasta que quede cremoso.","Sirve al momento o 20 minutos en el congelador."],"id":24,"emoji":"🍨","momento":["merienda"],"foto":"","video":""},{"nombre":"Batido de chocolate proteico","version_de":"batido de chocolate de cadena","categoria":"dulce","minutos":5,"raciones":1,"kcal":302,"proteina":34,"hidratos":38,"grasa":3,"kcal_fat":600,"ingredientes":[{"nombre":"leche desnatada","g":250},{"nombre":"proteína whey de chocolate","g":30},{"nombre":"plátano","g":100},{"nombre":"cacao puro en polvo","g":5}],"extras":"hielo","pasos":["Bate todo con hielo hasta que espese.","Sirve en vaso grande con una pizca de cacao por encima."],"id":25,"emoji":"🥤","momento":["desayuno","merienda"],"foto":"","video":""},{"nombre":"Crepes de avena con chocolate","version_de":"crepes de chocolate y nata","categoria":"dulce","minutos":15,"raciones":1,"kcal":284,"proteina":20,"hidratos":31,"grasa":8,"kcal_fat":550,"ingredientes":[{"nombre":"harina de avena","g":30},{"nombre":"huevo","g":55},{"nombre":"leche desnatada","g":100},{"nombre":"queso fresco batido 0%","g":60},{"nombre":"cacao puro en polvo","g":5},{"nombre":"fresas","g":60}],"extras":"edulcorante","pasos":["Bate harina de avena, huevo y leche.","Haz 2-3 crepes finas en sartén antiadherente.","Relleno: queso batido con cacao y edulcorante; fresas en láminas.","Dobla en triángulo."],"id":26,"emoji":"🥞","momento":["desayuno","merienda"],"foto":"","video":""},{"nombre":"Bizcocho de taza en 2 minutos","version_de":"porción de bizcocho de chocolate","categoria":"dulce","minutos":5,"raciones":1,"kcal":266,"proteina":14,"hidratos":23,"grasa":12,"kcal_fat":400,"ingredientes":[{"nombre":"harina de avena","g":30},{"nombre":"huevo","g":55},{"nombre":"leche desnatada","g":30},{"nombre":"cacao puro en polvo","g":8},{"nombre":"chocolate negro 85%","g":8}],"extras":"edulcorante, una pizca de levadura","pasos":["Mezcla todo en una taza grande con un tenedor.","Mete el trozo de chocolate en el centro.","Microondas 80-90 segundos."],"id":27,"emoji":"☕","momento":["desayuno","merienda"],"foto":"","video":""},{"nombre":"Galletas de avena y chocolate","version_de":"2 galletas grandes de chocolate","categoria":"dulce","minutos":20,"raciones":4,"kcal":172,"proteina":5,"hidratos":23,"grasa":6,"kcal_fat":400,"ingredientes":[{"nombre":"copos de avena","g":100},{"nombre":"plátano","g":120},{"nombre":"chocolate negro 85%","g":20},{"nombre":"mantequilla de cacahuete","g":15}],"extras":"canela","pasos":["Chafa el plátano y mézclalo con la avena, la mantequilla de cacahuete y la canela.","Añade el chocolate picado.","Haz 8 galletas y hornea a 180 °C 12-15 minutos (o freidora 170 °C, 10 minutos).","Ración = 2 galletas."],"id":28,"emoji":"🍪","momento":["desayuno","merienda"],"foto":"","video":""},{"nombre":"Manzana asada con crumble","version_de":"porción de tarta de manzana","categoria":"dulce","minutos":15,"raciones":1,"kcal":219,"proteina":9,"hidratos":43,"grasa":2,"kcal_fat":450,"ingredientes":[{"nombre":"manzana","g":180},{"nombre":"copos de avena","g":20},{"nombre":"yogur griego 0%","g":60},{"nombre":"miel","g":5}],"extras":"canela, edulcorante","pasos":["Corta la manzana en dados con canela y edulcorante.","Freidora o microondas hasta que esté blanda (microondas 3 minutos).","Tuesta la avena con canela y miel en la sartén.","Sirve con el crumble y el yogur."],"id":29,"emoji":"🍎","momento":["merienda"],"foto":"","video":""},{"nombre":"Pizza dulce de fresa","version_de":"pizza de Nutella","categoria":"dulce","minutos":10,"raciones":1,"kcal":220,"proteina":10,"hidratos":29,"grasa":7,"kcal_fat":700,"ingredientes":[{"nombre":"tortilla de trigo integral (wrap)","g":40},{"nombre":"queso crema light","g":30},{"nombre":"fresas","g":80},{"nombre":"cacao puro en polvo","g":5},{"nombre":"yogur griego 0%","g":30}],"extras":"edulcorante","pasos":["Tuesta el wrap hasta que esté crujiente.","Mezcla yogur, cacao y edulcorante: crema de chocolate.","Unta queso crema y la crema de chocolate; reparte las fresas en láminas.","Corta en porciones como una pizza."],"id":30,"emoji":"🍓","momento":["merienda"],"foto":"","video":""},{"nombre":"Tostada de aguacate y huevo","version_de":"tostada de aguacate y huevo de cafetería","categoria":"salado","minutos":10,"raciones":1,"kcal":314,"proteina":14,"hidratos":28,"grasa":15,"kcal_fat":550,"ingredientes":[{"nombre":"pan integral de molde","g":60},{"nombre":"aguacate","g":50},{"nombre":"huevo","g":55},{"nombre":"tomate","g":30}],"extras":"sal, pimienta, escamas de chile, limón","pasos":["Tuesta el pan.","Chafa el aguacate con limón, sal y pimienta.","Haz el huevo a la plancha o escalfado (3 minutos en agua hirviendo).","Unta el aguacate, pon el tomate en rodajas y el huevo encima con chile."],"id":31,"emoji":"🥑","momento":["desayuno","cena"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/31.jpg","video":""},{"nombre":"Huevos revueltos cremosos con pavo","version_de":"huevos revueltos con bacon y mantequilla","categoria":"salado","minutos":10,"raciones":1,"kcal":344,"proteina":35,"hidratos":20,"grasa":13,"kcal_fat":600,"ingredientes":[{"nombre":"huevo","g":110},{"nombre":"claras de huevo","g":60},{"nombre":"queso fresco batido 0%","g":30},{"nombre":"pavo en lonchas","g":40},{"nombre":"pan integral de molde","g":40}],"extras":"sal, pimienta, cebollino","pasos":["Bate huevos, claras y queso batido con sal y pimienta.","Dora el pavo en tiras en una sartén antiadherente.","Añade el huevo a fuego bajo y remueve sin parar hasta que cuaje cremoso.","Sirve sobre el pan tostado con cebollino."],"id":32,"emoji":"🍳","momento":["desayuno","cena"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/32.jpg","video":""},{"nombre":"Tosta de salmón y queso crema","version_de":"bagel de salmón y queso crema","categoria":"salado","minutos":5,"raciones":1,"kcal":250,"proteina":17,"hidratos":28,"grasa":7,"kcal_fat":550,"ingredientes":[{"nombre":"pan integral de molde","g":60},{"nombre":"queso crema light","g":25},{"nombre":"salmón ahumado","g":50},{"nombre":"pepino","g":30}],"extras":"eneldo, pimienta, limón","pasos":["Tuesta el pan.","Unta el queso crema.","Pon el pepino en láminas finas y el salmón encima.","Termina con eneldo, pimienta y unas gotas de limón."],"id":33,"emoji":"🐟","momento":["desayuno","cena"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/33.jpg","video":""},{"nombre":"Tostada de tomate y jamón","version_de":"tostada de jamón con mucho aceite","categoria":"salado","minutos":5,"raciones":1,"kcal":256,"proteina":16,"hidratos":35,"grasa":5,"kcal_fat":500,"ingredientes":[{"nombre":"pan de barra integral","g":70},{"nombre":"tomate","g":60},{"nombre":"jamón serrano sin tocino","g":30},{"nombre":"aceite de oliva","g":3}],"extras":"sal, ajo (opcional)","pasos":["Tuesta el pan abierto por la mitad.","Frota ajo si te gusta y ralla el tomate por encima.","Un hilo de aceite (solo 3 g, una cucharadita), sal y el jamón."],"id":34,"emoji":"🥖","momento":["desayuno","merienda"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/34.jpg","video":""},{"nombre":"Sándwich de desayuno de huevo y queso","version_de":"sándwich de desayuno de cadena con bacon","categoria":"salado","minutos":10,"raciones":1,"kcal":312,"proteina":24,"hidratos":28,"grasa":11,"kcal_fat":500,"ingredientes":[{"nombre":"pan de hamburguesa integral","g":60},{"nombre":"huevo","g":55},{"nombre":"queso en lonchas light","g":20},{"nombre":"pavo en lonchas","g":30}],"extras":"sal, pimienta","pasos":["Haz el huevo en la sartén dentro de un aro (o de un vaso de cristal untado) para que salga redondo.","Pon la loncha de queso encima para que se funda.","Dora el pavo 30 segundos.","Monta en el pan tostado: pavo, huevo con queso y tapa."],"id":35,"emoji":"🥪","momento":["desayuno"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/35.jpg","video":""},{"nombre":"Kebab al plato fit","version_de":"kebab al plato con patatas fritas","categoria":"salado","minutos":25,"raciones":1,"kcal":414,"proteina":44,"hidratos":40,"grasa":8,"kcal_fat":1100,"ingredientes":[{"nombre":"pechuga de pollo","g":150},{"nombre":"patata","g":200},{"nombre":"aceite de oliva","g":5},{"nombre":"lechuga","g":40},{"nombre":"tomate","g":40},{"nombre":"cebolla","g":20},{"nombre":"yogur griego 0%","g":50}],"extras":"comino, pimentón, ajo, orégano, limón, sal","pasos":["Corta las patatas en bastones y hazlas en la freidora de aire con el aceite, 18 minutos a 200 °C.","Corta el pollo en tiras finas, adóbalo con las especias y el limón y dóralo en la sartén muy caliente.","Salsa blanca: yogur con ajo y sal.","Monta el plato: patatas, ensalada, pollo y salsa por encima."],"id":36,"emoji":"🥙","momento":["comida","cena"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/36.jpg","video":""},{"nombre":"Pollo BBQ estilo alitas","version_de":"ración de alitas BBQ con salsa","categoria":"salado","minutos":25,"raciones":1,"kcal":255,"proteina":38,"hidratos":4,"grasa":8,"kcal_fat":800,"ingredientes":[{"nombre":"contramuslo de pollo sin piel","g":180},{"nombre":"salsa barbacoa sin azúcar","g":30},{"nombre":"yogur griego 0%","g":40}],"extras":"pimentón ahumado, ajo en polvo, sal, perejil, limón","pasos":["Corta el contramuslo en trozos y sazona con pimentón, ajo y sal.","Freidora de aire a 200 °C, 15 minutos, agitando a la mitad.","Mézclalo en un bol con la salsa barbacoa y 3 minutos más.","Salsa para mojar: yogur con perejil, ajo y limón."],"id":37,"emoji":"🍗","momento":["comida","cena"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/37.jpg","video":""},{"nombre":"Croquetas de pollo al horno sin bechamel","version_de":"6 croquetas caseras fritas","categoria":"salado","minutos":25,"raciones":1,"kcal":338,"proteina":37,"hidratos":40,"grasa":3,"kcal_fat":600,"ingredientes":[{"nombre":"pechuga de pollo","g":120},{"nombre":"patata","g":120},{"nombre":"cebolla","g":20},{"nombre":"claras de huevo","g":30},{"nombre":"pan rallado integral","g":25}],"extras":"sal, pimienta, nuez moscada","pasos":["Cuece la patata en el microondas (5 minutos) y cháfala.","Pica el pollo cocinado muy fino y mézclalo con la patata, la cebolla pochada y las especias.","Haz 6 croquetas, pásalas por las claras y el pan rallado.","Freidora de aire a 200 °C, 10-12 minutos, girando a la mitad."],"id":38,"emoji":"🧆","momento":["comida","cena"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/38.jpg","video":""},{"nombre":"Pizza barbacoa en pan de pita","version_de":"dos porciones de pizza barbacoa","categoria":"salado","minutos":15,"raciones":1,"kcal":335,"proteina":30,"hidratos":40,"grasa":6,"kcal_fat":650,"ingredientes":[{"nombre":"pan de pita integral","g":70},{"nombre":"salsa barbacoa sin azúcar","g":20},{"nombre":"pechuga de pollo","g":70},{"nombre":"mozzarella light rallada","g":35},{"nombre":"cebolla","g":20}],"extras":"orégano","pasos":["Haz el pollo a la plancha y desmenúzalo.","Unta la pita con la salsa barbacoa.","Pon el pollo, la cebolla en tiras finas y la mozzarella.","Freidora o horno a 200 °C, 6-8 minutos."],"id":39,"emoji":"🍕","momento":["comida","cena"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/39.jpg","video":""},{"nombre":"Gyros de cerdo en pita","version_de":"gyros de cerdo con patatas dentro","categoria":"salado","minutos":20,"raciones":1,"kcal":417,"proteina":40,"hidratos":41,"grasa":10,"kcal_fat":900,"ingredientes":[{"nombre":"lomo de cerdo","g":130},{"nombre":"pan de pita integral","g":70},{"nombre":"yogur griego 0%","g":50},{"nombre":"pepino","g":30},{"nombre":"tomate","g":40},{"nombre":"cebolla","g":20}],"extras":"orégano, pimentón, ajo, limón, sal, eneldo","pasos":["Corta el lomo en tiras finas y adóbalo con orégano, pimentón, ajo y limón.","Dóralo en la sartén muy caliente.","Tzatziki: yogur con pepino rallado, ajo, eneldo y sal.","Calienta la pita y rellénala con carne, tomate, cebolla y tzatziki."],"id":40,"emoji":"🥙","momento":["comida","cena"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/40.jpg","video":""},{"nombre":"Albóndigas de pavo en salsa de tomate","version_de":"albóndigas con tomate de restaurante","categoria":"salado","minutos":25,"raciones":1,"kcal":311,"proteina":43,"hidratos":18,"grasa":7,"kcal_fat":750,"ingredientes":[{"nombre":"carne picada de pavo","g":180},{"nombre":"claras de huevo","g":30},{"nombre":"pan rallado integral","g":10},{"nombre":"tomate triturado","g":150},{"nombre":"cebolla","g":40}],"extras":"ajo, perejil, orégano, sal, pimienta","pasos":["Mezcla la carne con las claras, el pan rallado, ajo, perejil, sal y pimienta.","Haz albóndigas pequeñas y dóralas en la freidora de aire 8 minutos a 200 °C.","Sofríe la cebolla con un poco de agua, añade el tomate y el orégano.","Mete las albóndigas en la salsa y cuece 8 minutos."],"id":41,"emoji":"🍲","momento":["comida","cena"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/41.jpg","video":""},{"nombre":"Fish and chips al horno","version_de":"fish and chips de pub","categoria":"salado","minutos":25,"raciones":1,"kcal":479,"proteina":44,"hidratos":53,"grasa":10,"kcal_fat":950,"ingredientes":[{"nombre":"merluza","g":180},{"nombre":"claras de huevo","g":30},{"nombre":"pan rallado integral","g":25},{"nombre":"patata","g":200},{"nombre":"aceite de oliva","g":5},{"nombre":"yogur griego 0%","g":30},{"nombre":"pepinillos","g":15}],"extras":"sal, pimienta, limón, eneldo","pasos":["Corta las patatas en bastones gruesos, mézclalas con el aceite y freidora a 200 °C, 18 minutos.","Pasa la merluza por las claras y el pan rallado con sal y pimienta.","Freidora a 200 °C, 8-10 minutos (puedes hacerla con las patatas los últimos minutos).","Salsa tártara: yogur con pepinillos picados, eneldo y limón."],"id":42,"emoji":"🐟","momento":["comida","cena"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/42.jpg","video":""},{"nombre":"Fideos salteados estilo wok","version_de":"fideos chinos fritos con pollo","categoria":"salado","minutos":15,"raciones":1,"kcal":451,"proteina":40,"hidratos":50,"grasa":9,"kcal_fat":800,"ingredientes":[{"nombre":"pasta integral (en crudo)","g":60},{"nombre":"pechuga de pollo","g":100},{"nombre":"huevo","g":55},{"nombre":"pimiento","g":60},{"nombre":"zanahoria","g":40},{"nombre":"cebolla","g":30},{"nombre":"salsa de soja","g":15}],"extras":"ajo, jengibre, sésamo (opcional)","pasos":["Cuece los fideos o espaguetis integrales.","Saltea el pollo en tiras en la sartén muy caliente.","Añade las verduras en juliana 3 minutos, que queden crujientes.","Echa el huevo batido, los fideos y la soja; remueve 2 minutos."],"id":43,"emoji":"🍜","momento":["comida","cena"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/43.jpg","video":""},{"nombre":"Pollo al curry cremoso","version_de":"pollo al curry de restaurante indio","categoria":"salado","minutos":25,"raciones":1,"kcal":427,"proteina":48,"hidratos":49,"grasa":3,"kcal_fat":850,"ingredientes":[{"nombre":"pechuga de pollo","g":150},{"nombre":"yogur griego 0%","g":80},{"nombre":"tomate triturado","g":80},{"nombre":"cebolla","g":40},{"nombre":"arroz basmati (en crudo)","g":50}],"extras":"curry, cúrcuma, ajo, jengibre, sal","pasos":["Cuece el arroz.","Sofríe la cebolla con un poco de agua y las especias 2 minutos.","Añade el pollo en dados y dóralo; luego el tomate, 8 minutos.","Fuera del fuego, añade el yogur para que quede cremoso sin nata."],"id":44,"emoji":"🍛","momento":["comida","cena"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/44.jpg","video":""},{"nombre":"Escalope milanesa crujiente","version_de":"escalope milanesa con patatas","categoria":"salado","minutos":20,"raciones":1,"kcal":356,"proteina":40,"hidratos":21,"grasa":12,"kcal_fat":900,"ingredientes":[{"nombre":"lomo de cerdo","g":150},{"nombre":"claras de huevo","g":30},{"nombre":"pan rallado integral","g":25},{"nombre":"parmesano rallado","g":5},{"nombre":"tomate","g":60},{"nombre":"lechuga","g":40}],"extras":"sal, pimienta, ajo en polvo, limón","pasos":["Aplana el filete de lomo con un rodillo entre dos papeles.","Sazónalo y pásalo por las claras y el pan rallado con parmesano.","Freidora de aire a 200 °C, 10-12 minutos, girando a la mitad.","Sirve con ensalada de tomate y lechuga y un gajo de limón."],"id":45,"emoji":"🥩","momento":["comida","cena"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/45.jpg","video":""},{"nombre":"Huevos rotos con jamón","version_de":"huevos rotos con patatas fritas y jamón","categoria":"salado","minutos":25,"raciones":1,"kcal":438,"proteina":28,"hidratos":43,"grasa":16,"kcal_fat":900,"ingredientes":[{"nombre":"patata","g":250},{"nombre":"aceite de oliva","g":5},{"nombre":"huevo","g":110},{"nombre":"jamón serrano sin tocino","g":30}],"extras":"sal, pimentón","pasos":["Corta las patatas en rodajas finas o bastones y freidora a 200 °C, 18-20 minutos con el aceite.","Haz los huevos a la plancha con la yema líquida.","Pon los huevos sobre las patatas con el jamón y rómpelos con el tenedor delante de todos."],"id":46,"emoji":"🍳","momento":["comida","cena"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/46.jpg","video":""},{"nombre":"Tortilla de patatas fit","version_de":"tortilla de patatas frita en aceite (misma ración)","categoria":"salado","minutos":25,"raciones":2,"kcal":407,"proteina":25,"hidratos":40,"grasa":16,"kcal_fat":700,"ingredientes":[{"nombre":"patata","g":400},{"nombre":"cebolla","g":100},{"nombre":"aceite de oliva","g":10},{"nombre":"huevo","g":220},{"nombre":"claras de huevo","g":120}],"extras":"sal","pasos":["Corta patata y cebolla finas y hazlas en el microondas 8-10 minutos (tapadas) o en la freidora, hasta que estén blandas.","Bate huevos y claras con sal y mezcla con la patata.","Cuaja en sartén antiadherente con el aceite, a fuego medio, 4 minutos.","Dale la vuelta con un plato y 2-3 minutos más."],"id":47,"emoji":"🥔","momento":["comida","cena"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/47.jpg","video":""},{"nombre":"Berenjenas a la parmesana","version_de":"berenjenas a la parmesana fritas","categoria":"salado","minutos":25,"raciones":1,"kcal":243,"proteina":16,"hidratos":25,"grasa":10,"kcal_fat":700,"ingredientes":[{"nombre":"berenjena","g":300},{"nombre":"aceite de oliva","g":3},{"nombre":"tomate triturado","g":120},{"nombre":"mozzarella light rallada","g":40},{"nombre":"parmesano rallado","g":10}],"extras":"albahaca, orégano, ajo, sal","pasos":["Corta la berenjena en rodajas, pinta con el aceite y freidora a 200 °C, 8 minutos.","Calienta el tomate con ajo, orégano y sal.","Monta capas en una fuente: berenjena, tomate y mozzarella.","Parmesano por encima y gratina 6 minutos a 200 °C."],"id":48,"emoji":"🍆","momento":["comida","cena"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/48.jpg","video":""},{"nombre":"Crema de calabacín con queso","version_de":"crema de verduras con nata","categoria":"salado","minutos":20,"raciones":2,"kcal":161,"proteina":9,"hidratos":26,"grasa":3,"kcal_fat":350,"ingredientes":[{"nombre":"calabacín","g":500},{"nombre":"patata","g":150},{"nombre":"cebolla","g":80},{"nombre":"aceite de oliva","g":5},{"nombre":"queso fresco batido 0%","g":100}],"extras":"sal, pimienta, nuez moscada","pasos":["Trocea calabacín, patata y cebolla.","Cuécelos 15 minutos con agua justa para cubrir y sal.","Tritura con el queso batido, la pimienta y la nuez moscada.","Sirve con un hilo del aceite por encima."],"id":49,"emoji":"🥣","momento":["cena","comida"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/49.jpg","video":""},{"nombre":"Ensalada César fit","version_de":"ensalada César de restaurante","categoria":"salado","minutos":15,"raciones":1,"kcal":291,"proteina":40,"hidratos":18,"grasa":6,"kcal_fat":650,"ingredientes":[{"nombre":"pechuga de pollo","g":120},{"nombre":"lechuga","g":120},{"nombre":"pan integral de molde","g":30},{"nombre":"parmesano rallado","g":10},{"nombre":"yogur griego 0%","g":40},{"nombre":"mostaza","g":5}],"extras":"ajo, limón, pimienta, sal","pasos":["Haz el pollo a la plancha y córtalo en tiras.","Corta el pan en dados y tuéstalo en la freidora 4 minutos: picatostes sin aceite.","Salsa: yogur, mostaza, ajo, limón y la mitad del parmesano.","Mezcla la lechuga con la salsa y pon encima el pollo, los picatostes y el resto del parmesano."],"id":50,"emoji":"🥗","momento":["comida","cena"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/50.jpg","video":""},{"nombre":"Hummus con crudités","version_de":"hummus de bar con pan de pita frito","categoria":"salado","minutos":10,"raciones":1,"kcal":267,"proteina":13,"hidratos":35,"grasa":9,"kcal_fat":500,"ingredientes":[{"nombre":"garbanzos cocidos","g":120},{"nombre":"yogur griego 0%","g":30},{"nombre":"aceite de oliva","g":5},{"nombre":"zanahoria","g":80},{"nombre":"pepino","g":80},{"nombre":"pimiento","g":60}],"extras":"ajo, limón, comino, pimentón, sal","pasos":["Tritura los garbanzos con el yogur, ajo, limón, comino, sal y un poco de agua hasta que quede cremoso.","Corta zanahoria, pepino y pimiento en bastones.","Sirve el hummus con el aceite y el pimentón por encima."],"id":51,"emoji":"🥕","momento":["merienda","extra"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/51.jpg","video":""},{"nombre":"Aros de cebolla al horno","version_de":"ración de aros de cebolla fritos","categoria":"salado","minutos":20,"raciones":1,"kcal":263,"proteina":13,"hidratos":49,"grasa":2,"kcal_fat":450,"ingredientes":[{"nombre":"cebolla","g":200},{"nombre":"claras de huevo","g":60},{"nombre":"pan rallado integral","g":30},{"nombre":"copos de maíz sin azúcar","g":10},{"nombre":"ketchup sin azúcar","g":20}],"extras":"pimentón, ajo en polvo, sal","pasos":["Corta la cebolla en rodajas gruesas y separa los aros.","Mezcla el pan rallado con los copos machacados y las especias.","Pasa los aros por las claras y el rebozado.","Freidora de aire a 200 °C, 8-10 minutos, en una sola capa."],"id":52,"emoji":"🧅","momento":["extra"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/52.jpg","video":""},{"nombre":"Chips de calabacín crujientes","version_de":"bolsa de patatas fritas","categoria":"salado","minutos":20,"raciones":1,"kcal":162,"proteina":8,"hidratos":18,"grasa":7,"kcal_fat":530,"ingredientes":[{"nombre":"calabacín","g":250},{"nombre":"aceite de oliva","g":3},{"nombre":"pan rallado integral","g":15},{"nombre":"parmesano rallado","g":10}],"extras":"pimentón, sal, ajo en polvo","pasos":["Corta el calabacín en rodajas muy finas (mejor con mandolina) y sécalas con papel.","Mézclalas con el aceite, el pan rallado, el parmesano y las especias.","Freidora de aire a 180 °C, 12-15 minutos, agitando cada 5 minutos, hasta que estén doradas."],"id":53,"emoji":"🥒","momento":["extra","merienda"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/53.jpg","video":""},{"nombre":"Tarta de chocolate fit","version_de":"porción de tarta de chocolate","categoria":"dulce","minutos":25,"raciones":4,"kcal":162,"proteina":11,"hidratos":13,"grasa":7,"kcal_fat":500,"ingredientes":[{"nombre":"huevo","g":110},{"nombre":"harina de avena","g":60},{"nombre":"cacao puro en polvo","g":25},{"nombre":"yogur griego 0%","g":125},{"nombre":"leche desnatada","g":50},{"nombre":"chocolate negro 85%","g":20}],"extras":"edulcorante, levadura química, vainilla","pasos":["Bate huevos, yogur, leche, edulcorante y vainilla.","Añade la harina de avena, el cacao y la levadura.","Vierte en un molde pequeño y freidora a 160 °C 20 minutos (o horno 180 °C, 25 minutos).","Funde el chocolate y échalo por encima. Corta en 4."],"id":54,"emoji":"🍫","momento":["merienda"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/54.jpg","video":""},{"nombre":"Donuts de avena al horno","version_de":"donut glaseado de chocolate","categoria":"dulce","minutos":20,"raciones":4,"kcal":132,"proteina":7,"hidratos":14,"grasa":5,"kcal_fat":300,"ingredientes":[{"nombre":"harina de avena","g":80},{"nombre":"huevo","g":55},{"nombre":"yogur griego 0%","g":80},{"nombre":"leche desnatada","g":40},{"nombre":"chocolate negro 85%","g":15}],"extras":"edulcorante, levadura química, canela","pasos":["Mezcla harina de avena, huevo, yogur, leche, edulcorante, canela y levadura.","Rellena un molde de donuts de silicona.","Freidora a 170 °C, 10-12 minutos (o horno 180 °C, 15 minutos).","Funde el chocolate y moja la parte de arriba. Ración = 1 donut."],"id":55,"emoji":"🍩","momento":["desayuno","merienda"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/55.jpg","video":""},{"nombre":"Tiramisú fit en vaso","version_de":"porción de tiramisú","categoria":"dulce","minutos":10,"raciones":1,"kcal":228,"proteina":23,"hidratos":27,"grasa":3,"kcal_fat":450,"ingredientes":[{"nombre":"copos de avena","g":30},{"nombre":"queso fresco batido 0%","g":150},{"nombre":"yogur griego 0%","g":60},{"nombre":"cacao puro en polvo","g":5}],"extras":"café, edulcorante, vainilla","pasos":["Empapa la avena en un chorrito de café frío: será el «bizcocho».","Mezcla el queso batido, el yogur, el edulcorante y la vainilla.","Monta en un vaso: avena con café, crema, avena, crema.","Cacao espolvoreado por encima. Mejor 30 minutos en la nevera."],"id":56,"emoji":"☕","momento":["merienda","desayuno"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/56.jpg","video":""},{"nombre":"Churros al horno con chocolate","version_de":"ración de churros con chocolate","categoria":"dulce","minutos":25,"raciones":2,"kcal":331,"proteina":15,"hidratos":38,"grasa":12,"kcal_fat":700,"ingredientes":[{"nombre":"harina de avena","g":100},{"nombre":"huevo","g":55},{"nombre":"leche desnatada","g":200},{"nombre":"cacao puro en polvo","g":10},{"nombre":"chocolate negro 85%","g":20}],"extras":"canela, edulcorante, una pizca de sal","pasos":["Calienta 80 g de la leche con la sal, añade la harina de avena y remueve hasta formar una masa; templa y añade el huevo.","Mete la masa en una manga con boquilla de estrella y haz churros sobre papel.","Freidora a 190 °C, 10-12 minutos, y pásalos por canela y edulcorante.","Chocolate: calienta el resto de la leche con el cacao y el chocolate, removiendo hasta que espese."],"id":57,"emoji":"🍫","momento":["merienda","desayuno"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/57.jpg","video":""},{"nombre":"Gofres de avena con fresas","version_de":"gofre con nata y chocolate","categoria":"dulce","minutos":15,"raciones":1,"kcal":352,"proteina":26,"hidratos":39,"grasa":9,"kcal_fat":600,"ingredientes":[{"nombre":"copos de avena","g":50},{"nombre":"huevo","g":55},{"nombre":"claras de huevo","g":60},{"nombre":"yogur griego 0%","g":50},{"nombre":"fresas","g":80}],"extras":"canela, edulcorante, levadura química","pasos":["Tritura avena, huevo, claras, canela, edulcorante y una pizca de levadura.","Hazlos en la gofrera (o en una sandwichera) 4-5 minutos.","Sirve con el yogur y las fresas por encima."],"id":58,"emoji":"🧇","momento":["desayuno","merienda"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/58.jpg","video":""},{"nombre":"Bombones de dátil y chocolate","version_de":"4 bombones de praliné","categoria":"dulce","minutos":15,"raciones":1,"kcal":175,"proteina":4,"hidratos":23,"grasa":8,"kcal_fat":300,"ingredientes":[{"nombre":"dátiles","g":25},{"nombre":"almendra molida","g":8},{"nombre":"cacao puro en polvo","g":5},{"nombre":"chocolate negro 85%","g":8}],"extras":"una pizca de sal","pasos":["Tritura los dátiles sin hueso con la almendra molida y el cacao hasta formar una pasta.","Haz 4 bolitas.","Báñalas en el chocolate fundido con un tenedor.","10 minutos en el congelador."],"id":59,"emoji":"🍬","momento":["merienda"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/59.jpg","video":""},{"nombre":"Polos de mango y yogur","version_de":"helado de mango de heladería","categoria":"dulce","minutos":10,"raciones":2,"kcal":82,"proteina":6,"hidratos":15,"grasa":0,"kcal_fat":300,"ingredientes":[{"nombre":"mango","g":150},{"nombre":"yogur griego 0%","g":100},{"nombre":"miel","g":5}],"extras":"lima, edulcorante (opcional)","pasos":["Tritura el mango con unas gotas de lima.","Mezcla el yogur con la miel.","Rellena los moldes de polo alternando capas de mango y yogur.","Congela al menos 4 horas (o toda la noche). Ración = 2 polos."],"id":60,"emoji":"🥭","momento":["merienda"],"foto":"https://nice507-sys.github.io/parecefat-datos/fotos/60.jpg","video":""}]}
+{
+ "version": 3,
+ "recetas": [
+  {
+   "nombre": "Hamburguesa smash fit",
+   "version_de": "hamburguesa doble con queso",
+   "categoria": "salado",
+   "minutos": 15,
+   "raciones": 1,
+   "kcal": 430,
+   "proteina": 46,
+   "hidratos": 33,
+   "grasa": 13,
+   "kcal_fat": 750,
+   "ingredientes": [
+    {
+     "nombre": "carne picada de ternera (5 % de grasa)",
+     "g": 150
+    },
+    {
+     "nombre": "pan de hamburguesa integral",
+     "g": 60
+    },
+    {
+     "nombre": "queso en lonchas light",
+     "g": 20
+    },
+    {
+     "nombre": "lechuga",
+     "g": 15
+    },
+    {
+     "nombre": "tomate",
+     "g": 40
+    },
+    {
+     "nombre": "cebolla",
+     "g": 20
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 30
+    },
+    {
+     "nombre": "mostaza",
+     "g": 5
+    },
+    {
+     "nombre": "pepinillos",
+     "g": 15
+    }
+   ],
+   "extras": "sal, pimienta",
+   "pasos": [
+    "Haz 2 bolas de 75 g y aplástalas fuerte en la sartén muy caliente, sin aceite.",
+    "Sal y pimienta; 2 minutos por lado. Pon el queso encima al dar la vuelta.",
+    "Mezcla yogur y mostaza para la salsa.",
+    "Tuesta el pan y monta: salsa, lechuga, carne con queso, tomate, cebolla y pepinillos."
+   ],
+   "id": 1,
+   "emoji": "🍔",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Patatas «fritas» en freidora de aire",
+   "version_de": "patatas fritas grandes",
+   "categoria": "salado",
+   "minutos": 20,
+   "raciones": 1,
+   "kcal": 275,
+   "proteina": 6,
+   "hidratos": 51,
+   "grasa": 5,
+   "kcal_fat": 500,
+   "ingredientes": [
+    {
+     "nombre": "patata",
+     "g": 300
+    },
+    {
+     "nombre": "aceite de oliva",
+     "g": 5
+    }
+   ],
+   "extras": "sal, pimentón, ajo en polvo",
+   "pasos": [
+    "Corta las patatas en bastones y sécalas bien con papel.",
+    "Mézclalas con el aceite y las especias.",
+    "Freidora de aire a 200 °C, 15-18 minutos, agitando a la mitad."
+   ],
+   "id": 2,
+   "emoji": "🍟",
+   "momento": [
+    "extra"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Pizza de wrap crujiente",
+   "version_de": "dos porciones de pizza de pepperoni",
+   "categoria": "salado",
+   "minutos": 12,
+   "raciones": 1,
+   "kcal": 310,
+   "proteina": 23,
+   "hidratos": 34,
+   "grasa": 9,
+   "kcal_fat": 650,
+   "ingredientes": [
+    {
+     "nombre": "tortilla de trigo integral (wrap)",
+     "g": 60
+    },
+    {
+     "nombre": "tomate triturado",
+     "g": 50
+    },
+    {
+     "nombre": "mozzarella light rallada",
+     "g": 40
+    },
+    {
+     "nombre": "pavo en lonchas",
+     "g": 40
+    },
+    {
+     "nombre": "champiñones",
+     "g": 30
+    }
+   ],
+   "extras": "orégano",
+   "pasos": [
+    "Tuesta el wrap 2 minutos en la freidora o el horno para que quede crujiente.",
+    "Pon el tomate, el orégano, la mozzarella, el pavo y los champiñones.",
+    "6-7 minutos a 190 °C hasta que el queso burbujee."
+   ],
+   "id": 3,
+   "emoji": "🍕",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Nuggets crujientes con copos de maíz",
+   "version_de": "9 nuggets de cadena con salsa",
+   "categoria": "salado",
+   "minutos": 20,
+   "raciones": 1,
+   "kcal": 339,
+   "proteina": 48,
+   "hidratos": 27,
+   "grasa": 3,
+   "kcal_fat": 480,
+   "ingredientes": [
+    {
+     "nombre": "pechuga de pollo",
+     "g": 180
+    },
+    {
+     "nombre": "claras de huevo",
+     "g": 40
+    },
+    {
+     "nombre": "copos de maíz sin azúcar",
+     "g": 30
+    },
+    {
+     "nombre": "ketchup sin azúcar",
+     "g": 20
+    }
+   ],
+   "extras": "sal, pimentón, ajo en polvo",
+   "pasos": [
+    "Corta el pollo en trozos y sazónalo.",
+    "Machaca los copos de maíz dentro de una bolsa.",
+    "Pasa el pollo por las claras y luego por los copos.",
+    "Freidora de aire a 200 °C, 10-12 minutos, girando a la mitad."
+   ],
+   "id": 4,
+   "emoji": "🍗",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Durum de pollo estilo kebab",
+   "version_de": "durum de kebab",
+   "categoria": "salado",
+   "minutos": 15,
+   "raciones": 1,
+   "kcal": 394,
+   "proteina": 46,
+   "hidratos": 35,
+   "grasa": 7,
+   "kcal_fat": 900,
+   "ingredientes": [
+    {
+     "nombre": "pechuga de pollo",
+     "g": 150
+    },
+    {
+     "nombre": "tortilla de trigo integral (wrap)",
+     "g": 60
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 50
+    },
+    {
+     "nombre": "lechuga",
+     "g": 30
+    },
+    {
+     "nombre": "tomate",
+     "g": 40
+    },
+    {
+     "nombre": "cebolla",
+     "g": 20
+    }
+   ],
+   "extras": "comino, pimentón, ajo, orégano, zumo de limón",
+   "pasos": [
+    "Corta el pollo en tiras finas y adóbalo con las especias y el limón.",
+    "Hazlo en la sartén muy caliente hasta que se dore.",
+    "Salsa: yogur con ajo y una pizca de sal.",
+    "Rellena el wrap, enróllalo apretado y márcalo en la sartén."
+   ],
+   "id": 5,
+   "emoji": "🌯",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Burrito fit de pollo y frijoles",
+   "version_de": "burrito de cadena",
+   "categoria": "salado",
+   "minutos": 20,
+   "raciones": 1,
+   "kcal": 572,
+   "proteina": 49,
+   "hidratos": 67,
+   "grasa": 9,
+   "kcal_fat": 1000,
+   "ingredientes": [
+    {
+     "nombre": "pechuga de pollo",
+     "g": 120
+    },
+    {
+     "nombre": "tortilla de trigo integral (wrap)",
+     "g": 60
+    },
+    {
+     "nombre": "arroz basmati (en crudo)",
+     "g": 30
+    },
+    {
+     "nombre": "frijoles negros cocidos",
+     "g": 60
+    },
+    {
+     "nombre": "maíz dulce",
+     "g": 30
+    },
+    {
+     "nombre": "mozzarella light rallada",
+     "g": 20
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 30
+    }
+   ],
+   "extras": "comino, pimentón, lima",
+   "pasos": [
+    "Cuece el arroz (o usa uno ya cocido).",
+    "Haz el pollo en dados con comino y pimentón.",
+    "Rellena el wrap con arroz, frijoles, maíz, pollo, queso y yogur.",
+    "Ciérralo y dóralo en la sartén por la parte del cierre."
+   ],
+   "id": 6,
+   "emoji": "🌯",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Pollo frito crujiente al horno",
+   "version_de": "3 piezas de pollo frito",
+   "categoria": "salado",
+   "minutos": 25,
+   "raciones": 1,
+   "kcal": 396,
+   "proteina": 55,
+   "hidratos": 32,
+   "grasa": 4,
+   "kcal_fat": 750,
+   "ingredientes": [
+    {
+     "nombre": "pechuga de pollo",
+     "g": 200
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 50
+    },
+    {
+     "nombre": "pan rallado integral",
+     "g": 25
+    },
+    {
+     "nombre": "copos de maíz sin azúcar",
+     "g": 15
+    }
+   ],
+   "extras": "pimentón, ajo, cebolla en polvo, orégano, pimienta, sal",
+   "pasos": [
+    "Marina el pollo en yogur con la mitad de las especias (mejor 30 min, vale con 5).",
+    "Mezcla pan rallado, copos machacados y el resto de especias.",
+    "Reboza bien y aprieta para que se pegue.",
+    "Freidora de aire a 190 °C, 15 minutos, girando a la mitad."
+   ],
+   "id": 7,
+   "emoji": "🍗",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Mac & cheese ligero",
+   "version_de": "mac & cheese de restaurante",
+   "categoria": "salado",
+   "minutos": 15,
+   "raciones": 1,
+   "kcal": 361,
+   "proteina": 25,
+   "hidratos": 52,
+   "grasa": 5,
+   "kcal_fat": 800,
+   "ingredientes": [
+    {
+     "nombre": "pasta integral (en crudo)",
+     "g": 70
+    },
+    {
+     "nombre": "queso fresco batido 0%",
+     "g": 100
+    },
+    {
+     "nombre": "mozzarella light rallada",
+     "g": 30
+    },
+    {
+     "nombre": "leche desnatada",
+     "g": 50
+    },
+    {
+     "nombre": "mostaza",
+     "g": 5
+    }
+   ],
+   "extras": "sal, pimienta, pimentón",
+   "pasos": [
+    "Cuece la pasta.",
+    "En un cazo a fuego bajo mezcla queso batido, leche, mozzarella y mostaza hasta que esté cremoso.",
+    "Junta con la pasta y espolvorea pimentón."
+   ],
+   "id": 8,
+   "emoji": "🧀",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Carbonara fit sin nata",
+   "version_de": "carbonara de restaurante",
+   "categoria": "salado",
+   "minutos": 15,
+   "raciones": 1,
+   "kcal": 431,
+   "proteina": 33,
+   "hidratos": 47,
+   "grasa": 11,
+   "kcal_fat": 850,
+   "ingredientes": [
+    {
+     "nombre": "pasta integral (en crudo)",
+     "g": 70
+    },
+    {
+     "nombre": "huevo",
+     "g": 55
+    },
+    {
+     "nombre": "claras de huevo",
+     "g": 30
+    },
+    {
+     "nombre": "pavo en lonchas",
+     "g": 50
+    },
+    {
+     "nombre": "parmesano rallado",
+     "g": 10
+    }
+   ],
+   "extras": "pimienta negra",
+   "pasos": [
+    "Cuece la pasta y guarda un poco del agua.",
+    "Dora el pavo en tiras en la sartén.",
+    "Bate huevo, claras, parmesano y mucha pimienta.",
+    "Fuera del fuego, mezcla pasta, pavo y huevo con un chorrito de agua de cocción hasta que quede cremosa."
+   ],
+   "id": 9,
+   "emoji": "🍝",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Lasaña de calabacín",
+   "version_de": "lasaña de carne",
+   "categoria": "salado",
+   "minutos": 25,
+   "raciones": 2,
+   "kcal": 308,
+   "proteina": 41,
+   "hidratos": 15,
+   "grasa": 10,
+   "kcal_fat": 700,
+   "ingredientes": [
+    {
+     "nombre": "carne picada de ternera (5 % de grasa)",
+     "g": 250
+    },
+    {
+     "nombre": "tomate triturado",
+     "g": 200
+    },
+    {
+     "nombre": "calabacín",
+     "g": 300
+    },
+    {
+     "nombre": "cebolla",
+     "g": 60
+    },
+    {
+     "nombre": "queso fresco batido 0%",
+     "g": 150
+    },
+    {
+     "nombre": "mozzarella light rallada",
+     "g": 60
+    }
+   ],
+   "extras": "sal, pimienta, orégano",
+   "pasos": [
+    "Corta el calabacín en láminas finas a lo largo.",
+    "Sofríe cebolla y carne; añade el tomate y el orégano 5 minutos.",
+    "Monta capas: calabacín, carne, queso batido; repite.",
+    "Mozzarella encima y horno o freidora a 200 °C, 12-15 minutos."
+   ],
+   "id": 10,
+   "emoji": "🍝",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Sándwich mixto gratinado",
+   "version_de": "croque monsieur con bechamel",
+   "categoria": "salado",
+   "minutos": 10,
+   "raciones": 1,
+   "kcal": 277,
+   "proteina": 24,
+   "hidratos": 28,
+   "grasa": 7,
+   "kcal_fat": 600,
+   "ingredientes": [
+    {
+     "nombre": "pan integral de molde",
+     "g": 60
+    },
+    {
+     "nombre": "pavo en lonchas",
+     "g": 40
+    },
+    {
+     "nombre": "queso en lonchas light",
+     "g": 20
+    },
+    {
+     "nombre": "queso fresco batido 0%",
+     "g": 30
+    },
+    {
+     "nombre": "mozzarella light rallada",
+     "g": 15
+    }
+   ],
+   "extras": "pimienta, nuez moscada",
+   "pasos": [
+    "Monta el sándwich con pavo y queso.",
+    "Unta por encima el queso batido con pimienta y nuez moscada (falsa bechamel).",
+    "Mozzarella encima y freidora o horno a 200 °C, 6-8 minutos."
+   ],
+   "id": 11,
+   "emoji": "🥪",
+   "momento": [
+    "desayuno",
+    "cena"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Nachos fit con carne",
+   "version_de": "nachos con queso de bar",
+   "categoria": "salado",
+   "minutos": 15,
+   "raciones": 1,
+   "kcal": 435,
+   "proteina": 36,
+   "hidratos": 34,
+   "grasa": 17,
+   "kcal_fat": 900,
+   "ingredientes": [
+    {
+     "nombre": "tortilla de trigo integral (wrap)",
+     "g": 60
+    },
+    {
+     "nombre": "carne picada de ternera (5 % de grasa)",
+     "g": 100
+    },
+    {
+     "nombre": "tomate triturado",
+     "g": 50
+    },
+    {
+     "nombre": "mozzarella light rallada",
+     "g": 30
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 30
+    },
+    {
+     "nombre": "aguacate",
+     "g": 30
+    }
+   ],
+   "extras": "comino, pimentón, sal",
+   "pasos": [
+    "Corta el wrap en triángulos y tuéstalos en la freidora 5 minutos a 180 °C.",
+    "Haz la carne con el tomate y las especias.",
+    "Pon los triángulos en un plato, la carne y el queso; gratina 3 minutos.",
+    "Termina con yogur y aguacate en dados."
+   ],
+   "id": 12,
+   "emoji": "🌮",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Perrito caliente fit",
+   "version_de": "hot dog con salsas",
+   "categoria": "salado",
+   "minutos": 10,
+   "raciones": 1,
+   "kcal": 299,
+   "proteina": 17,
+   "hidratos": 34,
+   "grasa": 10,
+   "kcal_fat": 450,
+   "ingredientes": [
+    {
+     "nombre": "salchicha de pavo",
+     "g": 80
+    },
+    {
+     "nombre": "pan de perrito integral",
+     "g": 60
+    },
+    {
+     "nombre": "cebolla",
+     "g": 30
+    },
+    {
+     "nombre": "mostaza",
+     "g": 10
+    },
+    {
+     "nombre": "ketchup sin azúcar",
+     "g": 15
+    }
+   ],
+   "extras": "",
+   "pasos": [
+    "Dora la salchicha en la sartén.",
+    "Pocha la cebolla en tiras con un poco de agua.",
+    "Monta el perrito con cebolla, ketchup y mostaza."
+   ],
+   "id": 13,
+   "emoji": "🌭",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Fajitas de pollo y pimientos",
+   "version_de": "dos fajitas de restaurante",
+   "categoria": "salado",
+   "minutos": 15,
+   "raciones": 1,
+   "kcal": 470,
+   "proteina": 46,
+   "hidratos": 50,
+   "grasa": 8,
+   "kcal_fat": 700,
+   "ingredientes": [
+    {
+     "nombre": "pechuga de pollo",
+     "g": 150
+    },
+    {
+     "nombre": "tortilla de trigo integral (wrap)",
+     "g": 80
+    },
+    {
+     "nombre": "pimiento",
+     "g": 100
+    },
+    {
+     "nombre": "cebolla",
+     "g": 50
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 30
+    }
+   ],
+   "extras": "comino, pimentón, ajo, lima",
+   "pasos": [
+    "Corta pollo, pimientos y cebolla en tiras.",
+    "Saltéalo todo en la sartén muy caliente con las especias.",
+    "Calienta las tortillas y rellena; yogur y lima por encima."
+   ],
+   "id": 14,
+   "emoji": "🫑",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Arroz tres delicias fit",
+   "version_de": "arroz tres delicias de restaurante",
+   "categoria": "salado",
+   "minutos": 15,
+   "raciones": 1,
+   "kcal": 395,
+   "proteina": 33,
+   "hidratos": 48,
+   "grasa": 7,
+   "kcal_fat": 700,
+   "ingredientes": [
+    {
+     "nombre": "arroz basmati (en crudo)",
+     "g": 50
+    },
+    {
+     "nombre": "coliflor",
+     "g": 100
+    },
+    {
+     "nombre": "huevo",
+     "g": 55
+    },
+    {
+     "nombre": "gambas peladas",
+     "g": 60
+    },
+    {
+     "nombre": "pavo en lonchas",
+     "g": 30
+    },
+    {
+     "nombre": "guisantes",
+     "g": 40
+    },
+    {
+     "nombre": "salsa de soja",
+     "g": 10
+    }
+   ],
+   "extras": "",
+   "pasos": [
+    "Cuece el arroz y ralla la coliflor (o tritúrala hasta que parezca arroz).",
+    "Haz el huevo revuelto en la sartén y resérvalo.",
+    "Saltea gambas, pavo y guisantes; añade arroz y coliflor.",
+    "Junta con el huevo y la soja, 2 minutos más."
+   ],
+   "id": 15,
+   "emoji": "🍚",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Hamburguesa de pollo crispy",
+   "version_de": "hamburguesa de pollo crujiente de cadena",
+   "categoria": "salado",
+   "minutos": 20,
+   "raciones": 1,
+   "kcal": 455,
+   "proteina": 48,
+   "hidratos": 50,
+   "grasa": 5,
+   "kcal_fat": 700,
+   "ingredientes": [
+    {
+     "nombre": "pechuga de pollo",
+     "g": 150
+    },
+    {
+     "nombre": "claras de huevo",
+     "g": 30
+    },
+    {
+     "nombre": "copos de maíz sin azúcar",
+     "g": 25
+    },
+    {
+     "nombre": "pan de hamburguesa integral",
+     "g": 60
+    },
+    {
+     "nombre": "lechuga",
+     "g": 15
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 30
+    },
+    {
+     "nombre": "mostaza",
+     "g": 5
+    }
+   ],
+   "extras": "pimentón, ajo, sal",
+   "pasos": [
+    "Abre la pechuga en libro y sazónala.",
+    "Pásala por claras y copos de maíz machacados.",
+    "Freidora de aire a 200 °C, 12 minutos.",
+    "Monta con lechuga y salsa de yogur y mostaza."
+   ],
+   "id": 16,
+   "emoji": "🍔",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Patatas bravas con alioli de yogur",
+   "version_de": "ración de bravas de bar",
+   "categoria": "salado",
+   "minutos": 20,
+   "raciones": 1,
+   "kcal": 278,
+   "proteina": 10,
+   "hidratos": 47,
+   "grasa": 6,
+   "kcal_fat": 650,
+   "ingredientes": [
+    {
+     "nombre": "patata",
+     "g": 250
+    },
+    {
+     "nombre": "aceite de oliva",
+     "g": 5
+    },
+    {
+     "nombre": "tomate triturado",
+     "g": 60
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 40
+    }
+   ],
+   "extras": "pimentón picante, pimentón dulce, ajo, sal",
+   "pasos": [
+    "Corta las patatas en dados y hazlas en la freidora con el aceite, 15-18 minutos a 200 °C.",
+    "Brava: tomate con los dos pimentones 5 minutos en un cazo.",
+    "Alioli: yogur con ajo rallado y sal.",
+    "Sirve con las dos salsas por encima."
+   ],
+   "id": 17,
+   "emoji": "🥔",
+   "momento": [
+    "extra"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Quesadilla de pollo",
+   "version_de": "quesadilla de restaurante",
+   "categoria": "salado",
+   "minutos": 10,
+   "raciones": 1,
+   "kcal": 358,
+   "proteina": 35,
+   "hidratos": 34,
+   "grasa": 9,
+   "kcal_fat": 800,
+   "ingredientes": [
+    {
+     "nombre": "tortilla de trigo integral (wrap)",
+     "g": 60
+    },
+    {
+     "nombre": "pechuga de pollo",
+     "g": 100
+    },
+    {
+     "nombre": "mozzarella light rallada",
+     "g": 30
+    },
+    {
+     "nombre": "pimiento",
+     "g": 40
+    },
+    {
+     "nombre": "cebolla",
+     "g": 20
+    }
+   ],
+   "extras": "comino, pimentón",
+   "pasos": [
+    "Haz el pollo en tiras con las especias, el pimiento y la cebolla.",
+    "Ponlo en media tortilla con el queso y dóblala.",
+    "Dórala 2 minutos por lado en la sartén y corta en triángulos."
+   ],
+   "id": 18,
+   "emoji": "🧀",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Pan de ajo con queso",
+   "version_de": "pan de ajo con queso de pizzería",
+   "categoria": "salado",
+   "minutos": 10,
+   "raciones": 1,
+   "kcal": 226,
+   "proteina": 12,
+   "hidratos": 26,
+   "grasa": 8,
+   "kcal_fat": 500,
+   "ingredientes": [
+    {
+     "nombre": "pan integral de molde",
+     "g": 60
+    },
+    {
+     "nombre": "mozzarella light rallada",
+     "g": 30
+    },
+    {
+     "nombre": "aceite de oliva",
+     "g": 3
+    }
+   ],
+   "extras": "ajo, perejil",
+   "pasos": [
+    "Mezcla el aceite con ajo picado y perejil.",
+    "Píntalo sobre el pan y pon la mozzarella.",
+    "Freidora o horno a 200 °C, 5-6 minutos."
+   ],
+   "id": 19,
+   "emoji": "🥖",
+   "momento": [
+    "extra"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Wrap crujiente de atún",
+   "version_de": "sándwich de atún con mayonesa",
+   "categoria": "salado",
+   "minutos": 10,
+   "raciones": 1,
+   "kcal": 322,
+   "proteina": 30,
+   "hidratos": 37,
+   "grasa": 6,
+   "kcal_fat": 550,
+   "ingredientes": [
+    {
+     "nombre": "tortilla de trigo integral (wrap)",
+     "g": 60
+    },
+    {
+     "nombre": "atún al natural escurrido",
+     "g": 80
+    },
+    {
+     "nombre": "queso fresco batido 0%",
+     "g": 40
+    },
+    {
+     "nombre": "maíz dulce",
+     "g": 30
+    },
+    {
+     "nombre": "lechuga",
+     "g": 20
+    },
+    {
+     "nombre": "tomate",
+     "g": 40
+    }
+   ],
+   "extras": "sal, pimienta, limón",
+   "pasos": [
+    "Mezcla atún, queso batido (en lugar de mayonesa), limón y pimienta.",
+    "Rellena el wrap con lechuga, tomate, maíz y el atún.",
+    "Ciérralo y dóralo en la sartén por los dos lados."
+   ],
+   "id": 20,
+   "emoji": "🌯",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Brownie fit de chocolate",
+   "version_de": "porción de brownie de pastelería",
+   "categoria": "dulce",
+   "minutos": 25,
+   "raciones": 4,
+   "kcal": 174,
+   "proteina": 9,
+   "hidratos": 19,
+   "grasa": 7,
+   "kcal_fat": 450,
+   "ingredientes": [
+    {
+     "nombre": "plátano",
+     "g": 120
+    },
+    {
+     "nombre": "huevo",
+     "g": 110
+    },
+    {
+     "nombre": "harina de avena",
+     "g": 60
+    },
+    {
+     "nombre": "cacao puro en polvo",
+     "g": 25
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 60
+    },
+    {
+     "nombre": "chocolate negro 85%",
+     "g": 20
+    }
+   ],
+   "extras": "edulcorante al gusto, 1 cucharadita de levadura química",
+   "pasos": [
+    "Tritura plátano, huevos, yogur, avena, cacao, levadura y edulcorante.",
+    "Añade el chocolate picado y vierte en un molde pequeño.",
+    "Freidora de aire a 160 °C 15-18 minutos (o horno 180 °C, 20 minutos).",
+    "Déjalo enfriar antes de cortar en 4."
+   ],
+   "id": 21,
+   "emoji": "🍫",
+   "momento": [
+    "merienda"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Tortitas americanas proteicas",
+   "version_de": "3 tortitas con sirope y mantequilla",
+   "categoria": "dulce",
+   "minutos": 15,
+   "raciones": 1,
+   "kcal": 362,
+   "proteina": 25,
+   "hidratos": 45,
+   "grasa": 9,
+   "kcal_fat": 600,
+   "ingredientes": [
+    {
+     "nombre": "copos de avena",
+     "g": 40
+    },
+    {
+     "nombre": "huevo",
+     "g": 55
+    },
+    {
+     "nombre": "claras de huevo",
+     "g": 60
+    },
+    {
+     "nombre": "plátano",
+     "g": 60
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 50
+    },
+    {
+     "nombre": "fresas",
+     "g": 60
+    }
+   ],
+   "extras": "canela, una pizca de levadura",
+   "pasos": [
+    "Tritura avena, huevo, claras, plátano, canela y levadura.",
+    "Haz tortitas pequeñas en la sartén antiadherente a fuego medio.",
+    "Apila y termina con yogur y fresas."
+   ],
+   "id": 22,
+   "emoji": "🥞",
+   "momento": [
+    "desayuno"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Cheesecake fit en vaso",
+   "version_de": "porción de tarta de queso",
+   "categoria": "dulce",
+   "minutos": 10,
+   "raciones": 2,
+   "kcal": 177,
+   "proteina": 17,
+   "hidratos": 23,
+   "grasa": 2,
+   "kcal_fat": 450,
+   "ingredientes": [
+    {
+     "nombre": "queso fresco batido 0%",
+     "g": 200
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 125
+    },
+    {
+     "nombre": "copos de avena",
+     "g": 30
+    },
+    {
+     "nombre": "frutos rojos congelados",
+     "g": 100
+    },
+    {
+     "nombre": "miel",
+     "g": 10
+    }
+   ],
+   "extras": "edulcorante, canela, vainilla",
+   "pasos": [
+    "Tuesta la avena con canela en la sartén 2 minutos: será la base.",
+    "Mezcla queso batido, yogur, vainilla y edulcorante.",
+    "Calienta los frutos rojos con la miel hasta que hagan salsa.",
+    "Monta en vasos: base, crema y frutos rojos. Nevera si hay tiempo."
+   ],
+   "id": 23,
+   "emoji": "🍰",
+   "momento": [
+    "merienda"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Nice cream de plátano y cacahuete",
+   "version_de": "2 bolas de helado de chocolate",
+   "categoria": "dulce",
+   "minutos": 5,
+   "raciones": 1,
+   "kcal": 178,
+   "proteina": 5,
+   "hidratos": 30,
+   "grasa": 6,
+   "kcal_fat": 300,
+   "ingredientes": [
+    {
+     "nombre": "plátano",
+     "g": 120
+    },
+    {
+     "nombre": "mantequilla de cacahuete",
+     "g": 10
+    },
+    {
+     "nombre": "cacao puro en polvo",
+     "g": 5
+    }
+   ],
+   "extras": "",
+   "pasos": [
+    "Corta el plátano en rodajas y congélalo (de víspera).",
+    "Tritúralo con la mantequilla de cacahuete y el cacao hasta que quede cremoso.",
+    "Sirve al momento o 20 minutos en el congelador."
+   ],
+   "id": 24,
+   "emoji": "🍨",
+   "momento": [
+    "merienda"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Batido de chocolate proteico",
+   "version_de": "batido de chocolate de cadena",
+   "categoria": "dulce",
+   "minutos": 5,
+   "raciones": 1,
+   "kcal": 302,
+   "proteina": 34,
+   "hidratos": 38,
+   "grasa": 3,
+   "kcal_fat": 600,
+   "ingredientes": [
+    {
+     "nombre": "leche desnatada",
+     "g": 250
+    },
+    {
+     "nombre": "proteína whey de chocolate",
+     "g": 30
+    },
+    {
+     "nombre": "plátano",
+     "g": 100
+    },
+    {
+     "nombre": "cacao puro en polvo",
+     "g": 5
+    }
+   ],
+   "extras": "hielo",
+   "pasos": [
+    "Bate todo con hielo hasta que espese.",
+    "Sirve en vaso grande con una pizca de cacao por encima."
+   ],
+   "id": 25,
+   "emoji": "🥤",
+   "momento": [
+    "desayuno",
+    "merienda"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Crepes de avena con chocolate",
+   "version_de": "crepes de chocolate y nata",
+   "categoria": "dulce",
+   "minutos": 15,
+   "raciones": 1,
+   "kcal": 284,
+   "proteina": 20,
+   "hidratos": 31,
+   "grasa": 8,
+   "kcal_fat": 550,
+   "ingredientes": [
+    {
+     "nombre": "harina de avena",
+     "g": 30
+    },
+    {
+     "nombre": "huevo",
+     "g": 55
+    },
+    {
+     "nombre": "leche desnatada",
+     "g": 100
+    },
+    {
+     "nombre": "queso fresco batido 0%",
+     "g": 60
+    },
+    {
+     "nombre": "cacao puro en polvo",
+     "g": 5
+    },
+    {
+     "nombre": "fresas",
+     "g": 60
+    }
+   ],
+   "extras": "edulcorante",
+   "pasos": [
+    "Bate harina de avena, huevo y leche.",
+    "Haz 2-3 crepes finas en sartén antiadherente.",
+    "Relleno: queso batido con cacao y edulcorante; fresas en láminas.",
+    "Dobla en triángulo."
+   ],
+   "id": 26,
+   "emoji": "🥞",
+   "momento": [
+    "desayuno",
+    "merienda"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Bizcocho de taza en 2 minutos",
+   "version_de": "porción de bizcocho de chocolate",
+   "categoria": "dulce",
+   "minutos": 5,
+   "raciones": 1,
+   "kcal": 266,
+   "proteina": 14,
+   "hidratos": 23,
+   "grasa": 12,
+   "kcal_fat": 400,
+   "ingredientes": [
+    {
+     "nombre": "harina de avena",
+     "g": 30
+    },
+    {
+     "nombre": "huevo",
+     "g": 55
+    },
+    {
+     "nombre": "leche desnatada",
+     "g": 30
+    },
+    {
+     "nombre": "cacao puro en polvo",
+     "g": 8
+    },
+    {
+     "nombre": "chocolate negro 85%",
+     "g": 8
+    }
+   ],
+   "extras": "edulcorante, una pizca de levadura",
+   "pasos": [
+    "Mezcla todo en una taza grande con un tenedor.",
+    "Mete el trozo de chocolate en el centro.",
+    "Microondas 80-90 segundos."
+   ],
+   "id": 27,
+   "emoji": "☕",
+   "momento": [
+    "desayuno",
+    "merienda"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Galletas de avena y chocolate",
+   "version_de": "2 galletas grandes de chocolate",
+   "categoria": "dulce",
+   "minutos": 20,
+   "raciones": 4,
+   "kcal": 172,
+   "proteina": 5,
+   "hidratos": 23,
+   "grasa": 6,
+   "kcal_fat": 400,
+   "ingredientes": [
+    {
+     "nombre": "copos de avena",
+     "g": 100
+    },
+    {
+     "nombre": "plátano",
+     "g": 120
+    },
+    {
+     "nombre": "chocolate negro 85%",
+     "g": 20
+    },
+    {
+     "nombre": "mantequilla de cacahuete",
+     "g": 15
+    }
+   ],
+   "extras": "canela",
+   "pasos": [
+    "Chafa el plátano y mézclalo con la avena, la mantequilla de cacahuete y la canela.",
+    "Añade el chocolate picado.",
+    "Haz 8 galletas y hornea a 180 °C 12-15 minutos (o freidora 170 °C, 10 minutos).",
+    "Ración = 2 galletas."
+   ],
+   "id": 28,
+   "emoji": "🍪",
+   "momento": [
+    "desayuno",
+    "merienda"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Manzana asada con crumble",
+   "version_de": "porción de tarta de manzana",
+   "categoria": "dulce",
+   "minutos": 15,
+   "raciones": 1,
+   "kcal": 219,
+   "proteina": 9,
+   "hidratos": 43,
+   "grasa": 2,
+   "kcal_fat": 450,
+   "ingredientes": [
+    {
+     "nombre": "manzana",
+     "g": 180
+    },
+    {
+     "nombre": "copos de avena",
+     "g": 20
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 60
+    },
+    {
+     "nombre": "miel",
+     "g": 5
+    }
+   ],
+   "extras": "canela, edulcorante",
+   "pasos": [
+    "Corta la manzana en dados con canela y edulcorante.",
+    "Freidora o microondas hasta que esté blanda (microondas 3 minutos).",
+    "Tuesta la avena con canela y miel en la sartén.",
+    "Sirve con el crumble y el yogur."
+   ],
+   "id": 29,
+   "emoji": "🍎",
+   "momento": [
+    "merienda"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Pizza dulce de fresa",
+   "version_de": "pizza de Nutella",
+   "categoria": "dulce",
+   "minutos": 10,
+   "raciones": 1,
+   "kcal": 220,
+   "proteina": 10,
+   "hidratos": 29,
+   "grasa": 7,
+   "kcal_fat": 700,
+   "ingredientes": [
+    {
+     "nombre": "tortilla de trigo integral (wrap)",
+     "g": 40
+    },
+    {
+     "nombre": "queso crema light",
+     "g": 30
+    },
+    {
+     "nombre": "fresas",
+     "g": 80
+    },
+    {
+     "nombre": "cacao puro en polvo",
+     "g": 5
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 30
+    }
+   ],
+   "extras": "edulcorante",
+   "pasos": [
+    "Tuesta el wrap hasta que esté crujiente.",
+    "Mezcla yogur, cacao y edulcorante: crema de chocolate.",
+    "Unta queso crema y la crema de chocolate; reparte las fresas en láminas.",
+    "Corta en porciones como una pizza."
+   ],
+   "id": 30,
+   "emoji": "🍓",
+   "momento": [
+    "merienda"
+   ],
+   "foto": "",
+   "video": ""
+  },
+  {
+   "nombre": "Tostada de aguacate y huevo",
+   "version_de": "tostada de aguacate y huevo de cafetería",
+   "categoria": "salado",
+   "minutos": 10,
+   "raciones": 1,
+   "kcal": 314,
+   "proteina": 14,
+   "hidratos": 28,
+   "grasa": 15,
+   "kcal_fat": 550,
+   "ingredientes": [
+    {
+     "nombre": "pan integral de molde",
+     "g": 60
+    },
+    {
+     "nombre": "aguacate",
+     "g": 50
+    },
+    {
+     "nombre": "huevo",
+     "g": 55
+    },
+    {
+     "nombre": "tomate",
+     "g": 30
+    }
+   ],
+   "extras": "sal, pimienta, escamas de chile, limón",
+   "pasos": [
+    "Tuesta el pan.",
+    "Chafa el aguacate con limón, sal y pimienta.",
+    "Haz el huevo a la plancha o escalfado (3 minutos en agua hirviendo).",
+    "Unta el aguacate, pon el tomate en rodajas y el huevo encima con chile."
+   ],
+   "id": 31,
+   "emoji": "🥑",
+   "momento": [
+    "desayuno",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/31.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Huevos revueltos cremosos con pavo",
+   "version_de": "huevos revueltos con bacon y mantequilla",
+   "categoria": "salado",
+   "minutos": 10,
+   "raciones": 1,
+   "kcal": 344,
+   "proteina": 35,
+   "hidratos": 20,
+   "grasa": 13,
+   "kcal_fat": 600,
+   "ingredientes": [
+    {
+     "nombre": "huevo",
+     "g": 110
+    },
+    {
+     "nombre": "claras de huevo",
+     "g": 60
+    },
+    {
+     "nombre": "queso fresco batido 0%",
+     "g": 30
+    },
+    {
+     "nombre": "pavo en lonchas",
+     "g": 40
+    },
+    {
+     "nombre": "pan integral de molde",
+     "g": 40
+    }
+   ],
+   "extras": "sal, pimienta, cebollino",
+   "pasos": [
+    "Bate huevos, claras y queso batido con sal y pimienta.",
+    "Dora el pavo en tiras en una sartén antiadherente.",
+    "Añade el huevo a fuego bajo y remueve sin parar hasta que cuaje cremoso.",
+    "Sirve sobre el pan tostado con cebollino."
+   ],
+   "id": 32,
+   "emoji": "🍳",
+   "momento": [
+    "desayuno",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/32.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Tosta de salmón y queso crema",
+   "version_de": "bagel de salmón y queso crema",
+   "categoria": "salado",
+   "minutos": 5,
+   "raciones": 1,
+   "kcal": 250,
+   "proteina": 17,
+   "hidratos": 28,
+   "grasa": 7,
+   "kcal_fat": 550,
+   "ingredientes": [
+    {
+     "nombre": "pan integral de molde",
+     "g": 60
+    },
+    {
+     "nombre": "queso crema light",
+     "g": 25
+    },
+    {
+     "nombre": "salmón ahumado",
+     "g": 50
+    },
+    {
+     "nombre": "pepino",
+     "g": 30
+    }
+   ],
+   "extras": "eneldo, pimienta, limón",
+   "pasos": [
+    "Tuesta el pan.",
+    "Unta el queso crema.",
+    "Pon el pepino en láminas finas y el salmón encima.",
+    "Termina con eneldo, pimienta y unas gotas de limón."
+   ],
+   "id": 33,
+   "emoji": "🐟",
+   "momento": [
+    "desayuno",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/33.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Tostada de tomate y jamón",
+   "version_de": "tostada de jamón con mucho aceite",
+   "categoria": "salado",
+   "minutos": 5,
+   "raciones": 1,
+   "kcal": 256,
+   "proteina": 16,
+   "hidratos": 35,
+   "grasa": 5,
+   "kcal_fat": 500,
+   "ingredientes": [
+    {
+     "nombre": "pan de barra integral",
+     "g": 70
+    },
+    {
+     "nombre": "tomate",
+     "g": 60
+    },
+    {
+     "nombre": "jamón serrano sin tocino",
+     "g": 30
+    },
+    {
+     "nombre": "aceite de oliva",
+     "g": 3
+    }
+   ],
+   "extras": "sal, ajo (opcional)",
+   "pasos": [
+    "Tuesta el pan abierto por la mitad.",
+    "Frota ajo si te gusta y ralla el tomate por encima.",
+    "Un hilo de aceite (solo 3 g, una cucharadita), sal y el jamón."
+   ],
+   "id": 34,
+   "emoji": "🥖",
+   "momento": [
+    "desayuno",
+    "merienda"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/34.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Sándwich de desayuno de huevo y queso",
+   "version_de": "sándwich de desayuno de cadena con bacon",
+   "categoria": "salado",
+   "minutos": 10,
+   "raciones": 1,
+   "kcal": 312,
+   "proteina": 24,
+   "hidratos": 28,
+   "grasa": 11,
+   "kcal_fat": 500,
+   "ingredientes": [
+    {
+     "nombre": "pan de hamburguesa integral",
+     "g": 60
+    },
+    {
+     "nombre": "huevo",
+     "g": 55
+    },
+    {
+     "nombre": "queso en lonchas light",
+     "g": 20
+    },
+    {
+     "nombre": "pavo en lonchas",
+     "g": 30
+    }
+   ],
+   "extras": "sal, pimienta",
+   "pasos": [
+    "Haz el huevo en la sartén dentro de un aro (o de un vaso de cristal untado) para que salga redondo.",
+    "Pon la loncha de queso encima para que se funda.",
+    "Dora el pavo 30 segundos.",
+    "Monta en el pan tostado: pavo, huevo con queso y tapa."
+   ],
+   "id": 35,
+   "emoji": "🥪",
+   "momento": [
+    "desayuno"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/35.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Kebab al plato fit",
+   "version_de": "kebab al plato con patatas fritas",
+   "categoria": "salado",
+   "minutos": 25,
+   "raciones": 1,
+   "kcal": 414,
+   "proteina": 44,
+   "hidratos": 40,
+   "grasa": 8,
+   "kcal_fat": 1100,
+   "ingredientes": [
+    {
+     "nombre": "pechuga de pollo",
+     "g": 150
+    },
+    {
+     "nombre": "patata",
+     "g": 200
+    },
+    {
+     "nombre": "aceite de oliva",
+     "g": 5
+    },
+    {
+     "nombre": "lechuga",
+     "g": 40
+    },
+    {
+     "nombre": "tomate",
+     "g": 40
+    },
+    {
+     "nombre": "cebolla",
+     "g": 20
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 50
+    }
+   ],
+   "extras": "comino, pimentón, ajo, orégano, limón, sal",
+   "pasos": [
+    "Corta las patatas en bastones y hazlas en la freidora de aire con el aceite, 18 minutos a 200 °C.",
+    "Corta el pollo en tiras finas, adóbalo con las especias y el limón y dóralo en la sartén muy caliente.",
+    "Salsa blanca: yogur con ajo y sal.",
+    "Monta el plato: patatas, ensalada, pollo y salsa por encima."
+   ],
+   "id": 36,
+   "emoji": "🥙",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/36.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Pollo BBQ estilo alitas",
+   "version_de": "ración de alitas BBQ con salsa",
+   "categoria": "salado",
+   "minutos": 25,
+   "raciones": 1,
+   "kcal": 255,
+   "proteina": 38,
+   "hidratos": 4,
+   "grasa": 8,
+   "kcal_fat": 800,
+   "ingredientes": [
+    {
+     "nombre": "contramuslo de pollo sin piel",
+     "g": 180
+    },
+    {
+     "nombre": "salsa barbacoa sin azúcar",
+     "g": 30
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 40
+    }
+   ],
+   "extras": "pimentón ahumado, ajo en polvo, sal, perejil, limón",
+   "pasos": [
+    "Corta el contramuslo en trozos y sazona con pimentón, ajo y sal.",
+    "Freidora de aire a 200 °C, 15 minutos, agitando a la mitad.",
+    "Mézclalo en un bol con la salsa barbacoa y 3 minutos más.",
+    "Salsa para mojar: yogur con perejil, ajo y limón."
+   ],
+   "id": 37,
+   "emoji": "🍗",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/37.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Croquetas de pollo al horno sin bechamel",
+   "version_de": "6 croquetas caseras fritas",
+   "categoria": "salado",
+   "minutos": 25,
+   "raciones": 1,
+   "kcal": 338,
+   "proteina": 37,
+   "hidratos": 40,
+   "grasa": 3,
+   "kcal_fat": 600,
+   "ingredientes": [
+    {
+     "nombre": "pechuga de pollo",
+     "g": 120
+    },
+    {
+     "nombre": "patata",
+     "g": 120
+    },
+    {
+     "nombre": "cebolla",
+     "g": 20
+    },
+    {
+     "nombre": "claras de huevo",
+     "g": 30
+    },
+    {
+     "nombre": "pan rallado integral",
+     "g": 25
+    }
+   ],
+   "extras": "sal, pimienta, nuez moscada",
+   "pasos": [
+    "Cuece la patata en el microondas (5 minutos) y cháfala.",
+    "Pica el pollo cocinado muy fino y mézclalo con la patata, la cebolla pochada y las especias.",
+    "Haz 6 croquetas, pásalas por las claras y el pan rallado.",
+    "Freidora de aire a 200 °C, 10-12 minutos, girando a la mitad."
+   ],
+   "id": 38,
+   "emoji": "🧆",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/38.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Pizza barbacoa en pan de pita",
+   "version_de": "dos porciones de pizza barbacoa",
+   "categoria": "salado",
+   "minutos": 15,
+   "raciones": 1,
+   "kcal": 335,
+   "proteina": 30,
+   "hidratos": 40,
+   "grasa": 6,
+   "kcal_fat": 650,
+   "ingredientes": [
+    {
+     "nombre": "pan de pita integral",
+     "g": 70
+    },
+    {
+     "nombre": "salsa barbacoa sin azúcar",
+     "g": 20
+    },
+    {
+     "nombre": "pechuga de pollo",
+     "g": 70
+    },
+    {
+     "nombre": "mozzarella light rallada",
+     "g": 35
+    },
+    {
+     "nombre": "cebolla",
+     "g": 20
+    }
+   ],
+   "extras": "orégano",
+   "pasos": [
+    "Haz el pollo a la plancha y desmenúzalo.",
+    "Unta la pita con la salsa barbacoa.",
+    "Pon el pollo, la cebolla en tiras finas y la mozzarella.",
+    "Freidora o horno a 200 °C, 6-8 minutos."
+   ],
+   "id": 39,
+   "emoji": "🍕",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/39.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Gyros de cerdo en pita",
+   "version_de": "gyros de cerdo con patatas dentro",
+   "categoria": "salado",
+   "minutos": 20,
+   "raciones": 1,
+   "kcal": 417,
+   "proteina": 40,
+   "hidratos": 41,
+   "grasa": 10,
+   "kcal_fat": 900,
+   "ingredientes": [
+    {
+     "nombre": "lomo de cerdo",
+     "g": 130
+    },
+    {
+     "nombre": "pan de pita integral",
+     "g": 70
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 50
+    },
+    {
+     "nombre": "pepino",
+     "g": 30
+    },
+    {
+     "nombre": "tomate",
+     "g": 40
+    },
+    {
+     "nombre": "cebolla",
+     "g": 20
+    }
+   ],
+   "extras": "orégano, pimentón, ajo, limón, sal, eneldo",
+   "pasos": [
+    "Corta el lomo en tiras finas y adóbalo con orégano, pimentón, ajo y limón.",
+    "Dóralo en la sartén muy caliente.",
+    "Tzatziki: yogur con pepino rallado, ajo, eneldo y sal.",
+    "Calienta la pita y rellénala con carne, tomate, cebolla y tzatziki."
+   ],
+   "id": 40,
+   "emoji": "🥙",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/40.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Albóndigas de pavo en salsa de tomate",
+   "version_de": "albóndigas con tomate de restaurante",
+   "categoria": "salado",
+   "minutos": 25,
+   "raciones": 1,
+   "kcal": 311,
+   "proteina": 43,
+   "hidratos": 18,
+   "grasa": 7,
+   "kcal_fat": 750,
+   "ingredientes": [
+    {
+     "nombre": "carne picada de pavo",
+     "g": 180
+    },
+    {
+     "nombre": "claras de huevo",
+     "g": 30
+    },
+    {
+     "nombre": "pan rallado integral",
+     "g": 10
+    },
+    {
+     "nombre": "tomate triturado",
+     "g": 150
+    },
+    {
+     "nombre": "cebolla",
+     "g": 40
+    }
+   ],
+   "extras": "ajo, perejil, orégano, sal, pimienta",
+   "pasos": [
+    "Mezcla la carne con las claras, el pan rallado, ajo, perejil, sal y pimienta.",
+    "Haz albóndigas pequeñas y dóralas en la freidora de aire 8 minutos a 200 °C.",
+    "Sofríe la cebolla con un poco de agua, añade el tomate y el orégano.",
+    "Mete las albóndigas en la salsa y cuece 8 minutos."
+   ],
+   "id": 41,
+   "emoji": "🍲",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/41.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Fish and chips al horno",
+   "version_de": "fish and chips de pub",
+   "categoria": "salado",
+   "minutos": 25,
+   "raciones": 1,
+   "kcal": 479,
+   "proteina": 44,
+   "hidratos": 53,
+   "grasa": 10,
+   "kcal_fat": 950,
+   "ingredientes": [
+    {
+     "nombre": "merluza",
+     "g": 180
+    },
+    {
+     "nombre": "claras de huevo",
+     "g": 30
+    },
+    {
+     "nombre": "pan rallado integral",
+     "g": 25
+    },
+    {
+     "nombre": "patata",
+     "g": 200
+    },
+    {
+     "nombre": "aceite de oliva",
+     "g": 5
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 30
+    },
+    {
+     "nombre": "pepinillos",
+     "g": 15
+    }
+   ],
+   "extras": "sal, pimienta, limón, eneldo",
+   "pasos": [
+    "Corta las patatas en bastones gruesos, mézclalas con el aceite y freidora a 200 °C, 18 minutos.",
+    "Pasa la merluza por las claras y el pan rallado con sal y pimienta.",
+    "Freidora a 200 °C, 8-10 minutos (puedes hacerla con las patatas los últimos minutos).",
+    "Salsa tártara: yogur con pepinillos picados, eneldo y limón."
+   ],
+   "id": 42,
+   "emoji": "🐟",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/42.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Fideos salteados estilo wok",
+   "version_de": "fideos chinos fritos con pollo",
+   "categoria": "salado",
+   "minutos": 15,
+   "raciones": 1,
+   "kcal": 451,
+   "proteina": 40,
+   "hidratos": 50,
+   "grasa": 9,
+   "kcal_fat": 800,
+   "ingredientes": [
+    {
+     "nombre": "pasta integral (en crudo)",
+     "g": 60
+    },
+    {
+     "nombre": "pechuga de pollo",
+     "g": 100
+    },
+    {
+     "nombre": "huevo",
+     "g": 55
+    },
+    {
+     "nombre": "pimiento",
+     "g": 60
+    },
+    {
+     "nombre": "zanahoria",
+     "g": 40
+    },
+    {
+     "nombre": "cebolla",
+     "g": 30
+    },
+    {
+     "nombre": "salsa de soja",
+     "g": 15
+    }
+   ],
+   "extras": "ajo, jengibre, sésamo (opcional)",
+   "pasos": [
+    "Cuece los fideos o espaguetis integrales.",
+    "Saltea el pollo en tiras en la sartén muy caliente.",
+    "Añade las verduras en juliana 3 minutos, que queden crujientes.",
+    "Echa el huevo batido, los fideos y la soja; remueve 2 minutos."
+   ],
+   "id": 43,
+   "emoji": "🍜",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/43.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Pollo al curry cremoso",
+   "version_de": "pollo al curry de restaurante indio",
+   "categoria": "salado",
+   "minutos": 25,
+   "raciones": 1,
+   "kcal": 427,
+   "proteina": 48,
+   "hidratos": 49,
+   "grasa": 3,
+   "kcal_fat": 850,
+   "ingredientes": [
+    {
+     "nombre": "pechuga de pollo",
+     "g": 150
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 80
+    },
+    {
+     "nombre": "tomate triturado",
+     "g": 80
+    },
+    {
+     "nombre": "cebolla",
+     "g": 40
+    },
+    {
+     "nombre": "arroz basmati (en crudo)",
+     "g": 50
+    }
+   ],
+   "extras": "curry, cúrcuma, ajo, jengibre, sal",
+   "pasos": [
+    "Cuece el arroz.",
+    "Sofríe la cebolla con un poco de agua y las especias 2 minutos.",
+    "Añade el pollo en dados y dóralo; luego el tomate, 8 minutos.",
+    "Fuera del fuego, añade el yogur para que quede cremoso sin nata."
+   ],
+   "id": 44,
+   "emoji": "🍛",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/44.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Escalope milanesa crujiente",
+   "version_de": "escalope milanesa con patatas",
+   "categoria": "salado",
+   "minutos": 20,
+   "raciones": 1,
+   "kcal": 356,
+   "proteina": 40,
+   "hidratos": 21,
+   "grasa": 12,
+   "kcal_fat": 900,
+   "ingredientes": [
+    {
+     "nombre": "lomo de cerdo",
+     "g": 150
+    },
+    {
+     "nombre": "claras de huevo",
+     "g": 30
+    },
+    {
+     "nombre": "pan rallado integral",
+     "g": 25
+    },
+    {
+     "nombre": "parmesano rallado",
+     "g": 5
+    },
+    {
+     "nombre": "tomate",
+     "g": 60
+    },
+    {
+     "nombre": "lechuga",
+     "g": 40
+    }
+   ],
+   "extras": "sal, pimienta, ajo en polvo, limón",
+   "pasos": [
+    "Aplana el filete de lomo con un rodillo entre dos papeles.",
+    "Sazónalo y pásalo por las claras y el pan rallado con parmesano.",
+    "Freidora de aire a 200 °C, 10-12 minutos, girando a la mitad.",
+    "Sirve con ensalada de tomate y lechuga y un gajo de limón."
+   ],
+   "id": 45,
+   "emoji": "🥩",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/45.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Huevos rotos con jamón",
+   "version_de": "huevos rotos con patatas fritas y jamón",
+   "categoria": "salado",
+   "minutos": 25,
+   "raciones": 1,
+   "kcal": 438,
+   "proteina": 28,
+   "hidratos": 43,
+   "grasa": 16,
+   "kcal_fat": 900,
+   "ingredientes": [
+    {
+     "nombre": "patata",
+     "g": 250
+    },
+    {
+     "nombre": "aceite de oliva",
+     "g": 5
+    },
+    {
+     "nombre": "huevo",
+     "g": 110
+    },
+    {
+     "nombre": "jamón serrano sin tocino",
+     "g": 30
+    }
+   ],
+   "extras": "sal, pimentón",
+   "pasos": [
+    "Corta las patatas en rodajas finas o bastones y freidora a 200 °C, 18-20 minutos con el aceite.",
+    "Haz los huevos a la plancha con la yema líquida.",
+    "Pon los huevos sobre las patatas con el jamón y rómpelos con el tenedor delante de todos."
+   ],
+   "id": 46,
+   "emoji": "🍳",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/46.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Tortilla de patatas fit",
+   "version_de": "tortilla de patatas frita en aceite (misma ración)",
+   "categoria": "salado",
+   "minutos": 25,
+   "raciones": 2,
+   "kcal": 407,
+   "proteina": 25,
+   "hidratos": 40,
+   "grasa": 16,
+   "kcal_fat": 700,
+   "ingredientes": [
+    {
+     "nombre": "patata",
+     "g": 400
+    },
+    {
+     "nombre": "cebolla",
+     "g": 100
+    },
+    {
+     "nombre": "aceite de oliva",
+     "g": 10
+    },
+    {
+     "nombre": "huevo",
+     "g": 220
+    },
+    {
+     "nombre": "claras de huevo",
+     "g": 120
+    }
+   ],
+   "extras": "sal",
+   "pasos": [
+    "Corta patata y cebolla finas y hazlas en el microondas 8-10 minutos (tapadas) o en la freidora, hasta que estén blandas.",
+    "Bate huevos y claras con sal y mezcla con la patata.",
+    "Cuaja en sartén antiadherente con el aceite, a fuego medio, 4 minutos.",
+    "Dale la vuelta con un plato y 2-3 minutos más."
+   ],
+   "id": 47,
+   "emoji": "🥔",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/47.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Berenjenas a la parmesana",
+   "version_de": "berenjenas a la parmesana fritas",
+   "categoria": "salado",
+   "minutos": 25,
+   "raciones": 1,
+   "kcal": 243,
+   "proteina": 16,
+   "hidratos": 25,
+   "grasa": 10,
+   "kcal_fat": 700,
+   "ingredientes": [
+    {
+     "nombre": "berenjena",
+     "g": 300
+    },
+    {
+     "nombre": "aceite de oliva",
+     "g": 3
+    },
+    {
+     "nombre": "tomate triturado",
+     "g": 120
+    },
+    {
+     "nombre": "mozzarella light rallada",
+     "g": 40
+    },
+    {
+     "nombre": "parmesano rallado",
+     "g": 10
+    }
+   ],
+   "extras": "albahaca, orégano, ajo, sal",
+   "pasos": [
+    "Corta la berenjena en rodajas, pinta con el aceite y freidora a 200 °C, 8 minutos.",
+    "Calienta el tomate con ajo, orégano y sal.",
+    "Monta capas en una fuente: berenjena, tomate y mozzarella.",
+    "Parmesano por encima y gratina 6 minutos a 200 °C."
+   ],
+   "id": 48,
+   "emoji": "🍆",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/48.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Crema de calabacín con queso",
+   "version_de": "crema de verduras con nata",
+   "categoria": "salado",
+   "minutos": 20,
+   "raciones": 2,
+   "kcal": 161,
+   "proteina": 9,
+   "hidratos": 26,
+   "grasa": 3,
+   "kcal_fat": 350,
+   "ingredientes": [
+    {
+     "nombre": "calabacín",
+     "g": 500
+    },
+    {
+     "nombre": "patata",
+     "g": 150
+    },
+    {
+     "nombre": "cebolla",
+     "g": 80
+    },
+    {
+     "nombre": "aceite de oliva",
+     "g": 5
+    },
+    {
+     "nombre": "queso fresco batido 0%",
+     "g": 100
+    }
+   ],
+   "extras": "sal, pimienta, nuez moscada",
+   "pasos": [
+    "Trocea calabacín, patata y cebolla.",
+    "Cuécelos 15 minutos con agua justa para cubrir y sal.",
+    "Tritura con el queso batido, la pimienta y la nuez moscada.",
+    "Sirve con un hilo del aceite por encima."
+   ],
+   "id": 49,
+   "emoji": "🥣",
+   "momento": [
+    "cena",
+    "comida"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/49.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Ensalada César fit",
+   "version_de": "ensalada César de restaurante",
+   "categoria": "salado",
+   "minutos": 15,
+   "raciones": 1,
+   "kcal": 291,
+   "proteina": 40,
+   "hidratos": 18,
+   "grasa": 6,
+   "kcal_fat": 650,
+   "ingredientes": [
+    {
+     "nombre": "pechuga de pollo",
+     "g": 120
+    },
+    {
+     "nombre": "lechuga",
+     "g": 120
+    },
+    {
+     "nombre": "pan integral de molde",
+     "g": 30
+    },
+    {
+     "nombre": "parmesano rallado",
+     "g": 10
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 40
+    },
+    {
+     "nombre": "mostaza",
+     "g": 5
+    }
+   ],
+   "extras": "ajo, limón, pimienta, sal",
+   "pasos": [
+    "Haz el pollo a la plancha y córtalo en tiras.",
+    "Corta el pan en dados y tuéstalo en la freidora 4 minutos: picatostes sin aceite.",
+    "Salsa: yogur, mostaza, ajo, limón y la mitad del parmesano.",
+    "Mezcla la lechuga con la salsa y pon encima el pollo, los picatostes y el resto del parmesano."
+   ],
+   "id": 50,
+   "emoji": "🥗",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/50.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Hummus con crudités",
+   "version_de": "hummus de bar con pan de pita frito",
+   "categoria": "salado",
+   "minutos": 10,
+   "raciones": 1,
+   "kcal": 267,
+   "proteina": 13,
+   "hidratos": 35,
+   "grasa": 9,
+   "kcal_fat": 500,
+   "ingredientes": [
+    {
+     "nombre": "garbanzos cocidos",
+     "g": 120
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 30
+    },
+    {
+     "nombre": "aceite de oliva",
+     "g": 5
+    },
+    {
+     "nombre": "zanahoria",
+     "g": 80
+    },
+    {
+     "nombre": "pepino",
+     "g": 80
+    },
+    {
+     "nombre": "pimiento",
+     "g": 60
+    }
+   ],
+   "extras": "ajo, limón, comino, pimentón, sal",
+   "pasos": [
+    "Tritura los garbanzos con el yogur, ajo, limón, comino, sal y un poco de agua hasta que quede cremoso.",
+    "Corta zanahoria, pepino y pimiento en bastones.",
+    "Sirve el hummus con el aceite y el pimentón por encima."
+   ],
+   "id": 51,
+   "emoji": "🥕",
+   "momento": [
+    "merienda",
+    "extra"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/51.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Aros de cebolla al horno",
+   "version_de": "ración de aros de cebolla fritos",
+   "categoria": "salado",
+   "minutos": 20,
+   "raciones": 1,
+   "kcal": 263,
+   "proteina": 13,
+   "hidratos": 49,
+   "grasa": 2,
+   "kcal_fat": 450,
+   "ingredientes": [
+    {
+     "nombre": "cebolla",
+     "g": 200
+    },
+    {
+     "nombre": "claras de huevo",
+     "g": 60
+    },
+    {
+     "nombre": "pan rallado integral",
+     "g": 30
+    },
+    {
+     "nombre": "copos de maíz sin azúcar",
+     "g": 10
+    },
+    {
+     "nombre": "ketchup sin azúcar",
+     "g": 20
+    }
+   ],
+   "extras": "pimentón, ajo en polvo, sal",
+   "pasos": [
+    "Corta la cebolla en rodajas gruesas y separa los aros.",
+    "Mezcla el pan rallado con los copos machacados y las especias.",
+    "Pasa los aros por las claras y el rebozado.",
+    "Freidora de aire a 200 °C, 8-10 minutos, en una sola capa."
+   ],
+   "id": 52,
+   "emoji": "🧅",
+   "momento": [
+    "extra"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/52.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Chips de calabacín crujientes",
+   "version_de": "bolsa de patatas fritas",
+   "categoria": "salado",
+   "minutos": 20,
+   "raciones": 1,
+   "kcal": 162,
+   "proteina": 8,
+   "hidratos": 18,
+   "grasa": 7,
+   "kcal_fat": 530,
+   "ingredientes": [
+    {
+     "nombre": "calabacín",
+     "g": 250
+    },
+    {
+     "nombre": "aceite de oliva",
+     "g": 3
+    },
+    {
+     "nombre": "pan rallado integral",
+     "g": 15
+    },
+    {
+     "nombre": "parmesano rallado",
+     "g": 10
+    }
+   ],
+   "extras": "pimentón, sal, ajo en polvo",
+   "pasos": [
+    "Corta el calabacín en rodajas muy finas (mejor con mandolina) y sécalas con papel.",
+    "Mézclalas con el aceite, el pan rallado, el parmesano y las especias.",
+    "Freidora de aire a 180 °C, 12-15 minutos, agitando cada 5 minutos, hasta que estén doradas."
+   ],
+   "id": 53,
+   "emoji": "🥒",
+   "momento": [
+    "extra",
+    "merienda"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/53.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Tarta de chocolate fit",
+   "version_de": "porción de tarta de chocolate",
+   "categoria": "dulce",
+   "minutos": 25,
+   "raciones": 4,
+   "kcal": 162,
+   "proteina": 11,
+   "hidratos": 13,
+   "grasa": 7,
+   "kcal_fat": 500,
+   "ingredientes": [
+    {
+     "nombre": "huevo",
+     "g": 110
+    },
+    {
+     "nombre": "harina de avena",
+     "g": 60
+    },
+    {
+     "nombre": "cacao puro en polvo",
+     "g": 25
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 125
+    },
+    {
+     "nombre": "leche desnatada",
+     "g": 50
+    },
+    {
+     "nombre": "chocolate negro 85%",
+     "g": 20
+    }
+   ],
+   "extras": "edulcorante, levadura química, vainilla",
+   "pasos": [
+    "Bate huevos, yogur, leche, edulcorante y vainilla.",
+    "Añade la harina de avena, el cacao y la levadura.",
+    "Vierte en un molde pequeño y freidora a 160 °C 20 minutos (o horno 180 °C, 25 minutos).",
+    "Funde el chocolate y échalo por encima. Corta en 4."
+   ],
+   "id": 54,
+   "emoji": "🍫",
+   "momento": [
+    "merienda"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/54.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Donuts de avena al horno",
+   "version_de": "donut glaseado de chocolate",
+   "categoria": "dulce",
+   "minutos": 20,
+   "raciones": 4,
+   "kcal": 132,
+   "proteina": 7,
+   "hidratos": 14,
+   "grasa": 5,
+   "kcal_fat": 300,
+   "ingredientes": [
+    {
+     "nombre": "harina de avena",
+     "g": 80
+    },
+    {
+     "nombre": "huevo",
+     "g": 55
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 80
+    },
+    {
+     "nombre": "leche desnatada",
+     "g": 40
+    },
+    {
+     "nombre": "chocolate negro 85%",
+     "g": 15
+    }
+   ],
+   "extras": "edulcorante, levadura química, canela",
+   "pasos": [
+    "Mezcla harina de avena, huevo, yogur, leche, edulcorante, canela y levadura.",
+    "Rellena un molde de donuts de silicona.",
+    "Freidora a 170 °C, 10-12 minutos (o horno 180 °C, 15 minutos).",
+    "Funde el chocolate y moja la parte de arriba. Ración = 1 donut."
+   ],
+   "id": 55,
+   "emoji": "🍩",
+   "momento": [
+    "desayuno",
+    "merienda"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/55.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Tiramisú fit en vaso",
+   "version_de": "porción de tiramisú",
+   "categoria": "dulce",
+   "minutos": 10,
+   "raciones": 1,
+   "kcal": 228,
+   "proteina": 23,
+   "hidratos": 27,
+   "grasa": 3,
+   "kcal_fat": 450,
+   "ingredientes": [
+    {
+     "nombre": "copos de avena",
+     "g": 30
+    },
+    {
+     "nombre": "queso fresco batido 0%",
+     "g": 150
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 60
+    },
+    {
+     "nombre": "cacao puro en polvo",
+     "g": 5
+    }
+   ],
+   "extras": "café, edulcorante, vainilla",
+   "pasos": [
+    "Empapa la avena en un chorrito de café frío: será el «bizcocho».",
+    "Mezcla el queso batido, el yogur, el edulcorante y la vainilla.",
+    "Monta en un vaso: avena con café, crema, avena, crema.",
+    "Cacao espolvoreado por encima. Mejor 30 minutos en la nevera."
+   ],
+   "id": 56,
+   "emoji": "☕",
+   "momento": [
+    "merienda",
+    "desayuno"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/56.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Churros al horno con chocolate",
+   "version_de": "ración de churros con chocolate",
+   "categoria": "dulce",
+   "minutos": 25,
+   "raciones": 2,
+   "kcal": 331,
+   "proteina": 15,
+   "hidratos": 38,
+   "grasa": 12,
+   "kcal_fat": 700,
+   "ingredientes": [
+    {
+     "nombre": "harina de avena",
+     "g": 100
+    },
+    {
+     "nombre": "huevo",
+     "g": 55
+    },
+    {
+     "nombre": "leche desnatada",
+     "g": 200
+    },
+    {
+     "nombre": "cacao puro en polvo",
+     "g": 10
+    },
+    {
+     "nombre": "chocolate negro 85%",
+     "g": 20
+    }
+   ],
+   "extras": "canela, edulcorante, una pizca de sal",
+   "pasos": [
+    "Calienta 80 g de la leche con la sal, añade la harina de avena y remueve hasta formar una masa; templa y añade el huevo.",
+    "Mete la masa en una manga con boquilla de estrella y haz churros sobre papel.",
+    "Freidora a 190 °C, 10-12 minutos, y pásalos por canela y edulcorante.",
+    "Chocolate: calienta el resto de la leche con el cacao y el chocolate, removiendo hasta que espese."
+   ],
+   "id": 57,
+   "emoji": "🍫",
+   "momento": [
+    "merienda",
+    "desayuno"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/57.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Gofres de avena con fresas",
+   "version_de": "gofre con nata y chocolate",
+   "categoria": "dulce",
+   "minutos": 15,
+   "raciones": 1,
+   "kcal": 352,
+   "proteina": 26,
+   "hidratos": 39,
+   "grasa": 9,
+   "kcal_fat": 600,
+   "ingredientes": [
+    {
+     "nombre": "copos de avena",
+     "g": 50
+    },
+    {
+     "nombre": "huevo",
+     "g": 55
+    },
+    {
+     "nombre": "claras de huevo",
+     "g": 60
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 50
+    },
+    {
+     "nombre": "fresas",
+     "g": 80
+    }
+   ],
+   "extras": "canela, edulcorante, levadura química",
+   "pasos": [
+    "Tritura avena, huevo, claras, canela, edulcorante y una pizca de levadura.",
+    "Hazlos en la gofrera (o en una sandwichera) 4-5 minutos.",
+    "Sirve con el yogur y las fresas por encima."
+   ],
+   "id": 58,
+   "emoji": "🧇",
+   "momento": [
+    "desayuno",
+    "merienda"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/58.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Bombones de dátil y chocolate",
+   "version_de": "4 bombones de praliné",
+   "categoria": "dulce",
+   "minutos": 15,
+   "raciones": 1,
+   "kcal": 175,
+   "proteina": 4,
+   "hidratos": 23,
+   "grasa": 8,
+   "kcal_fat": 300,
+   "ingredientes": [
+    {
+     "nombre": "dátiles",
+     "g": 25
+    },
+    {
+     "nombre": "almendra molida",
+     "g": 8
+    },
+    {
+     "nombre": "cacao puro en polvo",
+     "g": 5
+    },
+    {
+     "nombre": "chocolate negro 85%",
+     "g": 8
+    }
+   ],
+   "extras": "una pizca de sal",
+   "pasos": [
+    "Tritura los dátiles sin hueso con la almendra molida y el cacao hasta formar una pasta.",
+    "Haz 4 bolitas.",
+    "Báñalas en el chocolate fundido con un tenedor.",
+    "10 minutos en el congelador."
+   ],
+   "id": 59,
+   "emoji": "🍬",
+   "momento": [
+    "merienda"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/59.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Polos de mango y yogur",
+   "version_de": "helado de mango de heladería",
+   "categoria": "dulce",
+   "minutos": 10,
+   "raciones": 2,
+   "kcal": 82,
+   "proteina": 6,
+   "hidratos": 15,
+   "grasa": 0,
+   "kcal_fat": 300,
+   "ingredientes": [
+    {
+     "nombre": "mango",
+     "g": 150
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 100
+    },
+    {
+     "nombre": "miel",
+     "g": 5
+    }
+   ],
+   "extras": "lima, edulcorante (opcional)",
+   "pasos": [
+    "Tritura el mango con unas gotas de lima.",
+    "Mezcla el yogur con la miel.",
+    "Rellena los moldes de polo alternando capas de mango y yogur.",
+    "Congela al menos 4 horas (o toda la noche). Ración = 2 polos."
+   ],
+   "id": 60,
+   "emoji": "🥭",
+   "momento": [
+    "merienda"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/60.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Empanadillas de atún al horno",
+   "version_de": "empanadillas de atún fritas",
+   "categoria": "salado",
+   "minutos": 25,
+   "raciones": 1,
+   "kcal": 394,
+   "proteina": 27,
+   "hidratos": 58,
+   "grasa": 6,
+   "kcal_fat": 650,
+   "ingredientes": [
+    {
+     "nombre": "obleas de empanadilla",
+     "g": 90
+    },
+    {
+     "nombre": "atún al natural escurrido",
+     "g": 80
+    },
+    {
+     "nombre": "tomate frito",
+     "g": 60
+    },
+    {
+     "nombre": "cebolla",
+     "g": 40
+    }
+   ],
+   "extras": "huevo para pintar (un chorrito), aceite en spray, sal, orégano",
+   "pasos": [
+    "Pica la cebolla muy fina y sofríela 5 minutos con unas gotas de aceite en spray.",
+    "Mezcla la cebolla con el atún escurrido y el tomate frito. Salpimienta.",
+    "Pon una cucharada de relleno en cada oblea, cierra en media luna y sella con un tenedor.",
+    "Pinta con un poco de huevo batido y hornea 12-15 minutos a 200 °C hasta que doren."
+   ],
+   "id": 61,
+   "emoji": "🥟",
+   "momento": [
+    "comida",
+    "cena",
+    "picoteo"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/61.jpg",
+   "video": ""
+  }
+ ]
+}
