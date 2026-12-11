@@ -1,5 +1,5 @@
 {
- "version": 3,
+ "version": 4,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -2964,6 +2964,52 @@
     "picoteo"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/61.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Patatas con queso y bacon fit",
+   "version_de": "patatas fritas con queso y bacon",
+   "categoria": "salado",
+   "minutos": 30,
+   "raciones": 1,
+   "kcal": 350,
+   "proteina": 20,
+   "hidratos": 43,
+   "grasa": 11,
+   "kcal_fat": 850,
+   "ingredientes": [
+    {
+     "nombre": "patata",
+     "g": 250
+    },
+    {
+     "nombre": "queso mozzarella light rallado",
+     "g": 40
+    },
+    {
+     "nombre": "bacon de pavo en tiras",
+     "g": 30
+    },
+    {
+     "nombre": "aceite de oliva",
+     "g": 5
+    }
+   ],
+   "extras": "pimentón dulce, ajo en polvo, sal, cebollino",
+   "pasos": [
+    "Corta las patatas en gajos finos y mézclalas con el aceite, pimentón, ajo en polvo y sal.",
+    "Hornea 25 minutos a 220 °C dándoles la vuelta a mitad de tiempo.",
+    "Dora el bacon de pavo en una sartén sin aceite hasta que quede crujiente.",
+    "Cubre las patatas con el queso y el bacon y gratina 3 minutos. Termina con cebollino."
+   ],
+   "id": 62,
+   "emoji": "🍟",
+   "momento": [
+    "comida",
+    "cena",
+    "picoteo"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/62.jpg",
    "video": ""
   }
  ]
