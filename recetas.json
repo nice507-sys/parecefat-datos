@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -3010,6 +3010,51 @@
     "picoteo"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/62.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Cookie gigante de proteína en sartén",
+   "version_de": "cookie gigante de chocolate de centro comercial",
+   "categoria": "dulce",
+   "minutos": 15,
+   "raciones": 1,
+   "kcal": 344,
+   "proteina": 29,
+   "hidratos": 22,
+   "grasa": 15.5,
+   "kcal_fat": 480,
+   "ingredientes": [
+    {
+     "nombre": "copos de avena",
+     "g": 30
+    },
+    {
+     "nombre": "proteína de suero sabor chocolate",
+     "g": 20
+    },
+    {
+     "nombre": "huevo",
+     "g": 55
+    },
+    {
+     "nombre": "chocolate negro 85 %",
+     "g": 15
+    }
+   ],
+   "extras": "una pizca de levadura química, canela, edulcorante al gusto, aceite en spray",
+   "pasos": [
+    "Tritura la avena hasta que quede casi harina y mézclala con la proteína, la levadura y la canela.",
+    "Añade el huevo y el edulcorante y remueve hasta formar una masa espesa.",
+    "Incorpora el chocolate troceado y forma un disco grueso.",
+    "Cocínala en una sartén pequeña con aceite en spray, tapada a fuego bajo, 4 minutos por lado."
+   ],
+   "id": 63,
+   "emoji": "🍪",
+   "momento": [
+    "merienda",
+    "desayuno"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/63.jpg",
    "video": ""
   }
  ]
