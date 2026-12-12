@@ -1,5 +1,5 @@
 {
- "version": 9,
+ "version": 10,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -3254,6 +3254,52 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/67.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Napolitanas de chocolate fit",
+   "version_de": "napolitana de chocolate de hojaldre",
+   "categoria": "dulce",
+   "minutos": 30,
+   "raciones": 1,
+   "kcal": 415,
+   "proteina": 22,
+   "hidratos": 59,
+   "grasa": 10,
+   "kcal_fat": 640,
+   "ingredientes": [
+    {
+     "nombre": "yogur griego 0 %",
+     "g": 120
+    },
+    {
+     "nombre": "harina de trigo",
+     "g": 70
+    },
+    {
+     "nombre": "chocolate negro 85 %",
+     "g": 15
+    },
+    {
+     "nombre": "huevo para pintar",
+     "g": 10
+    }
+   ],
+   "extras": "una pizca de sal, media cucharadita de levadura química",
+   "pasos": [
+    "Mezcla el yogur, la harina, la levadura y la sal hasta formar una masa suave.",
+    "Estira la masa sobre una superficie enharinada y córtala en dos rectángulos.",
+    "Reparte el chocolate en trocitos en el centro y enrolla cada rectángulo.",
+    "Colócalas en una bandeja con papel de horno y píntalas con el huevo batido.",
+    "Hornea 20 minutos a 180 °C hasta que estén doradas."
+   ],
+   "id": 68,
+   "emoji": "🥐",
+   "momento": [
+    "desayuno",
+    "merienda"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/68.jpg",
    "video": ""
   }
  ]
