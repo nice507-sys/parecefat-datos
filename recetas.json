@@ -1,5 +1,5 @@
 {
- "version": 7,
+ "version": 8,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -3147,6 +3147,59 @@
     "merienda"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/65.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Rollitos de primavera al horno",
+   "version_de": "rollitos de primavera fritos",
+   "categoria": "salado",
+   "minutos": 30,
+   "raciones": 1,
+   "kcal": 297,
+   "proteina": 25,
+   "hidratos": 38,
+   "grasa": 5,
+   "kcal_fat": 600,
+   "ingredientes": [
+    {
+     "nombre": "pasta filo",
+     "g": 45
+    },
+    {
+     "nombre": "pechuga de pollo",
+     "g": 80
+    },
+    {
+     "nombre": "repollo",
+     "g": 80
+    },
+    {
+     "nombre": "zanahoria",
+     "g": 50
+    },
+    {
+     "nombre": "salsa de soja",
+     "g": 10
+    },
+    {
+     "nombre": "aceite de oliva en spray",
+     "g": 3
+    }
+   ],
+   "extras": "ajo, jengibre, pimienta",
+   "pasos": [
+    "Corta el pollo, el repollo y la zanahoria en tiras finas.",
+    "Saltéalos en una sartén con ajo, jengibre y la soja durante 6 minutos y deja enfriar.",
+    "Reparte el relleno en 3 hojas de filo y enróllalas cerrando los lados.",
+    "Píntalas con el aceite en spray y hornea 15 minutos a 200 °C hasta que estén doradas."
+   ],
+   "id": 66,
+   "emoji": "🥟",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/66.jpg",
    "video": ""
   }
  ]
