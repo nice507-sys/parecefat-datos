@@ -1,5 +1,5 @@
 {
- "version": 6,
+ "version": 7,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -3101,6 +3101,52 @@
     "picoteo"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/64.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Torrijas al horno",
+   "version_de": "torrijas fritas con azúcar",
+   "categoria": "dulce",
+   "minutos": 30,
+   "raciones": 1,
+   "kcal": 322,
+   "proteina": 17,
+   "hidratos": 41,
+   "grasa": 10,
+   "kcal_fat": 520,
+   "ingredientes": [
+    {
+     "nombre": "pan blanco en rebanadas gruesas",
+     "g": 60
+    },
+    {
+     "nombre": "leche semidesnatada",
+     "g": 155
+    },
+    {
+     "nombre": "huevo",
+     "g": 55
+    },
+    {
+     "nombre": "miel",
+     "g": 5
+    }
+   ],
+   "extras": "canela, un toque de vainilla, edulcorante al gusto",
+   "pasos": [
+    "Calienta la leche con canela y vainilla y déjala templar.",
+    "Empapa las rebanadas en la leche y luego pásalas por el huevo batido.",
+    "Colócalas en una bandeja con papel de horno.",
+    "Hornea 20 minutos a 200 °C dándoles la vuelta a mitad de tiempo.",
+    "Sirve con la miel y canela por encima."
+   ],
+   "id": 65,
+   "emoji": "🍞",
+   "momento": [
+    "desayuno",
+    "merienda"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/65.jpg",
    "video": ""
   }
  ]
