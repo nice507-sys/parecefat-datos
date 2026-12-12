@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 6,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -3055,6 +3055,52 @@
     "desayuno"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/63.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Calamares a la romana al horno",
+   "version_de": "calamares a la romana fritos",
+   "categoria": "salado",
+   "minutos": 25,
+   "raciones": 1,
+   "kcal": 267,
+   "proteina": 29,
+   "hidratos": 22,
+   "grasa": 7,
+   "kcal_fat": 650,
+   "ingredientes": [
+    {
+     "nombre": "anillas de calamar",
+     "g": 150
+    },
+    {
+     "nombre": "harina de trigo",
+     "g": 25
+    },
+    {
+     "nombre": "clara de huevo",
+     "g": 33
+    },
+    {
+     "nombre": "aceite de oliva",
+     "g": 5
+    }
+   ],
+   "extras": "limón, sal, pimienta, perejil",
+   "pasos": [
+    "Seca bien las anillas con papel de cocina y salpimiéntalas.",
+    "Pásalas por la clara batida y luego por la harina, sacudiendo el exceso.",
+    "Colócalas en una bandeja con papel de horno y rocíalas con el aceite.",
+    "Hornea 15 minutos a 220 °C dándoles la vuelta a mitad de tiempo. Sirve con limón."
+   ],
+   "id": 64,
+   "emoji": "🦑",
+   "momento": [
+    "comida",
+    "cena",
+    "picoteo"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/64.jpg",
    "video": ""
   }
  ]
