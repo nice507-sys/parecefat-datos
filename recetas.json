@@ -1,5 +1,5 @@
 {
- "version": 12,
+ "version": 13,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -3400,6 +3400,56 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/70.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Bocadillo de lomo con queso fit",
+   "version_de": "bocadillo de lomo con queso del bar",
+   "categoria": "salado",
+   "minutos": 15,
+   "raciones": 1,
+   "kcal": 377,
+   "proteina": 32,
+   "hidratos": 33,
+   "grasa": 13,
+   "kcal_fat": 750,
+   "ingredientes": [
+    {
+     "nombre": "pan integral de barra",
+     "g": 70
+    },
+    {
+     "nombre": "filete de lomo de cerdo magro",
+     "g": 100
+    },
+    {
+     "nombre": "queso light en lonchas",
+     "g": 20
+    },
+    {
+     "nombre": "tomate",
+     "g": 40
+    },
+    {
+     "nombre": "aceite de oliva",
+     "g": 5
+    }
+   ],
+   "extras": "sal, pimienta, orégano",
+   "pasos": [
+    "Sazona el filete de lomo con sal, pimienta y orégano.",
+    "Haz el lomo en una sartén con el aceite 3 minutos por lado.",
+    "Pon el queso encima al final para que se funda.",
+    "Abre el pan y caliéntalo un minuto en la sartén.",
+    "Monta el bocadillo con el lomo, el queso y el tomate en rodajas."
+   ],
+   "id": 71,
+   "emoji": "🥖",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/71.jpg",
    "video": ""
   }
  ]
