@@ -1,5 +1,5 @@
 {
- "version": 14,
+ "version": 15,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -3496,6 +3496,64 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/72.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Croquetas de jamón al horno",
+   "version_de": "croquetas de jamón fritas",
+   "categoria": "salado",
+   "minutos": 30,
+   "raciones": 1,
+   "kcal": 342,
+   "proteina": 21,
+   "hidratos": 33,
+   "grasa": 14,
+   "kcal_fat": 550,
+   "ingredientes": [
+    {
+     "nombre": "leche semidesnatada",
+     "g": 150
+    },
+    {
+     "nombre": "harina de trigo",
+     "g": 20
+    },
+    {
+     "nombre": "jamón serrano picado",
+     "g": 30
+    },
+    {
+     "nombre": "mantequilla",
+     "g": 5
+    },
+    {
+     "nombre": "pan rallado",
+     "g": 15
+    },
+    {
+     "nombre": "huevo",
+     "g": 25
+    },
+    {
+     "nombre": "aceite de oliva en spray",
+     "g": 2
+    }
+   ],
+   "extras": "nuez moscada, pimienta",
+   "pasos": [
+    "Derrite la mantequilla, tuesta la harina un minuto y añade el jamón.",
+    "Vierte la leche poco a poco removiendo hasta que espese y sazona con nuez moscada.",
+    "Enfría la masa en la nevera al menos 1 hora.",
+    "Forma 5 croquetas, pásalas por huevo y pan rallado.",
+    "Rocía con aceite en spray y hornea 15 minutos a 210 °C, girándolas a mitad."
+   ],
+   "id": 73,
+   "emoji": "🍘",
+   "momento": [
+    "picoteo",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/73.jpg",
    "video": ""
   }
  ]
