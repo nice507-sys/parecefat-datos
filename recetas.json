@@ -1,5 +1,5 @@
 {
- "version": 15,
+ "version": 16,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -3554,6 +3554,52 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/73.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Nuggets de pollo crujientes al horno",
+   "version_de": "nuggets de pollo de comida rápida",
+   "categoria": "salado",
+   "minutos": 25,
+   "raciones": 1,
+   "kcal": 312,
+   "proteina": 39,
+   "hidratos": 21,
+   "grasa": 8,
+   "kcal_fat": 600,
+   "ingredientes": [
+    {
+     "nombre": "pechuga de pollo",
+     "g": 150
+    },
+    {
+     "nombre": "copos de maíz sin azúcar",
+     "g": 25
+    },
+    {
+     "nombre": "huevo",
+     "g": 30
+    },
+    {
+     "nombre": "aceite de oliva en spray",
+     "g": 2
+    }
+   ],
+   "extras": "sal, pimentón dulce, ajo en polvo",
+   "pasos": [
+    "Corta la pechuga en trozos del tamaño de un bocado y sazona con sal, pimentón y ajo en polvo.",
+    "Tritura los copos de maíz hasta hacerlos migas gruesas.",
+    "Pasa los trozos por el huevo batido y por los copos triturados.",
+    "Colócalos en una bandeja con papel de horno y rocía con aceite en spray.",
+    "Hornea 15 minutos a 200 °C, dándoles la vuelta a mitad de tiempo."
+   ],
+   "id": 74,
+   "emoji": "🍗",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/74.jpg",
    "video": ""
   }
  ]
