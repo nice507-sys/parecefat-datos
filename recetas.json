@@ -1,5 +1,5 @@
 {
- "version": 16,
+ "version": 17,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -3600,6 +3600,44 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/74.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Arroz con leche ligero",
+   "version_de": "arroz con leche tradicional con leche entera y azúcar",
+   "categoria": "dulce",
+   "minutos": 35,
+   "raciones": 1,
+   "kcal": 173,
+   "proteina": 9,
+   "hidratos": 32,
+   "grasa": 1,
+   "kcal_fat": 320,
+   "ingredientes": [
+    {
+     "nombre": "leche desnatada",
+     "g": 200
+    },
+    {
+     "nombre": "arroz redondo",
+     "g": 30
+    }
+   ],
+   "extras": "canela en rama y en polvo, piel de limón, edulcorante líquido",
+   "pasos": [
+    "Pon la leche con la canela en rama y la piel de limón a calentar a fuego medio.",
+    "Cuando hierva suave, añade el arroz y baja el fuego.",
+    "Cuece 30 minutos removiendo a menudo para que no se pegue.",
+    "Retira la canela y el limón y endulza con edulcorante al gusto.",
+    "Sirve templado o frío con canela en polvo por encima."
+   ],
+   "id": 75,
+   "emoji": "🍚",
+   "momento": [
+    "merienda",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/75.jpg",
    "video": ""
   }
  ]
