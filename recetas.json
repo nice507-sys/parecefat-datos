@@ -1,5 +1,5 @@
 {
- "version": 18,
+ "version": 19,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -3684,6 +3684,52 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/76.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Chocolate a la taza espeso ligero",
+   "version_de": "chocolate a la taza de cafetería con leche entera y azúcar",
+   "categoria": "dulce",
+   "minutos": 10,
+   "raciones": 1,
+   "kcal": 190,
+   "proteina": 10,
+   "hidratos": 24,
+   "grasa": 6,
+   "kcal_fat": 360,
+   "ingredientes": [
+    {
+     "nombre": "leche desnatada",
+     "g": 200
+    },
+    {
+     "nombre": "cacao puro en polvo sin azúcar",
+     "g": 10
+    },
+    {
+     "nombre": "maicena",
+     "g": 12
+    },
+    {
+     "nombre": "chocolate negro 85 %",
+     "g": 10
+    }
+   ],
+   "extras": "edulcorante, pizca de canela",
+   "pasos": [
+    "Disuelve la maicena y el cacao en un poco de leche fría, sin grumos.",
+    "Calienta el resto de la leche con el edulcorante y la canela sin que llegue a hervir.",
+    "Añade la mezcla del cacao y remueve a fuego suave 3-4 minutos hasta que espese.",
+    "Retira del fuego, añade el chocolate troceado y remueve hasta que se funda.",
+    "Sirve enseguida en una taza, bien espeso."
+   ],
+   "id": 77,
+   "emoji": "☕",
+   "momento": [
+    "desayuno",
+    "merienda"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/77.jpg",
    "video": ""
   }
  ]
