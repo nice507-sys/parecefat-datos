@@ -1,5 +1,5 @@
 {
- "version": 17,
+ "version": 18,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -3638,6 +3638,52 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/75.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Tarta de queso estilo La Viña",
+   "version_de": "tarta de queso al horno con nata y queso crema",
+   "categoria": "dulce",
+   "minutos": 30,
+   "raciones": 1,
+   "kcal": 188,
+   "proteina": 18,
+   "hidratos": 11,
+   "grasa": 8,
+   "kcal_fat": 430,
+   "ingredientes": [
+    {
+     "nombre": "queso fresco batido 0 %",
+     "g": 100
+    },
+    {
+     "nombre": "queso crema light",
+     "g": 40
+    },
+    {
+     "nombre": "huevo",
+     "g": 55
+    },
+    {
+     "nombre": "maicena",
+     "g": 5
+    }
+   ],
+   "extras": "edulcorante, vainilla, ralladura de limón",
+   "pasos": [
+    "Calienta el horno a 220 °C con calor arriba y abajo.",
+    "Mezcla el queso fresco, el queso crema, el huevo, la maicena, el edulcorante y la vainilla hasta que quede sin grumos.",
+    "Vierte en un molde individual forrado con papel de horno, arrugándolo para que sobresalga.",
+    "Hornea 20 minutos hasta que la superficie esté muy dorada, casi quemada, y el centro tiemble.",
+    "Deja templar y sirve; en la nevera queda más cremosa."
+   ],
+   "id": 76,
+   "emoji": "🍰",
+   "momento": [
+    "merienda",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/76.jpg",
    "video": ""
   }
  ]
