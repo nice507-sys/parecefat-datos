@@ -1,5 +1,5 @@
 {
- "version": 19,
+ "version": 20,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -3730,6 +3730,64 @@
     "merienda"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/77.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Tacos crujientes de pollo",
+   "version_de": "tacos de pollo fritos con queso y salsa",
+   "categoria": "salado",
+   "minutos": 20,
+   "raciones": 1,
+   "kcal": 372,
+   "proteina": 40,
+   "hidratos": 31,
+   "grasa": 10,
+   "kcal_fat": 700,
+   "ingredientes": [
+    {
+     "nombre": "tortilla de maíz",
+     "g": 60
+    },
+    {
+     "nombre": "pechuga de pollo",
+     "g": 120
+    },
+    {
+     "nombre": "tomate",
+     "g": 50
+    },
+    {
+     "nombre": "lechuga",
+     "g": 30
+    },
+    {
+     "nombre": "queso rallado light",
+     "g": 20
+    },
+    {
+     "nombre": "yogur griego 0 %",
+     "g": 30
+    },
+    {
+     "nombre": "aceite de oliva",
+     "g": 3
+    }
+   ],
+   "extras": "comino, pimentón, ajo en polvo, lima, sal",
+   "pasos": [
+    "Corta el pollo en tiras y sazónalo con comino, pimentón, ajo en polvo y sal.",
+    "Dóralo en una sartén con el aceite 6-7 minutos y reserva.",
+    "Dobla las tortillas por la mitad, rellénalas con pollo y queso y hornéalas a 200 °C 8 minutos hasta que estén crujientes.",
+    "Mezcla el yogur con zumo de lima y una pizca de sal para la salsa.",
+    "Rellena con tomate picado, lechuga y la salsa y sirve al momento."
+   ],
+   "id": 78,
+   "emoji": "🌮",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/78.jpg",
    "video": ""
   }
  ]
