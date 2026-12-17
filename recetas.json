@@ -1,5 +1,5 @@
 {
- "version": 20,
+ "version": 21,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -3788,6 +3788,56 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/78.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Tarta de queso al horno ligera",
+   "version_de": "tarta de queso al horno clásica con nata y queso crema",
+   "categoria": "dulce",
+   "minutos": 30,
+   "raciones": 1,
+   "kcal": 196,
+   "proteina": 17,
+   "hidratos": 14,
+   "grasa": 8,
+   "kcal_fat": 480,
+   "ingredientes": [
+    {
+     "nombre": "queso batido 0 %",
+     "g": 125
+    },
+    {
+     "nombre": "queso crema light",
+     "g": 30
+    },
+    {
+     "nombre": "huevo",
+     "g": 55
+    },
+    {
+     "nombre": "yogur griego 0 %",
+     "g": 30
+    },
+    {
+     "nombre": "galleta María triturada",
+     "g": 6
+    }
+   ],
+   "extras": "edulcorante, vainilla, unas gotas de limón",
+   "pasos": [
+    "Tritura la galleta y reparte en el fondo de un molde individual.",
+    "Bate el queso batido, el queso crema, el yogur, el huevo, el edulcorante, la vainilla y el limón.",
+    "Vierte la mezcla sobre la galleta.",
+    "Hornea a 170 °C durante 25 minutos hasta que cuaje pero tiemble un poco en el centro.",
+    "Deja enfriar y guarda en la nevera 3 horas antes de comer."
+   ],
+   "id": 79,
+   "emoji": "🍰",
+   "momento": [
+    "merienda",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/79.jpg",
    "video": ""
   }
  ]
