@@ -1,5 +1,5 @@
 {
- "version": 22,
+ "version": 23,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -3892,6 +3892,60 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/80.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Pollo agridulce al horno",
+   "version_de": "pollo agridulce rebozado y frito de restaurante chino",
+   "categoria": "salado",
+   "minutos": 30,
+   "raciones": 1,
+   "kcal": 440,
+   "proteina": 43,
+   "hidratos": 45,
+   "grasa": 9,
+   "kcal_fat": 850,
+   "ingredientes": [
+    {
+     "nombre": "pechuga de pollo",
+     "g": 150
+    },
+    {
+     "nombre": "arroz blanco cocido",
+     "g": 150
+    },
+    {
+     "nombre": "pimiento rojo",
+     "g": 50
+    },
+    {
+     "nombre": "piña natural",
+     "g": 50
+    },
+    {
+     "nombre": "tomate frito sin azúcar",
+     "g": 30
+    },
+    {
+     "nombre": "miel",
+     "g": 10
+    }
+   ],
+   "extras": "salsa de soja, vinagre, maicena, ajo, aceite en spray",
+   "pasos": [
+    "Corta el pollo en dados y mézclalo con una cucharadita de maicena y un chorrito de soja.",
+    "Hornéalo a 200 °C con aceite en spray durante 15 minutos, dándole la vuelta a media cocción.",
+    "Mezcla en una sartén el tomate, la miel, el vinagre y una cucharada de agua, y deja espesar 3 minutos.",
+    "Añade el pimiento troceado y la piña, y cocina 3 minutos más.",
+    "Incorpora el pollo, mezcla bien y sirve con el arroz."
+   ],
+   "id": 81,
+   "emoji": "🍍",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/81.jpg",
    "video": ""
   }
  ]
