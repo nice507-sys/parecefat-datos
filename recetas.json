@@ -1,5 +1,5 @@
 {
- "version": 21,
+ "version": 22,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -3838,6 +3838,60 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/79.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Hamburguesa con queso y bacon fit",
+   "version_de": "hamburguesa doble con queso y bacon de comida rápida",
+   "categoria": "salado",
+   "minutos": 20,
+   "raciones": 1,
+   "kcal": 455,
+   "proteina": 42,
+   "hidratos": 38,
+   "grasa": 15,
+   "kcal_fat": 950,
+   "ingredientes": [
+    {
+     "nombre": "carne picada de ternera (5 % grasa)",
+     "g": 130
+    },
+    {
+     "nombre": "pan de hamburguesa",
+     "g": 55
+    },
+    {
+     "nombre": "pechuga de pavo en lonchas",
+     "g": 20
+    },
+    {
+     "nombre": "queso light en lonchas",
+     "g": 20
+    },
+    {
+     "nombre": "tomate",
+     "g": 40
+    },
+    {
+     "nombre": "lechuga",
+     "g": 15
+    }
+   ],
+   "extras": "cebolla, sal, pimienta, mostaza",
+   "pasos": [
+    "Forma una hamburguesa fina con la carne, sal y pimienta.",
+    "Dora las lonchas de pavo en la sartén hasta que queden crujientes, como el bacon, y resérvalas.",
+    "Cocina la hamburguesa 3 minutos por lado y pon el queso encima al final para que se funda.",
+    "Tuesta el pan.",
+    "Monta con mostaza, lechuga, tomate, cebolla, la hamburguesa y el pavo crujiente."
+   ],
+   "id": 80,
+   "emoji": "🍔",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/80.jpg",
    "video": ""
   }
  ]
