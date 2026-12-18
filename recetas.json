@@ -1,5 +1,5 @@
 {
- "version": 23,
+ "version": 24,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -3946,6 +3946,56 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/81.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Cachopo de pollo al horno",
+   "version_de": "cachopo asturiano de ternera frito relleno de jamón y queso",
+   "categoria": "salado",
+   "minutos": 30,
+   "raciones": 1,
+   "kcal": 395,
+   "proteina": 54,
+   "hidratos": 15,
+   "grasa": 13,
+   "kcal_fat": 950,
+   "ingredientes": [
+    {
+     "nombre": "pechuga de pollo",
+     "g": 150
+    },
+    {
+     "nombre": "jamón cocido extra",
+     "g": 30
+    },
+    {
+     "nombre": "queso light en lonchas",
+     "g": 30
+    },
+    {
+     "nombre": "huevo",
+     "g": 30
+    },
+    {
+     "nombre": "pan rallado",
+     "g": 20
+    }
+   ],
+   "extras": "ajo en polvo, perejil, sal, pimienta, aceite en spray",
+   "pasos": [
+    "Abre la pechuga en libro y aplánala con un rodillo hasta que quede fina.",
+    "Rellena una mitad con el jamón y el queso, cierra y sujeta con un palillo.",
+    "Pásala por huevo batido con sal, ajo y perejil y luego por el pan rallado.",
+    "Colócala en una bandeja con papel de horno y rocía con aceite en spray.",
+    "Hornea a 200 °C durante 20 minutos, dándole la vuelta a mitad, hasta que quede dorada."
+   ],
+   "id": 82,
+   "emoji": "🥩",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/82.jpg",
    "video": ""
   }
  ]
