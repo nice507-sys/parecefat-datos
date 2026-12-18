@@ -1,5 +1,5 @@
 {
- "version": 25,
+ "version": 26,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -4042,6 +4042,64 @@
     "merienda"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/83.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Canelones de carne ligeros",
+   "version_de": "canelones de carne con bechamel de nata y mantequilla",
+   "categoria": "salado",
+   "minutos": 30,
+   "raciones": 1,
+   "kcal": 355,
+   "proteina": 33,
+   "hidratos": 40,
+   "grasa": 7,
+   "kcal_fat": 850,
+   "ingredientes": [
+    {
+     "nombre": "placas de canelón (3 unidades)",
+     "g": 30
+    },
+    {
+     "nombre": "carne picada de pavo",
+     "g": 100
+    },
+    {
+     "nombre": "tomate triturado",
+     "g": 80
+    },
+    {
+     "nombre": "cebolla",
+     "g": 40
+    },
+    {
+     "nombre": "leche desnatada",
+     "g": 100
+    },
+    {
+     "nombre": "maicena",
+     "g": 8
+    },
+    {
+     "nombre": "queso rallado light",
+     "g": 15
+    }
+   ],
+   "extras": "ajo, sal, pimienta, nuez moscada",
+   "pasos": [
+    "Cuece las placas de canelón en agua con sal según el paquete y sécalas sobre un paño.",
+    "Sofríe la cebolla picada, añade la carne y el tomate y cocina 8 minutos.",
+    "Haz la bechamel calentando la leche con la maicena disuelta, sal y nuez moscada hasta que espese.",
+    "Rellena las placas con la carne, enróllalas y colócalas en una fuente.",
+    "Cubre con la bechamel y el queso y gratina en el horno 10 minutos a 200 °C."
+   ],
+   "id": 84,
+   "emoji": "🍝",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/84.jpg",
    "video": ""
   }
  ]
