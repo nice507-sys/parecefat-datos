@@ -1,5 +1,5 @@
 {
- "version": 24,
+ "version": 25,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -3996,6 +3996,52 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/82.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Magdalenas de yogur y limón",
+   "version_de": "magdalenas de bollería con azúcar y aceite de girasol",
+   "categoria": "dulce",
+   "minutos": 25,
+   "raciones": 1,
+   "kcal": 231,
+   "proteina": 10,
+   "hidratos": 23,
+   "grasa": 11,
+   "kcal_fat": 420,
+   "ingredientes": [
+    {
+     "nombre": "harina de avena",
+     "g": 30
+    },
+    {
+     "nombre": "yogur natural desnatado",
+     "g": 62
+    },
+    {
+     "nombre": "huevo",
+     "g": 25
+    },
+    {
+     "nombre": "aceite de oliva suave",
+     "g": 6
+    }
+   ],
+   "extras": "ralladura de limón, edulcorante en polvo, levadura química",
+   "pasos": [
+    "Precalienta el horno a 190 °C y prepara 2 cápsulas de magdalena.",
+    "Mezcla el yogur, el huevo, el aceite, el edulcorante y la ralladura de limón.",
+    "Añade la harina de avena con la levadura y mezcla hasta que no queden grumos.",
+    "Reparte la masa en las cápsulas sin llenarlas del todo.",
+    "Hornea 15 minutos, hasta que suban y estén doradas, y deja templar antes de comer."
+   ],
+   "id": 83,
+   "emoji": "🧁",
+   "momento": [
+    "desayuno",
+    "merienda"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/83.jpg",
    "video": ""
   }
  ]
