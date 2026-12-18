@@ -1,5 +1,5 @@
 {
- "version": 28,
+ "version": 29,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -4192,6 +4192,52 @@
     "merienda"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/86.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Fettuccine Alfredo ligero con pollo",
+   "version_de": "fettuccine Alfredo con nata y mantequilla",
+   "categoria": "salado",
+   "minutos": 20,
+   "raciones": 1,
+   "kcal": 442,
+   "proteina": 40,
+   "hidratos": 57,
+   "grasa": 6,
+   "kcal_fat": 950,
+   "ingredientes": [
+    {
+     "nombre": "fettuccine secos",
+     "g": 70
+    },
+    {
+     "nombre": "pechuga de pollo",
+     "g": 100
+    },
+    {
+     "nombre": "leche evaporada desnatada",
+     "g": 60
+    },
+    {
+     "nombre": "parmesano rallado",
+     "g": 10
+    }
+   ],
+   "extras": "ajo, sal, pimienta, perejil, una cucharadita de maicena",
+   "pasos": [
+    "Cuece los fettuccine en agua con sal y reserva un cacillo del agua de cocción.",
+    "Corta el pollo en tiras, sazónalo y dóralo en una sartén antiadherente con el ajo.",
+    "Añade la leche evaporada mezclada con la maicena y cocina 2 minutos hasta que espese.",
+    "Incorpora el parmesano y un chorrito del agua de cocción para que quede cremosa.",
+    "Mezcla la pasta con la salsa, salpimienta y sirve con perejil."
+   ],
+   "id": 87,
+   "emoji": "🍝",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/87.jpg",
    "video": ""
   }
  ]
