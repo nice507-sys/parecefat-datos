@@ -1,5 +1,5 @@
 {
- "version": 26,
+ "version": 27,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -4100,6 +4100,48 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/84.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Palitos de mozzarella al horno",
+   "version_de": "palitos de mozzarella fritos",
+   "categoria": "salado",
+   "minutos": 20,
+   "raciones": 1,
+   "kcal": 285,
+   "proteina": 31,
+   "hidratos": 20,
+   "grasa": 9,
+   "kcal_fat": 550,
+   "ingredientes": [
+    {
+     "nombre": "mozzarella baja en grasa en barritas",
+     "g": 100
+    },
+    {
+     "nombre": "clara de huevo",
+     "g": 60
+    },
+    {
+     "nombre": "pan rallado",
+     "g": 25
+    }
+   ],
+   "extras": "orégano, ajo en polvo, sal, pimienta, spray de aceite",
+   "pasos": [
+    "Corta la mozzarella en barritas y congélalas 30 minutos para que no se abran al hornear.",
+    "Mezcla el pan rallado con orégano, ajo en polvo, sal y pimienta.",
+    "Pasa cada barrita por la clara y después por el pan rallado, dos veces si quieres más corteza.",
+    "Colócalas sobre papel de horno y rocíalas con un poco de spray de aceite.",
+    "Hornea 8-10 minutos a 220 °C hasta que estén doradas y sírvelas enseguida con tomate triturado caliente."
+   ],
+   "id": 85,
+   "emoji": "🧀",
+   "momento": [
+    "picoteo",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/85.jpg",
    "video": ""
   }
  ]
