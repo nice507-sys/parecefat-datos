@@ -1,5 +1,5 @@
 {
- "version": 27,
+ "version": 28,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -4142,6 +4142,56 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/85.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Banana bread fit de avena",
+   "version_de": "banana bread de cafetería con mantequilla y azúcar",
+   "categoria": "dulce",
+   "minutos": 25,
+   "raciones": 1,
+   "kcal": 330,
+   "proteina": 16,
+   "hidratos": 44,
+   "grasa": 10,
+   "kcal_fat": 450,
+   "ingredientes": [
+    {
+     "nombre": "plátano muy maduro",
+     "g": 80
+    },
+    {
+     "nombre": "copos de avena",
+     "g": 30
+    },
+    {
+     "nombre": "huevo",
+     "g": 50
+    },
+    {
+     "nombre": "yogur griego 0 %",
+     "g": 40
+    },
+    {
+     "nombre": "chocolate negro en pepitas",
+     "g": 10
+    }
+   ],
+   "extras": "canela, levadura química, una pizca de sal",
+   "pasos": [
+    "Tritura la avena hasta hacerla harina y mezcla con una cucharadita de levadura y canela.",
+    "Aplasta el plátano con un tenedor y añade el huevo y el yogur.",
+    "Une las dos mezclas y añade la mitad de las pepitas de chocolate.",
+    "Vierte en un molde pequeño con papel de horno y reparte el resto del chocolate por encima.",
+    "Hornea 20 minutos a 180 °C y deja templar antes de cortar."
+   ],
+   "id": 86,
+   "emoji": "🍌",
+   "momento": [
+    "desayuno",
+    "merienda"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/86.jpg",
    "video": ""
   }
  ]
