@@ -1,5 +1,5 @@
 {
- "version": 30,
+ "version": 31,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -4292,6 +4292,56 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/88.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Croque monsieur ligero",
+   "version_de": "croque monsieur con bechamel y mucho queso gratinado",
+   "categoria": "salado",
+   "minutos": 15,
+   "raciones": 1,
+   "kcal": 258,
+   "proteina": 22,
+   "hidratos": 29,
+   "grasa": 6,
+   "kcal_fat": 520,
+   "ingredientes": [
+    {
+     "nombre": "pan de molde integral (2 rebanadas)",
+     "g": 50
+    },
+    {
+     "nombre": "jamón cocido extra",
+     "g": 40
+    },
+    {
+     "nombre": "queso light en lonchas",
+     "g": 30
+    },
+    {
+     "nombre": "leche desnatada",
+     "g": 60
+    },
+    {
+     "nombre": "maicena",
+     "g": 5
+    }
+   ],
+   "extras": "nuez moscada, sal, pimienta",
+   "pasos": [
+    "Calienta la leche con la maicena disuelta, nuez moscada y sal removiendo hasta que espese.",
+    "Monta el sándwich con el jamón y la mitad del queso entre las dos rebanadas.",
+    "Cubre la parte de arriba con la bechamel y el queso restante.",
+    "Hornea 8 minutos a 220 °C hasta que gratine y dore.",
+    "Sirve enseguida, caliente y con el queso fundido."
+   ],
+   "id": 89,
+   "emoji": "🥪",
+   "momento": [
+    "desayuno",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/89.jpg",
    "video": ""
   }
  ]
