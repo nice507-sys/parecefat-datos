@@ -1,5 +1,5 @@
 {
- "version": 31,
+ "version": 32,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -4342,6 +4342,48 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/89.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Patatas gajo con salsa de yogur",
+   "version_de": "patatas gajo fritas con salsa de queso",
+   "categoria": "salado",
+   "minutos": 35,
+   "raciones": 1,
+   "kcal": 277,
+   "proteina": 11,
+   "hidratos": 45,
+   "grasa": 6,
+   "kcal_fat": 520,
+   "ingredientes": [
+    {
+     "nombre": "patata",
+     "g": 250
+    },
+    {
+     "nombre": "aceite de oliva",
+     "g": 5
+    },
+    {
+     "nombre": "yogur griego 0 %",
+     "g": 60
+    }
+   ],
+   "extras": "pimentón dulce, ajo en polvo, cebollino, sal, pimienta",
+   "pasos": [
+    "Corta la patata en gajos con piel y sécalos bien.",
+    "Mézclalos con el aceite, el pimentón, el ajo en polvo y sal.",
+    "Hornea 30 minutos a 210 °C, dándoles la vuelta a mitad.",
+    "Mezcla el yogur con cebollino, sal y pimienta.",
+    "Sirve los gajos calientes con la salsa al lado."
+   ],
+   "id": 90,
+   "emoji": "🥔",
+   "momento": [
+    "comida",
+    "picoteo"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/90.jpg",
    "video": ""
   }
  ]
