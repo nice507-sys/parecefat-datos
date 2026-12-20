@@ -1,5 +1,5 @@
 {
- "version": 33,
+ "version": 34,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -4441,6 +4441,59 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/91.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Calzone de wrap",
+   "version_de": "calzone de pizzería",
+   "categoria": "salado",
+   "minutos": 15,
+   "raciones": 1,
+   "kcal": 341,
+   "proteina": 28,
+   "hidratos": 35,
+   "grasa": 9,
+   "kcal_fat": 900,
+   "ingredientes": [
+    {
+     "nombre": "tortilla de trigo integral (wrap)",
+     "g": 60
+    },
+    {
+     "nombre": "tomate triturado",
+     "g": 60
+    },
+    {
+     "nombre": "mozzarella light rallada",
+     "g": 40
+    },
+    {
+     "nombre": "pavo en lonchas",
+     "g": 50
+    },
+    {
+     "nombre": "champiñones",
+     "g": 40
+    },
+    {
+     "nombre": "claras de huevo",
+     "g": 30
+    }
+   ],
+   "extras": "orégano, sal",
+   "pasos": [
+    "Unta medio wrap con el tomate y pon mozzarella, pavo y champiñón laminado.",
+    "Dobla por la mitad y sella el borde con un tenedor.",
+    "Pinta con la clara y espolvorea orégano.",
+    "Freidora de aire a 190 °C, 7-8 minutos, hasta que esté dorado."
+   ],
+   "id": 92,
+   "emoji": "🥟",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/92.jpg",
    "video": ""
   }
  ]
