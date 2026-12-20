@@ -1,5 +1,5 @@
 {
- "version": 32,
+ "version": 33,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -4384,6 +4384,63 @@
     "picoteo"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/90.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Pollo teriyaki con arroz",
+   "version_de": "pollo teriyaki de comida rápida",
+   "categoria": "salado",
+   "minutos": 20,
+   "raciones": 1,
+   "kcal": 432,
+   "proteina": 41,
+   "hidratos": 53,
+   "grasa": 6,
+   "kcal_fat": 850,
+   "ingredientes": [
+    {
+     "nombre": "pechuga de pollo",
+     "g": 150
+    },
+    {
+     "nombre": "arroz cocido",
+     "g": 120
+    },
+    {
+     "nombre": "salsa de soja",
+     "g": 15
+    },
+    {
+     "nombre": "miel",
+     "g": 10
+    },
+    {
+     "nombre": "maicena",
+     "g": 5
+    },
+    {
+     "nombre": "brócoli",
+     "g": 80
+    },
+    {
+     "nombre": "aceite de oliva",
+     "g": 3
+    }
+   ],
+   "extras": "jengibre rallado, ajo en polvo, sésamo para decorar",
+   "pasos": [
+    "Mezcla soja, miel, jengibre, maicena y 40 ml de agua: es la salsa teriyaki.",
+    "Dora el pollo en dados en la sartén con el aceite, 5-6 minutos.",
+    "Añade la salsa y remueve 1 minuto hasta que brille y espese.",
+    "Cuece el brócoli 3 minutos al microondas con un poco de agua y sirve todo sobre el arroz."
+   ],
+   "id": 91,
+   "emoji": "🍱",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/91.jpg",
    "video": ""
   }
  ]
