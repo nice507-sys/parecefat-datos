@@ -1,5 +1,5 @@
 {
- "version": 34,
+ "version": 35,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -4494,6 +4494,46 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/92.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Frozen yogurt de fresa",
+   "version_de": "helado de fresa con nata",
+   "categoria": "dulce",
+   "minutos": 5,
+   "raciones": 1,
+   "kcal": 164,
+   "proteina": 22,
+   "hidratos": 16,
+   "grasa": 2,
+   "kcal_fat": 400,
+   "ingredientes": [
+    {
+     "nombre": "fresas",
+     "g": 150
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 100
+    },
+    {
+     "nombre": "proteína whey de vainilla",
+     "g": 15
+    }
+   ],
+   "extras": "edulcorante",
+   "pasos": [
+    "Tritura las fresas congeladas con el yogur y la whey.",
+    "Añade edulcorante y tritura otra vez hasta que quede como un helado.",
+    "Sirve con cuchara de bola."
+   ],
+   "id": 93,
+   "emoji": "🍓",
+   "momento": [
+    "merienda",
+    "extra"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/93.jpg",
    "video": ""
   }
  ]
