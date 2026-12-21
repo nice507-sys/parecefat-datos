@@ -1,5 +1,5 @@
 {
- "version": 35,
+ "version": 36,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -4534,6 +4534,63 @@
     "extra"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/93.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Pollo a la naranja crujiente",
+   "version_de": "pollo a la naranja de restaurante chino",
+   "categoria": "salado",
+   "minutos": 20,
+   "raciones": 1,
+   "kcal": 424,
+   "proteina": 42,
+   "hidratos": 54,
+   "grasa": 3,
+   "kcal_fat": 900,
+   "ingredientes": [
+    {
+     "nombre": "pechuga de pollo",
+     "g": 150
+    },
+    {
+     "nombre": "maicena",
+     "g": 15
+    },
+    {
+     "nombre": "claras de huevo",
+     "g": 30
+    },
+    {
+     "nombre": "zumo de naranja",
+     "g": 80
+    },
+    {
+     "nombre": "salsa de soja",
+     "g": 10
+    },
+    {
+     "nombre": "miel",
+     "g": 5
+    },
+    {
+     "nombre": "arroz cocido",
+     "g": 100
+    }
+   ],
+   "extras": "jengibre y ajo en polvo, edulcorante al gusto, cebolleta",
+   "pasos": [
+    "Pasa el pollo en dados por la clara y luego por 10 g de maicena.",
+    "Freidora de aire a 200 °C, 10 minutos, hasta que cruja.",
+    "En una sartén calienta zumo, soja, miel, especias y el resto de maicena disuelta hasta que espese.",
+    "Mezcla el pollo con la salsa y sirve con el arroz."
+   ],
+   "id": 94,
+   "emoji": "🍊",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/94.jpg",
    "video": ""
   }
  ]
