@@ -1,5 +1,5 @@
 {
- "version": 36,
+ "version": 37,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -4591,6 +4591,63 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/94.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Tacos al pastor fit",
+   "version_de": "tacos al pastor de taquería",
+   "categoria": "salado",
+   "minutos": 20,
+   "raciones": 1,
+   "kcal": 416,
+   "proteina": 42,
+   "hidratos": 46,
+   "grasa": 8,
+   "kcal_fat": 800,
+   "ingredientes": [
+    {
+     "nombre": "pechuga de pollo",
+     "g": 150
+    },
+    {
+     "nombre": "tortillas de maíz",
+     "g": 75
+    },
+    {
+     "nombre": "piña",
+     "g": 60
+    },
+    {
+     "nombre": "cebolla",
+     "g": 30
+    },
+    {
+     "nombre": "salsa picante",
+     "g": 10
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 30
+    },
+    {
+     "nombre": "aceite de oliva",
+     "g": 3
+    }
+   ],
+   "extras": "comino, pimentón, orégano, cilantro, lima",
+   "pasos": [
+    "Adoba el pollo en tiras con salsa picante, comino, pimentón y orégano.",
+    "Dóralo en la sartén con el aceite 5-6 minutos; añade la piña en dados el último minuto.",
+    "Calienta las 3 tortillas en la sartén seca.",
+    "Monta con carne, piña, cebolla picada, cilantro y una cucharada de yogur con lima."
+   ],
+   "id": 95,
+   "emoji": "🌮",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/95.jpg",
    "video": ""
   }
  ]
