@@ -1,5 +1,5 @@
 {
- "version": 37,
+ "version": 38,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -4648,6 +4648,51 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/95.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Natillas proteicas de vainilla",
+   "version_de": "natillas con galleta",
+   "categoria": "dulce",
+   "minutos": 10,
+   "raciones": 2,
+   "kcal": 221,
+   "proteina": 21,
+   "hidratos": 21,
+   "grasa": 6,
+   "kcal_fat": 450,
+   "ingredientes": [
+    {
+     "nombre": "leche desnatada",
+     "g": 400
+    },
+    {
+     "nombre": "yemas de huevo",
+     "g": 35
+    },
+    {
+     "nombre": "maicena",
+     "g": 20
+    },
+    {
+     "nombre": "proteína whey de vainilla",
+     "g": 30
+    }
+   ],
+   "extras": "canela en rama, piel de limón, edulcorante, canela molida",
+   "pasos": [
+    "Calienta 300 ml de leche con canela y limón.",
+    "Disuelve maicena, yemas y edulcorante en el resto de la leche fría.",
+    "Mézclalo con la leche caliente y remueve a fuego bajo hasta que espese, 3-4 minutos.",
+    "Aparta, añade la whey, reparte en 2 cuencos y espolvorea canela."
+   ],
+   "id": 96,
+   "emoji": "🍮",
+   "momento": [
+    "merienda",
+    "extra"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/96.jpg",
    "video": ""
   }
  ]
