@@ -1,5 +1,5 @@
 {
- "version": 40,
+ "version": 41,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -4815,6 +4815,55 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/98.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Muffins de arándanos",
+   "version_de": "muffins de arándanos de cafetería",
+   "categoria": "dulce",
+   "minutos": 25,
+   "raciones": 2,
+   "kcal": 215,
+   "proteina": 12,
+   "hidratos": 30,
+   "grasa": 5,
+   "kcal_fat": 450,
+   "ingredientes": [
+    {
+     "nombre": "harina de avena",
+     "g": 60
+    },
+    {
+     "nombre": "huevo",
+     "g": 55
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 80
+    },
+    {
+     "nombre": "plátano",
+     "g": 50
+    },
+    {
+     "nombre": "arándanos",
+     "g": 60
+    }
+   ],
+   "extras": "levadura química, edulcorante, vainilla",
+   "pasos": [
+    "Machaca el plátano y mézclalo con huevo, yogur y vainilla.",
+    "Añade avena, levadura y edulcorante; luego los arándanos.",
+    "Reparte en 4 moldes de magdalena.",
+    "Freidora de aire a 160 °C, 15 minutos, o horno a 180 °C, 18-20 minutos. Ración = 2 muffins."
+   ],
+   "id": 99,
+   "emoji": "🫐",
+   "momento": [
+    "desayuno",
+    "merienda"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/99.jpg",
    "video": ""
   }
  ]
