@@ -1,5 +1,5 @@
 {
- "version": 39,
+ "version": 40,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -4758,6 +4758,63 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/97.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Pastel de carne y puré",
+   "version_de": "pastel de carne con puré de mantequilla",
+   "categoria": "salado",
+   "minutos": 25,
+   "raciones": 2,
+   "kcal": 420,
+   "proteina": 39,
+   "hidratos": 48,
+   "grasa": 9,
+   "kcal_fat": 750,
+   "ingredientes": [
+    {
+     "nombre": "carne picada de ternera (5 % de grasa)",
+     "g": 250
+    },
+    {
+     "nombre": "patata",
+     "g": 400
+    },
+    {
+     "nombre": "leche desnatada",
+     "g": 100
+    },
+    {
+     "nombre": "tomate triturado",
+     "g": 150
+    },
+    {
+     "nombre": "cebolla",
+     "g": 60
+    },
+    {
+     "nombre": "guisantes",
+     "g": 60
+    },
+    {
+     "nombre": "mozzarella light rallada",
+     "g": 40
+    }
+   ],
+   "extras": "sal, pimienta, nuez moscada, tomillo",
+   "pasos": [
+    "Cuece la patata en dados 8 minutos al microondas tapada; cháfala con la leche, sal y nuez moscada.",
+    "Mientras, dora la carne con la cebolla; añade tomate, guisantes y tomillo, 8 minutos.",
+    "Pon la carne en una fuente y cubre con el puré y la mozzarella.",
+    "Gratina 5 minutos en la freidora de aire o el horno."
+   ],
+   "id": 98,
+   "emoji": "🥧",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/98.jpg",
    "video": ""
   }
  ]
