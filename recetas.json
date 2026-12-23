@@ -1,5 +1,5 @@
 {
- "version": 43,
+ "version": 44,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -4982,6 +4982,50 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/101.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Mousse de chocolate proteica",
+   "version_de": "mousse de chocolate con nata",
+   "categoria": "dulce",
+   "minutos": 10,
+   "raciones": 1,
+   "kcal": 173,
+   "proteina": 25,
+   "hidratos": 10,
+   "grasa": 5,
+   "kcal_fat": 450,
+   "ingredientes": [
+    {
+     "nombre": "queso fresco batido 0%",
+     "g": 150
+    },
+    {
+     "nombre": "proteína whey de chocolate",
+     "g": 15
+    },
+    {
+     "nombre": "cacao puro en polvo",
+     "g": 8
+    },
+    {
+     "nombre": "chocolate negro 85%",
+     "g": 5
+    }
+   ],
+   "extras": "edulcorante",
+   "pasos": [
+    "Bate queso, whey, cacao y edulcorante con varillas 2 minutos hasta que quede aireado.",
+    "Sirve en un vaso.",
+    "Ralla el chocolate por encima y enfría 5 minutos."
+   ],
+   "id": 102,
+   "emoji": "🍫",
+   "momento": [
+    "merienda",
+    "extra"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/102.jpg",
    "video": ""
   }
  ]
