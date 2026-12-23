@@ -1,5 +1,5 @@
 {
- "version": 42,
+ "version": 43,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -4921,6 +4921,67 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/100.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Sándwich de pollo búfalo",
+   "version_de": "sándwich de pollo picante frito",
+   "categoria": "salado",
+   "minutos": 15,
+   "raciones": 1,
+   "kcal": 444,
+   "proteina": 46,
+   "hidratos": 50,
+   "grasa": 5,
+   "kcal_fat": 800,
+   "ingredientes": [
+    {
+     "nombre": "pan de hamburguesa integral",
+     "g": 60
+    },
+    {
+     "nombre": "pechuga de pollo",
+     "g": 140
+    },
+    {
+     "nombre": "copos de maíz sin azúcar",
+     "g": 25
+    },
+    {
+     "nombre": "claras de huevo",
+     "g": 30
+    },
+    {
+     "nombre": "salsa picante",
+     "g": 15
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 30
+    },
+    {
+     "nombre": "lechuga",
+     "g": 10
+    },
+    {
+     "nombre": "pepino",
+     "g": 10
+    }
+   ],
+   "extras": "ajo en polvo, sal",
+   "pasos": [
+    "Aplana la pechuga y pásala por clara y copos de maíz machacados.",
+    "Freidora de aire a 200 °C, 10 minutos.",
+    "Mezcla la salsa picante con un poco de yogur y pinta el pollo.",
+    "Monta con el resto del yogur, lechuga y pepino."
+   ],
+   "id": 101,
+   "emoji": "🌶️",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/101.jpg",
    "video": ""
   }
  ]
