@@ -1,5 +1,5 @@
 {
- "version": 41,
+ "version": 42,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -4864,6 +4864,63 @@
     "merienda"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/99.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Ramen cremoso de pollo",
+   "version_de": "ramen instantáneo con sobre",
+   "categoria": "salado",
+   "minutos": 15,
+   "raciones": 1,
+   "kcal": 466,
+   "proteina": 47,
+   "hidratos": 48,
+   "grasa": 9,
+   "kcal_fat": 700,
+   "ingredientes": [
+    {
+     "nombre": "fideos de ramen secos (sin freír)",
+     "g": 60
+    },
+    {
+     "nombre": "pechuga de pollo",
+     "g": 120
+    },
+    {
+     "nombre": "huevo",
+     "g": 55
+    },
+    {
+     "nombre": "caldo de pollo",
+     "g": 400
+    },
+    {
+     "nombre": "salsa de soja",
+     "g": 10
+    },
+    {
+     "nombre": "espinacas",
+     "g": 50
+    },
+    {
+     "nombre": "champiñones",
+     "g": 40
+    }
+   ],
+   "extras": "ajo, jengibre, cebolleta, salsa picante al gusto",
+   "pasos": [
+    "Cuece el huevo 6 minutos y enfríalo en agua.",
+    "Hierve el caldo con soja, ajo y jengibre; cuece el pollo en tiras 5 minutos.",
+    "Añade fideos, champiñones y espinacas, 3 minutos.",
+    "Sirve con el huevo partido y cebolleta."
+   ],
+   "id": 100,
+   "emoji": "🍜",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/100.jpg",
    "video": ""
   }
  ]
