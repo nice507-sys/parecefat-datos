@@ -1,5 +1,5 @@
 {
- "version": 46,
+ "version": 47,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -5140,6 +5140,55 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/104.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Carrot cake fit",
+   "version_de": "porción de tarta de zanahoria",
+   "categoria": "dulce",
+   "minutos": 25,
+   "raciones": 4,
+   "kcal": 145,
+   "proteina": 10,
+   "hidratos": 16,
+   "grasa": 4,
+   "kcal_fat": 500,
+   "ingredientes": [
+    {
+     "nombre": "harina de avena",
+     "g": 80
+    },
+    {
+     "nombre": "zanahoria",
+     "g": 100
+    },
+    {
+     "nombre": "huevo",
+     "g": 110
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 60
+    },
+    {
+     "nombre": "queso fresco batido 0%",
+     "g": 100
+    }
+   ],
+   "extras": "canela, jengibre, levadura química, edulcorante, vainilla",
+   "pasos": [
+    "Mezcla avena, zanahoria rallada, huevos, yogur, canela, levadura y edulcorante.",
+    "Vierte en un molde pequeño y freidora de aire a 160 °C, 18-20 minutos (horno 180 °C, 25).",
+    "Frosting: queso batido con edulcorante y vainilla.",
+    "Cuando enfríe, cúbrelo con el frosting y corta en 4."
+   ],
+   "id": 105,
+   "emoji": "🥕",
+   "momento": [
+    "desayuno",
+    "merienda"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/105.jpg",
    "video": ""
   }
  ]
