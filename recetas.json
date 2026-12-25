@@ -1,5 +1,5 @@
 {
- "version": 44,
+ "version": 45,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -5026,6 +5026,67 @@
     "extra"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/102.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Pollo kung pao",
+   "version_de": "pollo kung pao de restaurante chino",
+   "categoria": "salado",
+   "minutos": 15,
+   "raciones": 1,
+   "kcal": 440,
+   "proteina": 42,
+   "hidratos": 42,
+   "grasa": 11,
+   "kcal_fat": 850,
+   "ingredientes": [
+    {
+     "nombre": "pechuga de pollo",
+     "g": 150
+    },
+    {
+     "nombre": "pimiento",
+     "g": 60
+    },
+    {
+     "nombre": "cebolla",
+     "g": 40
+    },
+    {
+     "nombre": "cacahuetes tostados",
+     "g": 10
+    },
+    {
+     "nombre": "salsa de soja",
+     "g": 15
+    },
+    {
+     "nombre": "maicena",
+     "g": 5
+    },
+    {
+     "nombre": "arroz cocido",
+     "g": 100
+    },
+    {
+     "nombre": "aceite de oliva",
+     "g": 3
+    }
+   ],
+   "extras": "guindilla seca, ajo, jengibre, vinagre, edulcorante",
+   "pasos": [
+    "Mezcla soja, un chorrito de vinagre, maicena, edulcorante y 30 ml de agua.",
+    "Saltea el pollo en dados con el aceite a fuego fuerte, 5 minutos.",
+    "Añade pimiento, cebolla, guindilla, ajo y jengibre, 3 minutos.",
+    "Vierte la salsa, espesa 1 minuto, añade los cacahuetes y sirve con el arroz."
+   ],
+   "id": 103,
+   "emoji": "🥜",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/103.jpg",
    "video": ""
   }
  ]
