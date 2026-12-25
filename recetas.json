@@ -1,5 +1,5 @@
 {
- "version": 45,
+ "version": 46,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -5087,6 +5087,59 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/103.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Enchiladas de pollo gratinadas",
+   "version_de": "enchiladas con nata y queso",
+   "categoria": "salado",
+   "minutos": 25,
+   "raciones": 2,
+   "kcal": 409,
+   "proteina": 46,
+   "hidratos": 41,
+   "grasa": 7,
+   "kcal_fat": 900,
+   "ingredientes": [
+    {
+     "nombre": "tortillas de maíz",
+     "g": 100
+    },
+    {
+     "nombre": "pechuga de pollo",
+     "g": 250
+    },
+    {
+     "nombre": "tomate triturado",
+     "g": 200
+    },
+    {
+     "nombre": "frijoles negros cocidos",
+     "g": 100
+    },
+    {
+     "nombre": "mozzarella light rallada",
+     "g": 60
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 60
+    }
+   ],
+   "extras": "comino, chile en polvo, ajo, cilantro",
+   "pasos": [
+    "Cuece el pollo y desmenúzalo. Calienta el tomate con comino, chile y ajo 5 minutos: salsa roja.",
+    "Mezcla el pollo con los frijoles y la mitad de la salsa.",
+    "Rellena y enrolla las 4 tortillas; ponlas en una fuente y cubre con salsa y mozzarella.",
+    "Gratina 8-10 minutos a 200 °C y sirve con yogur y cilantro."
+   ],
+   "id": 104,
+   "emoji": "🫔",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/104.jpg",
    "video": ""
   }
  ]
