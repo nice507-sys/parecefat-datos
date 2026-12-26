@@ -1,5 +1,5 @@
 {
- "version": 49,
+ "version": 50,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -5291,6 +5291,51 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/107.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Rollos de canela fit",
+   "version_de": "rollo de canela glaseado de cafetería",
+   "categoria": "dulce",
+   "minutos": 25,
+   "raciones": 2,
+   "kcal": 196,
+   "proteina": 10,
+   "hidratos": 33,
+   "grasa": 3,
+   "kcal_fat": 550,
+   "ingredientes": [
+    {
+     "nombre": "harina de trigo",
+     "g": 80
+    },
+    {
+     "nombre": "yogur griego 0%",
+     "g": 80
+    },
+    {
+     "nombre": "aceite de oliva",
+     "g": 4
+    },
+    {
+     "nombre": "queso fresco batido 0%",
+     "g": 40
+    }
+   ],
+   "extras": "levadura química, canela, edulcorante, vainilla",
+   "pasos": [
+    "Mezcla harina, yogur y levadura hasta tener una masa que no se pegue.",
+    "Estírala en rectángulo, pinta con el aceite y cubre con canela y edulcorante.",
+    "Enróllala, corta 4 rollos y freidora de aire a 170 °C, 10-12 minutos.",
+    "Glaseado: queso batido con edulcorante y vainilla por encima. Ración = 2 rollos."
+   ],
+   "id": 108,
+   "emoji": "🌀",
+   "momento": [
+    "desayuno",
+    "merienda"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/108.jpg",
    "video": ""
   }
  ]
