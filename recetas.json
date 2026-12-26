@@ -1,5 +1,5 @@
 {
- "version": 48,
+ "version": 49,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -5238,6 +5238,59 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/106.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Macarrones con chorizo fit",
+   "version_de": "macarrones con chorizo de la abuela",
+   "categoria": "salado",
+   "minutos": 20,
+   "raciones": 1,
+   "kcal": 485,
+   "proteina": 34,
+   "hidratos": 58,
+   "grasa": 11,
+   "kcal_fat": 800,
+   "ingredientes": [
+    {
+     "nombre": "pasta integral (en crudo)",
+     "g": 70
+    },
+    {
+     "nombre": "chorizo de pavo",
+     "g": 40
+    },
+    {
+     "nombre": "carne picada de pavo",
+     "g": 60
+    },
+    {
+     "nombre": "tomate triturado",
+     "g": 150
+    },
+    {
+     "nombre": "cebolla",
+     "g": 40
+    },
+    {
+     "nombre": "mozzarella light rallada",
+     "g": 20
+    }
+   ],
+   "extras": "pimentón dulce, orégano, sal",
+   "pasos": [
+    "Cuece los macarrones.",
+    "Dora la cebolla, la carne de pavo y el chorizo de pavo en dados.",
+    "Añade tomate y pimentón, 5 minutos.",
+    "Mezcla con la pasta, mozzarella encima y gratina 3 minutos."
+   ],
+   "id": 107,
+   "emoji": "🍝",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/107.jpg",
    "video": ""
   }
  ]
