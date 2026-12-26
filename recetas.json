@@ -1,5 +1,5 @@
 {
- "version": 47,
+ "version": 48,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -5189,6 +5189,55 @@
     "merienda"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/105.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Flamenquín al horno",
+   "version_de": "flamenquín frito con patatas",
+   "categoria": "salado",
+   "minutos": 25,
+   "raciones": 1,
+   "kcal": 359,
+   "proteina": 44,
+   "hidratos": 18,
+   "grasa": 11,
+   "kcal_fat": 900,
+   "ingredientes": [
+    {
+     "nombre": "lomo de cerdo",
+     "g": 120
+    },
+    {
+     "nombre": "jamón serrano sin tocino",
+     "g": 25
+    },
+    {
+     "nombre": "queso en lonchas light",
+     "g": 20
+    },
+    {
+     "nombre": "claras de huevo",
+     "g": 30
+    },
+    {
+     "nombre": "pan rallado integral",
+     "g": 25
+    }
+   ],
+   "extras": "sal, pimienta, limón",
+   "pasos": [
+    "Aplana los filetes de lomo muy finos entre dos papeles de horno.",
+    "Pon el jamón y el queso encima y enrolla apretado.",
+    "Pásalo por las claras y el pan rallado.",
+    "Freidora de aire a 190 °C, 14-16 minutos, girando a la mitad."
+   ],
+   "id": 106,
+   "emoji": "🥖",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/106.jpg",
    "video": ""
   }
  ]
