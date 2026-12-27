@@ -1,5 +1,5 @@
 {
- "version": 51,
+ "version": 52,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -5389,6 +5389,68 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/109.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Pad thai de pollo fit",
+   "version_de": "pad thai de restaurante",
+   "categoria": "salado",
+   "minutos": 20,
+   "raciones": 1,
+   "kcal": 500,
+   "proteina": 45,
+   "hidratos": 46,
+   "grasa": 15,
+   "kcal_fat": 950,
+   "ingredientes": [
+    {
+     "nombre": "pechuga de pollo",
+     "g": 130
+    },
+    {
+     "nombre": "fideos de arroz secos",
+     "g": 50
+    },
+    {
+     "nombre": "huevo",
+     "g": 55
+    },
+    {
+     "nombre": "brotes de soja",
+     "g": 50
+    },
+    {
+     "nombre": "cacahuetes tostados sin sal",
+     "g": 8
+    },
+    {
+     "nombre": "tomate concentrado",
+     "g": 15
+    },
+    {
+     "nombre": "salsa de soja",
+     "g": 10
+    },
+    {
+     "nombre": "aceite de oliva",
+     "g": 3
+    }
+   ],
+   "extras": "lima, ajo, cebolleta, cilantro, pimienta",
+   "pasos": [
+    "Hidrata los fideos en agua caliente 6 minutos y escúrrelos.",
+    "Dora el pollo en tiras con ajo en una sartén con el aceite.",
+    "Aparta el pollo y haz el huevo revuelto en la misma sartén.",
+    "Añade fideos, brotes, tomate concentrado, soja y un chorrito de lima; mezcla 2 minutos.",
+    "Sirve con cacahuete picado, cebolleta y cilantro."
+   ],
+   "id": 110,
+   "emoji": "🍜",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/110.jpg",
    "video": ""
   }
  ]
