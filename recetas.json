@@ -1,5 +1,5 @@
 {
- "version": 54,
+ "version": 55,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -5551,6 +5551,56 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/112.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Tarta de la abuela fit",
+   "version_de": "tarta de la abuela con galletas, nata y chocolate",
+   "categoria": "dulce",
+   "minutos": 20,
+   "raciones": 1,
+   "kcal": 306,
+   "proteina": 18,
+   "hidratos": 45,
+   "grasa": 6,
+   "kcal_fat": 480,
+   "ingredientes": [
+    {
+     "nombre": "galletas tipo María",
+     "g": 30
+    },
+    {
+     "nombre": "leche semidesnatada",
+     "g": 150
+    },
+    {
+     "nombre": "yogur griego 0 %",
+     "g": 100
+    },
+    {
+     "nombre": "maicena",
+     "g": 12
+    },
+    {
+     "nombre": "cacao puro desgrasado",
+     "g": 5
+    }
+   ],
+   "extras": "edulcorante, vainilla",
+   "pasos": [
+    "Disuelve la maicena en un poco de leche fría y calienta el resto con el edulcorante y la vainilla.",
+    "Añade la maicena y remueve 2 minutos hasta que espese. Deja templar.",
+    "Mezcla la crema con el yogur griego.",
+    "En un vaso o molde alterna capas de galletas troceadas y crema.",
+    "Espolvorea el cacao y enfría 2 horas en la nevera."
+   ],
+   "id": 113,
+   "emoji": "🍰",
+   "momento": [
+    "merienda",
+    "picoteo"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/113.jpg",
    "video": ""
   }
  ]
