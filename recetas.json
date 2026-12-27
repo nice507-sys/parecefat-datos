@@ -1,5 +1,5 @@
 {
- "version": 53,
+ "version": 54,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -5501,6 +5501,56 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/111.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Patatas rellenas de pollo y queso",
+   "version_de": "patatas rellenas gratinadas con bacon y mucho queso",
+   "categoria": "salado",
+   "minutos": 30,
+   "raciones": 1,
+   "kcal": 426,
+   "proteina": 39,
+   "hidratos": 45,
+   "grasa": 10,
+   "kcal_fat": 850,
+   "ingredientes": [
+    {
+     "nombre": "patata",
+     "g": 250
+    },
+    {
+     "nombre": "pechuga de pollo",
+     "g": 100
+    },
+    {
+     "nombre": "mozzarella light rallada",
+     "g": 30
+    },
+    {
+     "nombre": "yogur griego 0 %",
+     "g": 40
+    },
+    {
+     "nombre": "aceite de oliva",
+     "g": 5
+    }
+   ],
+   "extras": "cebolleta, pimentón, sal, pimienta, cebollino",
+   "pasos": [
+    "Lava la patata, pínchala y cuécela en el microondas 8 minutos o en el horno hasta que esté tierna.",
+    "Dora la pechuga en dados con el aceite, el pimentón, sal y pimienta.",
+    "Abre la patata por la mitad y vacía un poco el centro. Mezcla esa pulpa con el pollo, la cebolleta picada y el yogur.",
+    "Rellena las mitades y cubre con la mozzarella.",
+    "Gratina en el horno 8 minutos y termina con cebollino."
+   ],
+   "id": 112,
+   "emoji": "🥔",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/112.jpg",
    "video": ""
   }
  ]
