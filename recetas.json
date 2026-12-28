@@ -1,5 +1,5 @@
 {
- "version": 56,
+ "version": 57,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -5655,6 +5655,64 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/114.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Bizcocho marmolado fit",
+   "version_de": "bizcocho marmolado de vainilla y chocolate de bar",
+   "categoria": "dulce",
+   "minutos": 30,
+   "raciones": 1,
+   "kcal": 247,
+   "proteina": 15,
+   "hidratos": 22,
+   "grasa": 11,
+   "kcal_fat": 420,
+   "ingredientes": [
+    {
+     "nombre": "harina de avena",
+     "g": 25
+    },
+    {
+     "nombre": "yogur griego 0 %",
+     "g": 60
+    },
+    {
+     "nombre": "huevo",
+     "g": 30
+    },
+    {
+     "nombre": "eritritol o edulcorante en polvo",
+     "g": 10
+    },
+    {
+     "nombre": "cacao puro en polvo",
+     "g": 5
+    },
+    {
+     "nombre": "leche semidesnatada",
+     "g": 30
+    },
+    {
+     "nombre": "aceite de oliva suave",
+     "g": 5
+    }
+   ],
+   "extras": "levadura química, esencia de vainilla, pizca de sal",
+   "pasos": [
+    "Precalienta el horno a 180 °C y engrasa un molde pequeño.",
+    "Mezcla el yogur, el huevo, el aceite, la leche, el edulcorante y la vainilla.",
+    "Añade la harina de avena, la levadura y la sal y mezcla hasta que no queden grumos.",
+    "Separa un tercio de la masa y mezcla con el cacao. Vierte las dos masas alternando y haz remolinos con un palillo.",
+    "Hornea 22-25 minutos, hasta que un palillo salga limpio, y deja templar antes de cortar."
+   ],
+   "id": 115,
+   "emoji": "🍰",
+   "momento": [
+    "desayuno",
+    "merienda"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/115.jpg",
    "video": ""
   }
  ]
