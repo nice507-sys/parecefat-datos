@@ -1,5 +1,5 @@
 {
- "version": 57,
+ "version": 58,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -5713,6 +5713,64 @@
     "merienda"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/115.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Risotto cremoso de champiñones fit",
+   "version_de": "risotto de champiñones con nata y mantequilla",
+   "categoria": "salado",
+   "minutos": 30,
+   "raciones": 1,
+   "kcal": 384,
+   "proteina": 16,
+   "hidratos": 53,
+   "grasa": 12,
+   "kcal_fat": 750,
+   "ingredientes": [
+    {
+     "nombre": "arroz arborio o redondo",
+     "g": 60
+    },
+    {
+     "nombre": "champiñones",
+     "g": 120
+    },
+    {
+     "nombre": "caldo de verduras",
+     "g": 200
+    },
+    {
+     "nombre": "parmesano rallado",
+     "g": 15
+    },
+    {
+     "nombre": "queso crema light",
+     "g": 30
+    },
+    {
+     "nombre": "cebolla",
+     "g": 40
+    },
+    {
+     "nombre": "aceite de oliva",
+     "g": 5
+    }
+   ],
+   "extras": "ajo, perejil, sal, pimienta",
+   "pasos": [
+    "Pica la cebolla y el ajo y sofríelos con el aceite en una sartén ancha.",
+    "Añade los champiñones laminados y cocínalos 5 minutos hasta que suelten el agua.",
+    "Echa el arroz, remueve un minuto y ve añadiendo el caldo caliente poco a poco durante unos 18 minutos.",
+    "Apaga el fuego, incorpora el queso crema y el parmesano y remueve para que quede cremoso.",
+    "Termina con perejil y pimienta y sirve enseguida."
+   ],
+   "id": 116,
+   "emoji": "🍄",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/116.jpg",
    "video": ""
   }
  ]
