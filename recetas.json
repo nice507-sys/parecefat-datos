@@ -1,5 +1,5 @@
 {
- "version": 61,
+ "version": 62,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -5928,6 +5928,56 @@
     "picoteo"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/119.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Lasaña de wrap con carne",
+   "version_de": "lasaña de carne con bechamel y pasta",
+   "categoria": "salado",
+   "minutos": 30,
+   "raciones": 1,
+   "kcal": 430,
+   "proteina": 32,
+   "hidratos": 44,
+   "grasa": 14,
+   "kcal_fat": 850,
+   "ingredientes": [
+    {
+     "nombre": "wraps integrales pequeños",
+     "g": 60
+    },
+    {
+     "nombre": "carne picada de ternera (5 % grasa)",
+     "g": 80
+    },
+    {
+     "nombre": "tomate frito sin azúcar",
+     "g": 100
+    },
+    {
+     "nombre": "cebolla",
+     "g": 40
+    },
+    {
+     "nombre": "mozzarella light rallada",
+     "g": 30
+    }
+   ],
+   "extras": "ajo, orégano, sal, pimienta, spray de aceite",
+   "pasos": [
+    "Sofríe la cebolla picada y el ajo en una sartén con un poco de spray hasta que se ablanden.",
+    "Añade la carne, sazona y dórala; incorpora el tomate y cocina 5 minutos con orégano.",
+    "En un molde pequeño alterna capas de wrap cortado, la carne con tomate y un poco de queso.",
+    "Termina con una capa de wrap, tomate y el resto de la mozzarella.",
+    "Hornea a 200 °C unos 12 minutos, hasta que el queso se dore y burbujee."
+   ],
+   "id": 120,
+   "emoji": "🍝",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/120.jpg",
    "video": ""
   }
  ]
