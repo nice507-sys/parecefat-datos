@@ -1,5 +1,5 @@
 {
- "version": 60,
+ "version": 61,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -5883,6 +5883,51 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/118.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Helado cremoso de chocolate proteico",
+   "version_de": "helado de chocolate de tarrina",
+   "categoria": "dulce",
+   "minutos": 10,
+   "raciones": 1,
+   "kcal": 282,
+   "proteina": 24,
+   "hidratos": 33,
+   "grasa": 6,
+   "kcal_fat": 450,
+   "ingredientes": [
+    {
+     "nombre": "yogur griego 0 %",
+     "g": 200
+    },
+    {
+     "nombre": "plátano maduro congelado",
+     "g": 100
+    },
+    {
+     "nombre": "cacao puro en polvo",
+     "g": 10
+    },
+    {
+     "nombre": "chocolate negro 70 %",
+     "g": 10
+    }
+   ],
+   "extras": "edulcorante al gusto, una pizca de sal",
+   "pasos": [
+    "Congela el plátano troceado al menos 4 horas.",
+    "Tritura el plátano con el yogur, el cacao y el edulcorante hasta que quede cremoso.",
+    "Pica el chocolate negro y mézclalo con la crema.",
+    "Sirve ya como helado blando o guárdalo 1 hora en el congelador para que coja cuerpo."
+   ],
+   "id": 119,
+   "emoji": "🍨",
+   "momento": [
+    "merienda",
+    "picoteo"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/119.jpg",
    "video": ""
   }
  ]
