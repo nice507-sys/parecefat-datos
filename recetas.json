@@ -1,5 +1,5 @@
 {
- "version": 63,
+ "version": 64,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -6027,6 +6027,50 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/121.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Huevos benedictinos fit",
+   "version_de": "huevos benedictinos con salsa holandesa",
+   "categoria": "salado",
+   "minutos": 15,
+   "raciones": 1,
+   "kcal": 345,
+   "proteina": 30,
+   "hidratos": 29,
+   "grasa": 12,
+   "kcal_fat": 650,
+   "ingredientes": [
+    {
+     "nombre": "pan integral tipo muffin inglés",
+     "g": 60
+    },
+    {
+     "nombre": "huevos",
+     "g": 100
+    },
+    {
+     "nombre": "pechuga de pavo cocida",
+     "g": 40
+    },
+    {
+     "nombre": "yogur griego 0 %",
+     "g": 40
+    }
+   ],
+   "extras": "zumo de limón, mostaza, vinagre, sal, pimienta, cebollino",
+   "pasos": [
+    "Mezcla el yogur con un chorrito de limón, un poco de mostaza y sal para hacer la salsa.",
+    "Hierve agua con una cucharada de vinagre a fuego suave y escalfa los huevos 3 minutos.",
+    "Tuesta el pan, ábrelo y coloca encima el pavo.",
+    "Pon los huevos escalfados sobre el pavo, cúbrelos con la salsa y termina con cebollino y pimienta."
+   ],
+   "id": 122,
+   "emoji": "🍳",
+   "momento": [
+    "desayuno"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/122.jpg",
    "video": ""
   }
  ]
