@@ -1,5 +1,5 @@
 {
- "version": 67,
+ "version": 68,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -6228,6 +6228,68 @@
     "picoteo"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/125.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Ensaladilla rusa ligera",
+   "version_de": "ensaladilla rusa con mayonesa",
+   "categoria": "salado",
+   "minutos": 25,
+   "raciones": 1,
+   "kcal": 392,
+   "proteina": 32,
+   "hidratos": 39,
+   "grasa": 12,
+   "kcal_fat": 650,
+   "ingredientes": [
+    {
+     "nombre": "patata",
+     "g": 150
+    },
+    {
+     "nombre": "zanahoria",
+     "g": 50
+    },
+    {
+     "nombre": "guisantes",
+     "g": 40
+    },
+    {
+     "nombre": "huevo cocido",
+     "g": 60
+    },
+    {
+     "nombre": "atún al natural escurrido",
+     "g": 60
+    },
+    {
+     "nombre": "yogur griego 0 %",
+     "g": 40
+    },
+    {
+     "nombre": "mayonesa ligera",
+     "g": 15
+    },
+    {
+     "nombre": "aceitunas",
+     "g": 10
+    }
+   ],
+   "extras": "sal, pimienta, un chorrito de limón",
+   "pasos": [
+    "Cuece la patata y la zanahoria en dados con los guisantes unos 12 minutos y escúrrelos.",
+    "Deja enfriar las verduras y pica el huevo cocido.",
+    "Mezcla el yogur con la mayonesa ligera, el limón, la sal y la pimienta.",
+    "Une las verduras, el huevo y el atún con la salsa.",
+    "Decora con las aceitunas y enfría 15 minutos antes de servir."
+   ],
+   "id": 126,
+   "emoji": "🥗",
+   "momento": [
+    "comida",
+    "cena"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/126.jpg",
    "video": ""
   }
  ]
