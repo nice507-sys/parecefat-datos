@@ -1,5 +1,5 @@
 {
- "version": 66,
+ "version": 67,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -6170,6 +6170,64 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/124.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Profiteroles fit con crema de chocolate",
+   "version_de": "profiteroles de nata con chocolate",
+   "categoria": "dulce",
+   "minutos": 40,
+   "raciones": 1,
+   "kcal": 447,
+   "proteina": 26,
+   "hidratos": 34,
+   "grasa": 23,
+   "kcal_fat": 650,
+   "ingredientes": [
+    {
+     "nombre": "harina de trigo",
+     "g": 30
+    },
+    {
+     "nombre": "huevo",
+     "g": 60
+    },
+    {
+     "nombre": "leche desnatada",
+     "g": 60
+    },
+    {
+     "nombre": "mantequilla",
+     "g": 10
+    },
+    {
+     "nombre": "yogur griego 0 %",
+     "g": 100
+    },
+    {
+     "nombre": "cacao puro en polvo",
+     "g": 8
+    },
+    {
+     "nombre": "chocolate negro 85 %",
+     "g": 15
+    }
+   ],
+   "extras": "edulcorante, una pizca de sal",
+   "pasos": [
+    "Calienta la leche con la mantequilla y la sal hasta que hierva, añade la harina de golpe y mezcla hasta formar una masa que se despegue.",
+    "Deja templar 5 minutos e incorpora el huevo batido removiendo hasta que quede lisa.",
+    "Haz 6 montoncitos en una bandeja con papel y hornea 25 minutos a 200 °C sin abrir el horno.",
+    "Mezcla el yogur con el cacao y el edulcorante y rellena los profiteroles ya fríos.",
+    "Funde el chocolate y échalo por encima."
+   ],
+   "id": 125,
+   "emoji": "🍫",
+   "momento": [
+    "merienda",
+    "picoteo"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/125.jpg",
    "video": ""
   }
  ]
