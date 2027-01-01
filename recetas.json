@@ -1,5 +1,5 @@
 {
- "version": 69,
+ "version": 70,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -6344,6 +6344,56 @@
     "picoteo"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/127.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Sándwich de queso fundido con tomate",
+   "version_de": "sándwich de queso fundido (grilled cheese) con bacon",
+   "categoria": "salado",
+   "minutos": 10,
+   "raciones": 1,
+   "kcal": 297,
+   "proteina": 25,
+   "hidratos": 29,
+   "grasa": 9,
+   "kcal_fat": 650,
+   "ingredientes": [
+    {
+     "nombre": "pan de molde integral (2 rebanadas)",
+     "g": 60
+    },
+    {
+     "nombre": "mozzarella light rallada",
+     "g": 50
+    },
+    {
+     "nombre": "pechuga de pavo en lonchas",
+     "g": 40
+    },
+    {
+     "nombre": "tomate en rodajas",
+     "g": 50
+    },
+    {
+     "nombre": "aceite de oliva en spray",
+     "g": 2
+    }
+   ],
+   "extras": "mostaza, orégano, pimienta",
+   "pasos": [
+    "Unta una rebanada con un poco de mostaza y pon encima el pavo.",
+    "Añade las rodajas de tomate, orégano y pimienta.",
+    "Cubre con la mozzarella y cierra con la otra rebanada.",
+    "Rocía la sartén con aceite en spray y dora el sándwich a fuego medio 3 minutos por lado, tapado.",
+    "Sirve cuando el queso esté fundido y el pan crujiente."
+   ],
+   "id": 128,
+   "emoji": "🥪",
+   "momento": [
+    "cena",
+    "comida"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/128.jpg",
    "video": ""
   }
  ]
