@@ -1,5 +1,5 @@
 {
- "version": 68,
+ "version": 69,
  "recetas": [
   {
    "nombre": "Hamburguesa smash fit",
@@ -6290,6 +6290,60 @@
     "cena"
    ],
    "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/126.jpg",
+   "video": ""
+  },
+  {
+   "nombre": "Tarta de galleta y chocolate sin horno",
+   "version_de": "tarta de galleta y chocolate de la abuela",
+   "categoria": "dulce",
+   "minutos": 15,
+   "raciones": 1,
+   "kcal": 236,
+   "proteina": 28,
+   "hidratos": 22,
+   "grasa": 4,
+   "kcal_fat": 520,
+   "ingredientes": [
+    {
+     "nombre": "galletas María",
+     "g": 20
+    },
+    {
+     "nombre": "yogur griego 0 %",
+     "g": 100
+    },
+    {
+     "nombre": "proteína de suero sabor chocolate",
+     "g": 15
+    },
+    {
+     "nombre": "cacao puro en polvo",
+     "g": 8
+    },
+    {
+     "nombre": "leche desnatada",
+     "g": 30
+    },
+    {
+     "nombre": "gelatina neutra en polvo",
+     "g": 2
+    }
+   ],
+   "extras": "edulcorante al gusto, una pizca de sal",
+   "pasos": [
+    "Tritura las galletas y aplástalas en el fondo de un molde pequeño o un vaso ancho.",
+    "Disuelve la gelatina en la leche caliente y déjala templar un minuto.",
+    "Mezcla el yogur con la proteína, el cacao y el edulcorante hasta que quede sin grumos.",
+    "Añade la leche con gelatina, remueve y vierte sobre las galletas.",
+    "Enfría 3 horas en la nevera y desmolda o sirve con una pizca de cacao por encima."
+   ],
+   "id": 127,
+   "emoji": "🍫",
+   "momento": [
+    "merienda",
+    "picoteo"
+   ],
+   "foto": "https://nice507-sys.github.io/parecefat-datos/fotos/127.jpg",
    "video": ""
   }
  ]
